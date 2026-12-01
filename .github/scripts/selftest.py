@@ -39,10 +39,16 @@ def unsatisfied_requirement(bucket: Path) -> None:
         {next(iter(m["dependency_versions"])): ">=999999"}))
 
 
+def missing_min_modn_version(bucket: Path) -> None:
+    module = sorted((bucket / "games").glob("*/module.json"))[0]
+    edit(module, lambda m: m.pop("min_modn_version", None))
+
+
 CASES = {
     "future host API": (future_host_api, "incompatible host API"),
     "unavailable dependency": (unavailable_dependency, "validation-missing"),
     "unsatisfied version requirement": (unsatisfied_requirement, ">=999999"),
+    "missing min_modn_version": (missing_min_modn_version, "min_modn_version must be a version string"),
 }
 
 

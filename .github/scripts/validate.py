@@ -8,12 +8,15 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
 import zipfile
 
 from pack import pack
+
+SEMVER_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
 
 GAME_MARKERS = {
     "cyberpunk-2077": "bin/x64/Cyberpunk2077.exe",
@@ -53,9 +56,49 @@ def sign_copy(archive: Path, signer: Path, work: Path) -> tuple[Path, str]:
     return signed, public_key.read_text(encoding="ascii")
 
 
+def parse_semver(value: object, context: str) -> tuple[int, int, int]:
+    require(isinstance(value, str), f"{context} must be a version string")
+    match = SEMVER_RE.match(value)
+    require(match is not None, f"{context} is not a plain X.Y.Z version: {value!r}")
+    return tuple(int(part) for part in match.groups())
+
+
+def write_requires(archive: Path, output: Path) -> dict[str, object]:
+    """Generate and validate main-bucket.requires.json from the packed archive."""
+    with zipfile.ZipFile(archive) as contents:
+        names = set(contents.namelist())
+        require("bucket.json" in names, "packed bucket is missing bucket.json")
+        bucket_meta = json.loads(contents.read("bucket.json").decode("utf-8"))
+        schema_version = bucket_meta.get("schema_version")
+        require(
+            isinstance(schema_version, int) and not isinstance(schema_version, bool) and schema_version >= 2,
+            f"invalid bucket.json schema_version: {schema_version!r}",
+        )
+        module_paths = sorted(
+            name for name in names
+            if name.startswith("games/") and name.endswith("/module.json") and name.count("/") == 2
+        )
+        require(bool(module_paths), "packed bucket has no games/*/module.json")
+        highest: tuple[tuple[int, int, int], str] | None = None
+        for module_path in module_paths:
+            module = json.loads(contents.read(module_path).decode("utf-8"))
+            raw = module.get("min_modn_version")
+            parsed = parse_semver(raw, f"{module_path} min_modn_version")
+            if highest is None or parsed > highest[0]:
+                highest = (parsed, raw)
+    assert highest is not None
+    document = {"schema_version": schema_version, "min_modn_version": highest[1]}
+    requires_path = output.resolve() / "main-bucket.requires.json"
+    requires_path.write_text(json.dumps(document, separators=(",", ":")) + "\n", encoding="utf-8")
+    loaded = json.loads(requires_path.read_text(encoding="utf-8"))
+    require(loaded == document, "main-bucket.requires.json failed round-trip validation")
+    return document
+
+
 def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str:
     archive = output.resolve() / "main-bucket.zip"
     pack(bucket, archive)
+    requires = write_requires(archive, output)
     with tempfile.TemporaryDirectory() as work:
         work = Path(work)
         repeat = work / "repeat.zip"
@@ -99,7 +142,10 @@ def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str
                 "--path", str(work / "games" / game),
             )
             require(plan["package"] == reference, f"{reference} planned {plan['package']}")
-    return f"Validated {len(expected)} packages for {len(games)} games: {', '.join(games)}"
+    return (
+        f"Validated {len(expected)} packages for {len(games)} games: {', '.join(games)} "
+        f"(requires schema_version={requires['schema_version']}, min_modn_version={requires['min_modn_version']})"
+    )
 
 
 def main() -> None:

@@ -108,6 +108,7 @@ jobs:
       - name: Publish the signed bucket
         env:
           GH_TOKEN: ${{ github.token }}
-        run: >-
-          gh release create "$GITHUB_REF_NAME" dist/main-bucket.zip dist/main-bucket.zip.minisig
-          --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --title "main $GITHUB_REF_NAME"
+        run: |
+          test -s dist/main-bucket.requires.json
+          gh release create "$GITHUB_REF_NAME" dist/main-bucket.zip dist/main-bucket.zip.minisig dist/main-bucket.requires.json \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --title "main $GITHUB_REF_NAME"
