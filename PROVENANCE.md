@@ -223,6 +223,8 @@ rollback also remove the empty directories that Modn created.
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
+| `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
@@ -235,6 +237,8 @@ rollback also remove the empty directories that Modn created.
 | `mikas-mod-collection` | 0.13.3 | git | [MikaSchoenmakers/MikasBalatro](https://github.com/MikaSchoenmakers/MikasBalatro) | Unspecified | commit `496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc` |
 | `mor-jokers` | 4.0.0 | git | [morpline/morjokers](https://github.com/morpline/morjokers) | Unspecified | commit `1d6514a1c8dd617d18d5d6ee0bb8c6615072d826` |
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
+| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
+| `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
@@ -258,6 +262,8 @@ rollback also remove the empty directories that Modn created.
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
+| `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
@@ -270,6 +276,8 @@ rollback also remove the empty directories that Modn created.
 | `mikas-mod-collection` | 0.13.3 | git | [MikaSchoenmakers/MikasBalatro](https://github.com/MikaSchoenmakers/MikasBalatro) | Unspecified | commit `496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc` |
 | `mor-jokers` | 4.0.0 | git | [morpline/morjokers](https://github.com/morpline/morjokers) | Unspecified | commit `1d6514a1c8dd617d18d5d6ee0bb8c6615072d826` |
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
+| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
+| `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 
