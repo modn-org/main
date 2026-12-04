@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "date-alive",
+  "game": "balatro",
+  "name": "datealive",
+  "version": "1.4.0a",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "snowylight/datealivebalatro",
+      "commit": "6dc6e3b95ab0cffa3d18945e92c198f725347473"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/snowylight/datealivebalatro"
+}
