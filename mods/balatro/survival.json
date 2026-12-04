@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "survival",
+  "game": "balatro",
+  "name": "Survival",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Aurelius7309/Survival",
+      "commit": "cb3b78cb347111b148646c81f82d72b0a13a45c7"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Aurelius7309/Survival"
+}

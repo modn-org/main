@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "math-blinds",
+  "game": "balatro",
+  "name": "MathBlinds",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Bazinga9000/MathBlinds",
+      "commit": "8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/Bazinga9000/MathBlinds"
+}
