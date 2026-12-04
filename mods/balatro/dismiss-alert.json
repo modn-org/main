@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "dismiss-alert",
+  "game": "balatro",
+  "name": "DismissAlert",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Breezebuilder/DismissAlert",
+      "commit": "391f0d848d8d2ae8739c55d239fa0125b222338b"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Breezebuilder/DismissAlert"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "balatro-stats",
+  "game": "balatro",
+  "name": "Balatro Stats",
+  "version": "0.3.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "jagodben/Balatro-Record-Stats-Mod",
+      "commit": "3823684318cf1774e798c6248e98da88b3530b7c"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/jagodben/Balatro-Record-Stats-Mod"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "neow-blessings",
+  "game": "balatro",
+  "name": "NeowBlessings",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "kjossul/NeowBlessings",
+      "commit": "51da84d65c42bc63631a12683374e3dd02d7ad9d"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/kjossul/NeowBlessings"
+}

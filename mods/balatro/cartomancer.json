@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "cartomancer",
+  "game": "balatro",
+  "name": "Cartomancer",
+  "version": "4.17.9",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "stupxd/Cartomancer",
+      "commit": "f328d4684c9e404062cff840b7a8b5e815a61e1f"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/stupxd/Cartomancer"
+}

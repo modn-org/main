@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "id": "balatro-multiplayer-pvp",
+  "game": "balatro",
+  "name": "MultiplayerPvP",
+  "version": "1.0.8",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Balatro-Multiplayer/BalatroMultiplayerPvP",
+      "commit": "9e54f17178ceea7ec7bf5d96e11d70a8a4f0a8f2"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded",
+    "balatro-multiplayer-api"
+  ],
+  "homepage": "https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP"
+}

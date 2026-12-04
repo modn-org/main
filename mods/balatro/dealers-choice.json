@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "dealers-choice",
+  "game": "balatro",
+  "name": "Dealer's Choice",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "mysteryAftermath/dealers-choice",
+      "commit": "f26ae58aa5968e6c930dbebbaa3fb760b0f6a9fe"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/mysteryAftermath/dealers-choice"
+}

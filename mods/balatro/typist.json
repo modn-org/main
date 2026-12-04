@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "typist",
+  "game": "balatro",
+  "name": "typist",
+  "version": "2.3.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "kasimeka/balatro-typist-mod",
+      "commit": "5aff78725b1e27c0c9c3233e331ff44bc2af0a78"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/kasimeka/balatro-typist-mod"
+}

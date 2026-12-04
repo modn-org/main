@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "joker-display",
+  "game": "balatro",
+  "name": "JokerDisplay",
+  "version": "2.0.9",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "nh6574/JokerDisplay",
+      "commit": "6fc0fcaa4768ad2b1fb8c3acfed6268182a06e8c"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/nh6574/JokerDisplay"
+}

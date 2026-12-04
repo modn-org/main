@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "mor-jokers",
+  "game": "balatro",
+  "name": "Mor_Jokers",
+  "version": "4.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "morpline/morjokers",
+      "commit": "1d6514a1c8dd617d18d5d6ee0bb8c6615072d826"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/morpline/morjokers"
+}

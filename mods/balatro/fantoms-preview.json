@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "fantoms-preview",
+  "game": "balatro",
+  "name": "Fantoms Preview",
+  "version": "2.5.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Fantom-Balatro/Fantoms-Preview",
+      "commit": "ade1c0d89b80133ca8c569e948fb86c149296c4c"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Fantom-Balatro/Fantoms-Preview"
+}

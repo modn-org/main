@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "sdm0s-stuff",
+  "game": "balatro",
+  "name": "SDM_0's Stuff",
+  "version": "1.7.3a",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SDM0/SDM_0-s-Stuff",
+      "commit": "3a0e52b671c71911bfd8780a21450db0a94f9b72"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/SDM0/SDM_0-s-Stuff"
+}

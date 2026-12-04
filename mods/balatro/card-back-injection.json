@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "card-back-injection",
+  "game": "balatro",
+  "name": "CardBackInjection",
+  "version": "2.1.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Ken-Shi/Balatro_CardBackInjection",
+      "commit": "96eea64a8734f243e9004bb138d4f501e487b769"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Ken-Shi/Balatro_CardBackInjection"
+}

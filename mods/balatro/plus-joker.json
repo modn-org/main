@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "plus-joker",
+  "game": "balatro",
+  "name": "Plus Joker",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "msf1zz/plusjoker",
+      "commit": "564f4d4f1005e7821628e0974261a3333ad4a866"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/msf1zz/plusjoker"
+}

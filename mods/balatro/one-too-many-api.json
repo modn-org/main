@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "one-too-many-api",
+  "game": "balatro",
+  "name": "One Too Many API",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "RakibRyan/after-five-api",
+      "commit": "4280237dd66a4902479781d3724fa6268465c908"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/RakibRyan/after-five-api"
+}

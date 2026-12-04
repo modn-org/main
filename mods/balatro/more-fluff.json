@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "more-fluff",
+  "game": "balatro",
+  "name": "More Fluff",
+  "version": "1.9.99999",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "notmario/MoreFluff",
+      "commit": "7743a258c2e9397f11ee54e09499e7d749b1f79f"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/notmario/MoreFluff"
+}

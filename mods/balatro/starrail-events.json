@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "starrail-events",
+  "game": "balatro",
+  "name": "starrailevents",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "snowylight/starrailevents",
+      "commit": "7b39b09f7d8fd8028ac544e3821ca344b4036cca"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/snowylight/starrailevents"
+}

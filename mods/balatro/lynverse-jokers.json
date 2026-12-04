@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "lynverse-jokers",
+  "game": "balatro",
+  "name": "Lynverse Jokers",
+  "version": "2.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "AlexyoTheFirst/Lynverse-Jokers",
+      "commit": "7fb73bca58f5fbbf5a8e97a813aa28f42e288305"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/AlexyoTheFirst/Lynverse-Jokers"
+}

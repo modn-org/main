@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "jank-jonklers",
+  "game": "balatro",
+  "name": "JankJonklers",
+  "version": "0.21",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SpikeOf2010/JankJonklers",
+      "commit": "320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/SpikeOf2010/JankJonklers"
+}

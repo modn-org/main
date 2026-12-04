@@ -4,7 +4,7 @@ local dir = mods_host.directory
 local policy = {
     game_id = "balatro",
     api_version = mods_host.api_version,
-    version = "0.3.0",
+    version = "0.4.0",
     marker = "Balatro.exe",
 }
 
@@ -51,7 +51,9 @@ local function is_save_or_settings(relative)
     if parts[1] == "1" or parts[1] == "2" or parts[1] == "3" then return true end
     for _, part in ipairs(parts) do
         local name = lower(part)
-        if string.sub(name, -4) == ".jkr" or string.sub(name, 1, 8) == "settings" then
+        if string.sub(name, -4) == ".jkr"
+            or name == "settings.jkr"
+            or string.sub(name, 1, 13) == "settings.jkr." then
             return true
         end
     end
@@ -144,6 +146,74 @@ local function is_native_only(files)
     return has_injector
 end
 
+local GENERIC_JSON = {
+    ["manifest.json"] = true,
+    ["metadata.json"] = true,
+    ["mod.json"] = true,
+    ["smods.json"] = true,
+    ["smods-metadata.json"] = true,
+    ["data.json"] = true,
+    ["package.json"] = true,
+}
+
+local GENERIC_LUA = {
+    ["main.lua"] = true,
+    ["mod.lua"] = true,
+    ["smods.lua"] = true,
+    ["steamodded.lua"] = true,
+    ["init.lua"] = true,
+    ["config.lua"] = true,
+    ["index.lua"] = true,
+    ["preflight.lua"] = true,
+    ["nativefs.lua"] = true,
+    ["settings.lua"] = true,
+    ["functions.lua"] = true,
+    ["overrides.lua"] = true,
+    ["jokerdisplay_definitions.lua"] = true,
+}
+
+local function safe_folder_stem(stem)
+    if stem == "" or stem == "." or stem == ".." then return nil end
+    if string.sub(stem, 1, 1) == "." then return nil end
+    if string.match(stem, "^[A-Za-z0-9._-]+$") == nil then return nil end
+    return stem
+end
+
+local function flat_mod_folder_name(files)
+    local json_candidates, lua_candidates, all_paths = {}, {}, {}
+    for _, file in ipairs(files) do
+        table.insert(all_paths, file.source)
+        if not string.find(file.source, "/", 1, true) then
+            local name = file.source
+            local low = lower(name)
+            if string.sub(low, -5) == ".json" and not GENERIC_JSON[low] then
+                local stem = safe_folder_stem(string.sub(name, 1, -6))
+                if stem ~= nil then table.insert(json_candidates, stem) end
+            elseif string.sub(low, -4) == ".lua" and not GENERIC_LUA[low] then
+                local stem = safe_folder_stem(string.sub(name, 1, -5))
+                if stem ~= nil then table.insert(lua_candidates, stem) end
+            end
+        end
+    end
+    if #json_candidates > 0 then
+        table.sort(json_candidates)
+        return json_candidates[1]
+    end
+    if #lua_candidates > 0 then
+        table.sort(lua_candidates)
+        return lua_candidates[1]
+    end
+    table.sort(all_paths)
+    local hash = 2166136261
+    for _, path in ipairs(all_paths) do
+        for i = 1, #path do
+            hash = (hash * 31 + string.byte(path, i)) % 4294967296
+        end
+        hash = (hash * 31 + 10) % 4294967296
+    end
+    return string.format("mod-%08x", hash)
+end
+
 local function classify_folder(inner, folder)
     if is_steamodded_tree(inner) then
         return { kind = "smods", destination = "smods", files = inner, prefix = "" }
@@ -167,7 +237,18 @@ local function classify(files, allow_wrapper)
         return { kind = "native", destination = "", files = files, prefix = "" }
     end
     local tops = top_names(files)
-    if #tops ~= 1 then return nil, "MULTIPLE_TOP_LEVEL_ROOTS" end
+    if #tops ~= 1 then
+        if is_mod_folder(files) then
+            local kind = has_root_file(files, "lovely.toml") and "lovely" or "mod"
+            return {
+                kind = kind,
+                destination = flat_mod_folder_name(files),
+                files = files,
+                prefix = "",
+            }
+        end
+        return nil, "MULTIPLE_TOP_LEVEL_ROOTS"
+    end
     local top = tops[1]
     if all_under(files, top) then
         local inner = relative_to(files, top)

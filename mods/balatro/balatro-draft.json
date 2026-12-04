@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "balatro-draft",
+  "game": "balatro",
+  "name": "Drafting",
+  "version": "1.0.0dev",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "thaeta-of-diamonds/Balatro-Draft",
+      "commit": "7ae347d055380132ae42a926d6bd8ef0a4abb364"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/thaeta-of-diamonds/Balatro-Draft"
+}

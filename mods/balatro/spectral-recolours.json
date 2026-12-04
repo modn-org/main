@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "spectral-recolours",
+  "game": "balatro",
+  "name": "Spectral Recolours",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Eremel/SpectralRecolours",
+      "commit": "e3f6a4d1e008118d32fc570b9796f7c4018a1557"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/Eremel/SpectralRecolours"
+}

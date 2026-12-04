@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "house-of-hearts",
+  "game": "balatro",
+  "name": "House of Hearts",
+  "version": "1.8.2",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "plagger7/house-of-hearts",
+      "commit": "791e3c308d982e2340ce5b6e376ae56dd3cf37c1"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/plagger7/house-of-hearts"
+}

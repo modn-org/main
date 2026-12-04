@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "six-suits",
+  "game": "balatro",
+  "name": "Six Suits",
+  "version": "1.2.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Aurelius7309/SixSuits",
+      "commit": "d2044ee3590d7598cc9e4df6739aa8e3ee4b1258"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Aurelius7309/SixSuits"
+}

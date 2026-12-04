@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "mikas-mod-collection",
+  "game": "balatro",
+  "name": "MikasModCollection",
+  "version": "0.13.3",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "MikaSchoenmakers/MikasBalatro",
+      "commit": "496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/MikaSchoenmakers/MikasBalatro"
+}

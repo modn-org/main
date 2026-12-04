@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "amplified-screen-shake",
+  "game": "balatro",
+  "name": "Amplied Screen Shake",
+  "version": "1.0.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "developerrowan/amplifiedscreenshake",
+      "commit": "06bd5157fbe72c4aba5a3ed7602d5647d08889e5"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/developerrowan/amplifiedscreenshake"
+}

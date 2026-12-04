@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "cardsharp",
+  "game": "balatro",
+  "name": "Cardsharp",
+  "version": "1.0.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "ErikDombi/Cardsharp",
+      "commit": "7f824f02a9bf34846906de968ac59612d4eb7bec"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/ErikDombi/Cardsharp"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "blueprint",
+  "game": "balatro",
+  "name": "Blueprint",
+  "version": "3.3.3",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "stupxd/Blueprint",
+      "commit": "0d900d8bde09f8685f1e0df823a243bf122f8ea8"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/stupxd/Blueprint"
+}

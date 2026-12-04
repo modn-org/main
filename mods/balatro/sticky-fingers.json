@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "sticky-fingers",
+  "game": "balatro",
+  "name": "Sticky Fingers",
+  "version": "1.4.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "eramdam/sticky-fingers",
+      "commit": "4a73d330ccf6c1684d63292148db2745eaf368a6"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/eramdam/sticky-fingers"
+}

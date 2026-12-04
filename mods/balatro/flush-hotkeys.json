@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "flush-hotkeys",
+  "game": "balatro",
+  "name": "Flush Hotkeys",
+  "version": "1.0.7",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Agoraaa/FlushHotkeys",
+      "commit": "2f0a91f31a68934fa4784d4718aa4a5afc583c83"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Agoraaa/FlushHotkeys"
+}

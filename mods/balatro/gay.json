@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "id": "gay",
+  "game": "balatro",
+  "name": "Gay",
+  "version": "0.6.9",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "heyimkyu/balatro-gay",
+      "commit": "0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [],
+  "homepage": "https://github.com/heyimkyu/balatro-gay"
+}

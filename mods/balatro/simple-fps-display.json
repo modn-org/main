@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "simple-fps-display",
+  "game": "balatro",
+  "name": "FPS Display",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "RakibRyan/simple-fps-display-balatro",
+      "commit": "245cb8408918bb12fb8c48b032a7c3c5fd38d2ab"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/RakibRyan/simple-fps-display-balatro"
+}

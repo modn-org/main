@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "sculio",
+  "game": "balatro",
+  "name": "Sculio",
+  "version": "1.7.7",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "crmykybord/Sculio",
+      "commit": "726891eb7289a3af84c47c82dc0c210efe062afe"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/crmykybord/Sculio"
+}
