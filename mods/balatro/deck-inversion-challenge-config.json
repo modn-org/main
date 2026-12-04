@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "deck-inversion-challenge-config",
+  "game": "balatro",
+  "name": "Deck Inversion Challenge Konfiguration",
+  "version": "0.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "tgreenmonkey/Deck-Inversion-Challenge-Konfiguration",
+      "commit": "84057c518aa02c306da4d29bf39bbb474f1b7607"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration"
+}

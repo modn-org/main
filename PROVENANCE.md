@@ -223,8 +223,16 @@ rollback also remove the empty directories that Modn created.
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
@@ -239,8 +247,16 @@ rollback also remove the empty directories that Modn created.
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
 | `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
@@ -262,8 +278,16 @@ rollback also remove the empty directories that Modn created.
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
@@ -278,8 +302,16 @@ rollback also remove the empty directories that Modn created.
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | Unspecified | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | Unspecified | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
+| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | Unspecified | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
+| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
 download of the Windows ZIP. Lovely is a native injector: it installs
@@ -291,7 +323,7 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
 
-On 2026-12-04, 59 community Balatro mods sourced from
+On 2026-12-04, 63 community Balatro mods sourced from
 [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
 GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
 was inspected at its pinned commit to confirm regular-file-only trees (no

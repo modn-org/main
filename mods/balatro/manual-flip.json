@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "manual-flip",
+  "game": "balatro",
+  "name": "Manual Flip",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SSYANGCHN/ManualFlip",
+      "commit": "e261b4b7c21c7c0692c2ceef9aaf58c889399c81"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/SSYANGCHN/ManualFlip"
+}
