@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "joker-evolution",
+  "game": "balatro",
+  "name": "Joker Evolution",
+  "version": "1.2.3d",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SDM0/Joker-Evolution",
+      "commit": "0522c57ad6db4de383e1bfc838c5fad0a2acd46b"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/SDM0/Joker-Evolution"
+}

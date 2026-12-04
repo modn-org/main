@@ -160,6 +160,31 @@ rollback also remove the empty directories that Modn created.
 | --- | --- | --- | --- | --- | --- |
 | `lovely` | 0.10.0 | github-release | [ethangreen-dev/lovely-injector](https://github.com/ethangreen-dev/lovely-injector) | MIT | tag `v0.10.0`, asset `lovely-x86_64-pc-windows-msvc.zip`, SHA-256 `7f481f984ab8ee633c90ce18220c88a2da8f93ca86b6c3e3ff70a725c05807ab` |
 | `steamodded` | 26.1002.0 | git | [Steamodded/smods](https://github.com/Steamodded/smods) | GPL-3.0 | tag `26.1002.0`, commit `af0fdb1eb2c9e191262c128bc88bbc4da991e12d` |
+| `balatro-draft` | 1.0.0dev | git | [thaeta-of-diamonds/Balatro-Draft](https://github.com/thaeta-of-diamonds/Balatro-Draft) | Unspecified | commit `7ae347d055380132ae42a926d6bd8ef0a4abb364` |
+| `balatro-multiplayer-api` | 1.0.8 | git | [Balatro-Multiplayer/BalatroMultiplayerAPI](https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI) | GPL-3.0 | commit `8e106e2feb33d2fd8817a7fe9b0d9f058e9b3500` |
+| `balatro-multiplayer-pvp` | 1.0.8 | git | [Balatro-Multiplayer/BalatroMultiplayerPvP](https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP) | GPL-3.0 | commit `9e54f17178ceea7ec7bf5d96e11d70a8a4f0a8f2` |
+| `balatro-plus` | 1.0.2-a | git | [SomeCoder99/balatro-plus](https://github.com/SomeCoder99/balatro-plus) | Unspecified | commit `6ebf7156012481242adc0d9e12537dcf387173f1` |
+| `blueprint` | 3.3.3 | git | [stupxd/Blueprint](https://github.com/stupxd/Blueprint) | GPL-3.0 | commit `0d900d8bde09f8685f1e0df823a243bf122f8ea8` |
+| `brainstorm` | 1.1.0-alpha | git | [OceanRamen/Brainstorm](https://github.com/OceanRamen/Brainstorm) | MPL-2.0 | commit `9a8fd6a0b9db081087c3359f7fdb9326e58503f9` |
+| `card-sleeves` | 1.9.4 | git | [larswijn/CardSleeves](https://github.com/larswijn/CardSleeves) | GPL-3.0 | commit `f655dfc5687c84592dcd558b49e2bd06a61a74eb` |
+| `cartomancer` | 4.17.9 | git | [stupxd/Cartomancer](https://github.com/stupxd/Cartomancer) | GPL-3.0 | commit `f328d4684c9e404062cff840b7a8b5e815a61e1f` |
+| `debug-plus` | 1.6.0~dev | git | [WilsontheWolf/DebugPlus](https://github.com/WilsontheWolf/DebugPlus) | MPL-2.0 | commit `77e494b68126ef77a2f3c6cea8f025fc577004f9` |
+| `dismiss-alert` | 1.0.0 | git | [Breezebuilder/DismissAlert](https://github.com/Breezebuilder/DismissAlert) | GPL-3.0 | commit `391f0d848d8d2ae8739c55d239fa0125b222338b` |
+| `fantoms-preview` | 2.5.0 | git | [Fantom-Balatro/Fantoms-Preview](https://github.com/Fantom-Balatro/Fantoms-Preview) | Unspecified | commit `ade1c0d89b80133ca8c569e948fb86c149296c4c` |
+| `flush-hotkeys` | 1.0.7 | git | [Agoraaa/FlushHotkeys](https://github.com/Agoraaa/FlushHotkeys) | MIT | commit `2f0a91f31a68934fa4784d4718aa4a5afc583c83` |
+| `handy` | 2.0.8 | git | [SleepyG11/HandyBalatro](https://github.com/SleepyG11/HandyBalatro) | GPL-3.0 | commit `3febfc63056062269ded8648273d6cc4987c19f7` |
+| `joker-display` | 2.0.9 | git | [nh6574/JokerDisplay](https://github.com/nh6574/JokerDisplay) | GPL-3.0 | commit `6fc0fcaa4768ad2b1fb8c3acfed6268182a06e8c` |
+| `joker-evolution` | 1.2.3d | git | [SDM0/Joker-Evolution](https://github.com/SDM0/Joker-Evolution) | Unspecified | commit `0522c57ad6db4de383e1bfc838c5fad0a2acd46b` |
+| `malverk` | 1.1.5 | git | [Eremel/Malverk](https://github.com/Eremel/Malverk) | GPL-3.0 | commit `6eebce050a591e80bc4962f30d200a718ac68943` |
+| `more-fluff` | 1.9.99999 | git | [notmario/MoreFluff](https://github.com/notmario/MoreFluff) | Unspecified | commit `7743a258c2e9397f11ee54e09499e7d749b1f79f` |
+| `saturn` | 0.2.2-E-ALPHA | git | [OceanRamen/Saturn](https://github.com/OceanRamen/Saturn) | GPL-3.0 | commit `f74be8305d871af5ecd3467ab6c88591732d8919` |
+| `sculio` | 1.7.7 | git | [crmykybord/Sculio](https://github.com/crmykybord/Sculio) | Unspecified | commit `726891eb7289a3af84c47c82dc0c210efe062afe` |
+| `sdm0s-stuff` | 1.7.3a | git | [SDM0/SDM_0-s-Stuff](https://github.com/SDM0/SDM_0-s-Stuff) | Unspecified | commit `3a0e52b671c71911bfd8780a21450db0a94f9b72` |
+| `six-suits` | 1.2.1 | git | [Aurelius7309/SixSuits](https://github.com/Aurelius7309/SixSuits) | GPL-3.0 | commit `d2044ee3590d7598cc9e4df6739aa8e3ee4b1258` |
+| `stickers-always-shown` | 1.4.0 | git | [SirMaiquis/Balatro-Stickers-Always-Shown](https://github.com/SirMaiquis/Balatro-Stickers-Always-Shown) | MIT | commit `8bc6d74796aee5e78e817591ea42575099519964` |
+| `sticky-fingers` | 1.4.1 | git | [eramdam/sticky-fingers](https://github.com/eramdam/sticky-fingers) | Unspecified | commit `4a73d330ccf6c1684d63292148db2745eaf368a6` |
+| `system-clock` | 1.7.1 | git | [Breezebuilder/SystemClock](https://github.com/Breezebuilder/SystemClock) | GPL-3.0 | commit `be74324220b42f066309dbb9edbbfd45453435d7` |
+| `typist` | 2.3.0 | git | [kasimeka/balatro-typist-mod](https://github.com/kasimeka/balatro-typist-mod) | GPL-3.0 | commit `5aff78725b1e27c0c9c3233e331ff44bc2af0a78` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
 download of the Windows ZIP. Lovely is a native injector: it installs
@@ -170,6 +195,16 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 `Steamodded/smods` and installs the tree under the Balatro content root
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
+
+On 2026-12-04, 25 community Balatro mods sourced from
+[jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
+GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
+was inspected at its pinned commit to confirm regular-file-only trees (no
+symbolic links or submodules), no executable payloads, and a root `lovely.toml`
+or mod manifest JSON. `games/balatro/module.lua` was updated to `0.4.0` to
+classify flat-root mod repositories and to narrow `is_save_or_settings` to
+Balatro save slots (`1/`, `2/`, `3/`) and `.jkr` files rather than blocking mod
+assets or configs named `settings.*`.
 
 ## Rehash to contract v2
 

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "saturn",
+  "game": "balatro",
+  "name": "Saturn",
+  "version": "0.2.2-E-ALPHA",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "OceanRamen/Saturn",
+      "commit": "f74be8305d871af5ecd3467ab6c88591732d8919"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/OceanRamen/Saturn"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "system-clock",
+  "game": "balatro",
+  "name": "SystemClock",
+  "version": "1.7.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Breezebuilder/SystemClock",
+      "commit": "be74324220b42f066309dbb9edbbfd45453435d7"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Breezebuilder/SystemClock"
+}

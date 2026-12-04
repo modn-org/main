@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "debug-plus",
+  "game": "balatro",
+  "name": "DebugPlus",
+  "version": "1.6.0~dev",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "WilsontheWolf/DebugPlus",
+      "commit": "77e494b68126ef77a2f3c6cea8f025fc577004f9"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/WilsontheWolf/DebugPlus"
+}

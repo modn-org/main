@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "handy",
+  "game": "balatro",
+  "name": "Handy",
+  "version": "2.0.8",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SleepyG11/HandyBalatro",
+      "commit": "3febfc63056062269ded8648273d6cc4987c19f7"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/SleepyG11/HandyBalatro"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "brainstorm",
+  "game": "balatro",
+  "name": "Brainstorm",
+  "version": "1.1.0-alpha",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "OceanRamen/Brainstorm",
+      "commit": "9a8fd6a0b9db081087c3359f7fdb9326e58503f9"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/OceanRamen/Brainstorm"
+}

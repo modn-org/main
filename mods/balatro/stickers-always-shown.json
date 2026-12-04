@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "stickers-always-shown",
+  "game": "balatro",
+  "name": "Stickers Always Shown",
+  "version": "1.4.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SirMaiquis/Balatro-Stickers-Always-Shown",
+      "commit": "8bc6d74796aee5e78e817591ea42575099519964"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/SirMaiquis/Balatro-Stickers-Always-Shown"
+}

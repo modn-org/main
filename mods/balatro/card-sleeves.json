@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "card-sleeves",
+  "game": "balatro",
+  "name": "Card Sleeves",
+  "version": "1.9.4",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "larswijn/CardSleeves",
+      "commit": "f655dfc5687c84592dcd558b49e2bd06a61a74eb"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/larswijn/CardSleeves"
+}

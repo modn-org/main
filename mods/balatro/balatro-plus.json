@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "balatro-plus",
+  "game": "balatro",
+  "name": "Balatro+",
+  "version": "1.0.2-a",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "SomeCoder99/balatro-plus",
+      "commit": "6ebf7156012481242adc0d9e12537dcf387173f1"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/SomeCoder99/balatro-plus"
+}

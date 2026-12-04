@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "balatro-multiplayer-api",
+  "game": "balatro",
+  "name": "Multiplayer API",
+  "version": "1.0.8",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Balatro-Multiplayer/BalatroMultiplayerAPI",
+      "commit": "8e106e2feb33d2fd8817a7fe9b0d9f058e9b3500"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI"
+}
