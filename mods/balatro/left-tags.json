@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "left-tags",
+  "game": "balatro",
+  "name": "Left Tags",
+  "version": "1.2.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "andy-balatro/Left-Tags",
+      "commit": "2a596f7e9d5e603d9aa44fb18679eaa463f51692"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/andy-balatro/Left-Tags"
+}

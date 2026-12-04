@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "balatroman",
+  "game": "balatro",
+  "name": "I wanna be the balatroman",
+  "version": "0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Gahxzafe/I-wanna-be-the-balatroman",
+      "commit": "6befea90e3c6620007dfae58eeca0de9dfba2930"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/Gahxzafe/I-wanna-be-the-balatroman"
+}

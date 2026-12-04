@@ -202,6 +202,10 @@ rollback also remove the empty directories that Modn created.
 | `foresight` | 1.0.0 | git | [ErikDombi/Foresight](https://github.com/ErikDombi/Foresight) | Unspecified | commit `31dabff7deb939c79db92eb054006da01d5d5507` |
 | `re-blue-stake` | 0.2.1 | git | [wingedcatgirl/re-Blue-Stake](https://github.com/wingedcatgirl/re-Blue-Stake) | Unspecified | commit `96b52f714219c6a90298b59ac00b2631ac6be7a4` |
 | `shop-curator` | 1.2.0 | git | [BaconRollz14/balatro-shop-curator](https://github.com/BaconRollz14/balatro-shop-curator) | Unspecified | commit `7a0ce3df12538ad46ab68cd7cb9945ac0282e4df` |
+| `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
+| `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
+| `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
+| `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
 download of the Windows ZIP. Lovely is a native injector: it installs
@@ -213,7 +217,7 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
 
-On 2026-12-04, 42 community Balatro mods sourced from
+On 2026-12-04, 46 community Balatro mods sourced from
 [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
 GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
 was inspected at its pinned commit to confirm regular-file-only trees (no

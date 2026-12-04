@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "badlatro",
+  "game": "balatro",
+  "name": "Badlatro",
+  "version": "0.0.1~ALPHA",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "CrazyCat911/Badlatro",
+      "commit": "d46ef89dbebc58c6b68c6b54b2e1659245d94933"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/CrazyCat911/Badlatro"
+}
