@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "harambes-chosen",
+  "game": "balatro",
+  "name": "Harambe's Chosen",
+  "version": "1.0.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "JulianDeclercq/harambes-chosen",
+      "commit": "46443f892f49e53e70cf304d4f1fdb222ccfb6df"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/JulianDeclercq/harambes-chosen"
+}
