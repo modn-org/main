@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "id": "deselect-all",
+  "game": "balatro",
+  "name": "Deselect All",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Zei33/deselect-all-balamod",
+      "commit": "5c996fca3196ef5962b0571ffdb85f98d9801a31"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [],
+  "homepage": "https://github.com/Zei33/deselect-all-balamod"
+}

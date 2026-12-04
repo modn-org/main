@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "id": "balatro-safety",
+  "game": "balatro",
+  "name": "Balatro Safety",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Zei33/balatro-safety-balamod",
+      "commit": "33908ec744c32eacf7674daf3857e75989f072a4"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [],
+  "homepage": "https://github.com/Zei33/balatro-safety-balamod"
+}
