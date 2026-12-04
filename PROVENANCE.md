@@ -185,6 +185,19 @@ rollback also remove the empty directories that Modn created.
 | `sticky-fingers` | 1.4.1 | git | [eramdam/sticky-fingers](https://github.com/eramdam/sticky-fingers) | Unspecified | commit `4a73d330ccf6c1684d63292148db2745eaf368a6` |
 | `system-clock` | 1.7.1 | git | [Breezebuilder/SystemClock](https://github.com/Breezebuilder/SystemClock) | GPL-3.0 | commit `be74324220b42f066309dbb9edbbfd45453435d7` |
 | `typist` | 2.3.0 | git | [kasimeka/balatro-typist-mod](https://github.com/kasimeka/balatro-typist-mod) | GPL-3.0 | commit `5aff78725b1e27c0c9c3233e331ff44bc2af0a78` |
+| `balatro-stats` | 0.3.0 | git | [jagodben/Balatro-Record-Stats-Mod](https://github.com/jagodben/Balatro-Record-Stats-Mod) | Unspecified | commit `3823684318cf1774e798c6248e98da88b3530b7c` |
+| `cardsharp` | 1.0.1 | git | [ErikDombi/Cardsharp](https://github.com/ErikDombi/Cardsharp) | MIT | commit `7f824f02a9bf34846906de968ac59612d4eb7bec` |
+| `dealers-choice` | 1.1.0 | git | [mysteryAftermath/dealers-choice](https://github.com/mysteryAftermath/dealers-choice) | GPL-3.0 | commit `f26ae58aa5968e6c930dbebbaa3fb760b0f6a9fe` |
+| `go-to-bed-minty` | 1.1.1 | git | [wingedcatgirl/Go-To-Bed--Minty](https://github.com/wingedcatgirl/Go-To-Bed--Minty) | Unspecified | commit `3899f54f00c67a8ffd4191cd3bb07b1ecacc2ac4` |
+| `joker-sell-value` | 1.3.0 | git | [OppositeWolf770/JokerSellValue](https://github.com/OppositeWolf770/JokerSellValue) | Unspecified | commit `418806fc7554c20ed29266a991e96e3be483a861` |
+| `menthol` | 1.0.1~BETA-20260802 | git | [wingedcatgirl/Menthol](https://github.com/wingedcatgirl/Menthol) | NOASSERTION | commit `84df1e43cb44eefc8c57c0efae120e2580e6d487` |
+| `milatro` | 1.1.0 | git | [milankapitein/milatro-mod](https://github.com/milankapitein/milatro-mod) | Unspecified | commit `388996717a45404d0078eaa8ff6345d220dd5d20` |
+| `opandoras-box` | 1.0.0 | git | [ohpahn/opandoras-box](https://github.com/ohpahn/opandoras-box) | Unspecified | commit `290101d2b62d7d24b0cb85abb9ac411bb88ec66f` |
+| `planet-card-cash-out` | 1.0.0 | git | [antler5/Balatro-Planet-Card-Cash-Out-Mod](https://github.com/antler5/Balatro-Planet-Card-Cash-Out-Mod) | GPL-3.0 | commit `06072e2e36eeaa2a4213c3cbcfbf2f31c5032436` |
+| `planet-x` | 0.1.0 | git | [RenSnek/PlanetX](https://github.com/RenSnek/PlanetX) | Unspecified | commit `1e513574e1625bbdc96beff4b738c17d600552aa` |
+| `re-unlock-all` | 1.1.2 | git | [wingedcatgirl/re-Unlock-All](https://github.com/wingedcatgirl/re-Unlock-All) | NOASSERTION | commit `3d7a193197a16d3a9dd075dd18bd1c53afc0726b` |
+| `simple-fps-display` | 1.0.0 | git | [RakibRyan/simple-fps-display-balatro](https://github.com/RakibRyan/simple-fps-display-balatro) | Unspecified | commit `245cb8408918bb12fb8c48b032a7c3c5fd38d2ab` |
+| `spectrum-framework` | 1.0.0~BETA-20250904 | git | [wingedcatgirl/SpectrumFramework](https://github.com/wingedcatgirl/SpectrumFramework) | NOASSERTION | commit `ad536b5e738daaa555bca899377aef183924924b` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
 download of the Windows ZIP. Lovely is a native injector: it installs
@@ -196,7 +209,7 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
 
-On 2026-12-04, 25 community Balatro mods sourced from
+On 2026-12-04, 38 community Balatro mods sourced from
 [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
 GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
 was inspected at its pinned commit to confirm regular-file-only trees (no

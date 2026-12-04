@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "planet-card-cash-out",
+  "game": "balatro",
+  "name": "Planet Card Cash-Out Mod",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "antler5/Balatro-Planet-Card-Cash-Out-Mod",
+      "commit": "06072e2e36eeaa2a4213c3cbcfbf2f31c5032436"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/antler5/Balatro-Planet-Card-Cash-Out-Mod"
+}

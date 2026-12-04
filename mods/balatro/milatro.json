@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "milatro",
+  "game": "balatro",
+  "name": "Milatro",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "milankapitein/milatro-mod",
+      "commit": "388996717a45404d0078eaa8ff6345d220dd5d20"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/milankapitein/milatro-mod"
+}

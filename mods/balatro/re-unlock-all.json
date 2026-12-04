@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "re-unlock-all",
+  "game": "balatro",
+  "name": "re:Unlock All",
+  "version": "1.1.2",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "wingedcatgirl/re-Unlock-All",
+      "commit": "3d7a193197a16d3a9dd075dd18bd1c53afc0726b"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/wingedcatgirl/re-Unlock-All"
+}

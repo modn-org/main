@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "spectrum-framework",
+  "game": "balatro",
+  "name": "Spectrum Framework",
+  "version": "1.0.0~BETA-20250904",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "wingedcatgirl/SpectrumFramework",
+      "commit": "ad536b5e738daaa555bca899377aef183924924b"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/wingedcatgirl/SpectrumFramework"
+}

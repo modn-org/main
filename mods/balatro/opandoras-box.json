@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "opandoras-box",
+  "game": "balatro",
+  "name": "Opandoras Box",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "ohpahn/opandoras-box",
+      "commit": "290101d2b62d7d24b0cb85abb9ac411bb88ec66f"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/ohpahn/opandoras-box"
+}

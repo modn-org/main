@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "menthol",
+  "game": "balatro",
+  "name": "Menthol",
+  "version": "1.0.1~BETA-20260802",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "wingedcatgirl/Menthol",
+      "commit": "84df1e43cb44eefc8c57c0efae120e2580e6d487"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/wingedcatgirl/Menthol"
+}

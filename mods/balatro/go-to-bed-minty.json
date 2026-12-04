@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "go-to-bed-minty",
+  "game": "balatro",
+  "name": "Go to bed, Minty",
+  "version": "1.1.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "wingedcatgirl/Go-To-Bed--Minty",
+      "commit": "3899f54f00c67a8ffd4191cd3bb07b1ecacc2ac4"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/wingedcatgirl/Go-To-Bed--Minty"
+}

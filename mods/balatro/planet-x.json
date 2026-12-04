@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "planet-x",
+  "game": "balatro",
+  "name": "Planet X",
+  "version": "0.1.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "RenSnek/PlanetX",
+      "commit": "1e513574e1625bbdc96beff4b738c17d600552aa"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/RenSnek/PlanetX"
+}
