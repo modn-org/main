@@ -229,6 +229,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
@@ -237,6 +240,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
@@ -257,6 +263,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
@@ -265,6 +274,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
 | `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
@@ -292,6 +304,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
@@ -300,6 +315,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
@@ -320,6 +338,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | Unspecified | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
 | `one-too-many-api` | 1.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `4280237dd66a4902479781d3724fa6268465c908` |
 | `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
@@ -328,6 +349,9 @@ rollback also remove the empty directories that Modn created.
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | Unspecified | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | Unspecified | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
+| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
 download of the Windows ZIP. Lovely is a native injector: it installs
@@ -339,7 +363,7 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
 
-On 2026-12-04, 65 community Balatro mods sourced from
+On 2026-12-04, 68 community Balatro mods sourced from
 [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
 GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
 was inspected at its pinned commit to confirm regular-file-only trees (no

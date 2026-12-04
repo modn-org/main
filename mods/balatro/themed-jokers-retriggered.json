@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "themed-jokers-retriggered",
+  "game": "balatro",
+  "name": "Themed Jokers: Retriggered",
+  "version": "0.1.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "blizzowx/balatro---themed-jokers",
+      "commit": "4215491dffe2ab17f403f32cfedc7fa32617021c"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/blizzowx/balatro---themed-jokers"
+}
