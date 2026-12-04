@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "balaquints",
+  "game": "balatro",
+  "name": "BalaQuints",
+  "version": "1.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "Luuumine/BalaQuints",
+      "commit": "cf284d9f0622a59b5e442a8e2621b8e032cd580c"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "malverk"
+  ],
+  "homepage": "https://github.com/Luuumine/BalaQuints"
+}

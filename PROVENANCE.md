@@ -213,11 +213,19 @@ rollback also remove the empty directories that Modn created.
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
 | `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
+| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
+| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | Unspecified | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
+| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | Unspecified | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
+| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
 | `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
 | `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
+| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
+| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | Unspecified | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
+| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | Unspecified | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
+| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
 | `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
@@ -230,11 +238,19 @@ rollback also remove the empty directories that Modn created.
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
 | `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
+| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
+| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | Unspecified | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
+| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | Unspecified | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
+| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
 | `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
 | `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | Unspecified | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
 | `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
 | `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
+| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
+| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | Unspecified | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
+| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | Unspecified | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
+| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
 | `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
@@ -247,7 +263,7 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
 
-On 2026-12-04, 54 community Balatro mods sourced from
+On 2026-12-04, 58 community Balatro mods sourced from
 [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
 GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
 was inspected at its pinned commit to confirm regular-file-only trees (no

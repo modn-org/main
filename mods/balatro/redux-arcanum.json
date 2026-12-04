@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "redux-arcanum",
+  "game": "balatro",
+  "name": "Redux Arcanum",
+  "version": "2.0.3",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "jumbocarrot0/Redux-Arcanum",
+      "commit": "45bfdf552d615f4c6ef604111498d322a5a83fbd"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/jumbocarrot0/Redux-Arcanum"
+}
