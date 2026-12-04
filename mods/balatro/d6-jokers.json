@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "d6-jokers",
+  "game": "balatro",
+  "name": "D6 Jokers",
+  "version": "0.7.22",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "GauntletGames-2086/D6-Jokers",
+      "commit": "ac2a2ae675aa81525fefefb7d07136b307f7aa9b"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/GauntletGames-2086/D6-Jokers"
+}

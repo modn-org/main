@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "distro",
+  "game": "balatro",
+  "name": "Distro",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "dvrp0/distro",
+      "commit": "ecfb89c04be88f43633b88f3ee9f24c50bc7e510"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely"
+  ],
+  "homepage": "https://github.com/dvrp0/distro"
+}
