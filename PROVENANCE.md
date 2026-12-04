@@ -198,6 +198,10 @@ rollback also remove the empty directories that Modn created.
 | `re-unlock-all` | 1.1.2 | git | [wingedcatgirl/re-Unlock-All](https://github.com/wingedcatgirl/re-Unlock-All) | NOASSERTION | commit `3d7a193197a16d3a9dd075dd18bd1c53afc0726b` |
 | `simple-fps-display` | 1.0.0 | git | [RakibRyan/simple-fps-display-balatro](https://github.com/RakibRyan/simple-fps-display-balatro) | Unspecified | commit `245cb8408918bb12fb8c48b032a7c3c5fd38d2ab` |
 | `spectrum-framework` | 1.0.0~BETA-20250904 | git | [wingedcatgirl/SpectrumFramework](https://github.com/wingedcatgirl/SpectrumFramework) | NOASSERTION | commit `ad536b5e738daaa555bca899377aef183924924b` |
+| `faint-disarray` | 0.0.0-redo | git | [overajhe92e/isos-hellishlandfill](https://github.com/overajhe92e/isos-hellishlandfill) | Unspecified | commit `88d78841096b6c3517777ef4df28e2cf8aedbb48` |
+| `foresight` | 1.0.0 | git | [ErikDombi/Foresight](https://github.com/ErikDombi/Foresight) | Unspecified | commit `31dabff7deb939c79db92eb054006da01d5d5507` |
+| `re-blue-stake` | 0.2.1 | git | [wingedcatgirl/re-Blue-Stake](https://github.com/wingedcatgirl/re-Blue-Stake) | Unspecified | commit `96b52f714219c6a90298b59ac00b2631ac6be7a4` |
+| `shop-curator` | 1.2.0 | git | [BaconRollz14/balatro-shop-curator](https://github.com/BaconRollz14/balatro-shop-curator) | Unspecified | commit `7a0ce3df12538ad46ab68cd7cb9945ac0282e4df` |
 
 The `lovely` SHA-256 matches the GitHub release asset digest and a fresh
 download of the Windows ZIP. Lovely is a native injector: it installs
@@ -209,7 +213,7 @@ Steamodded has no redistributed archive. Modn fetches the pinned commit from
 (`%APPDATA%/Balatro/Mods/smods/`). Its manifest declares `lovely` as a
 dependency, because Steamodded loads through the Lovely injector.
 
-On 2026-12-04, 38 community Balatro mods sourced from
+On 2026-12-04, 42 community Balatro mods sourced from
 [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) and
 GitHub topic `balatro-mod` were added as pinned `git` sources. Each repository
 was inspected at its pinned commit to confirm regular-file-only trees (no

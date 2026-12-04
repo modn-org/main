@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "faint-disarray",
+  "game": "balatro",
+  "name": "Faint Disarray",
+  "version": "0.0.0-redo",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "overajhe92e/isos-hellishlandfill",
+      "commit": "88d78841096b6c3517777ef4df28e2cf8aedbb48"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/overajhe92e/isos-hellishlandfill"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "shop-curator",
+  "game": "balatro",
+  "name": "Shop Curator",
+  "version": "1.2.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "BaconRollz14/balatro-shop-curator",
+      "commit": "7a0ce3df12538ad46ab68cd7cb9945ac0282e4df"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/BaconRollz14/balatro-shop-curator"
+}

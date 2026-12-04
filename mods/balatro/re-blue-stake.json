@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "re-blue-stake",
+  "game": "balatro",
+  "name": "re:Blue Stake",
+  "version": "0.2.1",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "wingedcatgirl/re-Blue-Stake",
+      "commit": "96b52f714219c6a90298b59ac00b2631ac6be7a4"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/wingedcatgirl/re-Blue-Stake"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "foresight",
+  "game": "balatro",
+  "name": "Foresight",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "kind": "git",
+      "repository": "ErikDombi/Foresight",
+      "commit": "31dabff7deb939c79db92eb054006da01d5d5507"
+    }
+  ],
+  "redistributable": false,
+  "dependencies": [
+    "lovely",
+    "steamodded"
+  ],
+  "homepage": "https://github.com/ErikDombi/Foresight"
+}
