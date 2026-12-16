@@ -25,6 +25,11 @@ signature over the catalog statement: the bucket name and a BLAKE3 digest of
 the extracted files. Modn verifies it with the signer key built into Modn and
 refuses an unsigned release. A bucket change does not need a Modn release.
 
+Nexus-hosted Cyberpunk 2077 mods have no manifest in this bucket. Install
+them from the Mod Manager Download (`nxm://`) link on the Nexus page. Modn
+resolves the game from the Cyberpunk module's `nexus_domain` declaration.
+It downloads the file with the Nexus API key or the grant in the link.
+
 ## Adding a package
 
 Add `mods/<game-id>/<package-id>.json` and a row in `PROVENANCE.md`. Open a
@@ -73,6 +78,11 @@ earlier releases cannot verify `main-bucket.zip.minisig`. The `stores` and
 `launch` fields need Modn 0.6.0: earlier releases refuse them as unknown fields.
 `.github/modn-ref` pins the current Modn `main` commit, which supports bucket
 contract v2 and host API 3.
+
+The Cyberpunk module also declares `nexus_domain` `cyberpunk2077` (module
+0.4.0). Modn 0.9.0 and earlier refuse that field as unknown. Do not ship a
+bucket release with module 0.4.0 until `min_modn_version` names the first
+Modn release that reads `nexus_domain`.
 
 ## Releasing
 
