@@ -336,7 +336,9 @@ assets or configs named `settings.*`.
 
 ## Rehash to contract v2
 
-`rehash_main.py` converted 33 packages to bucket contract v2 on 2026-11-24 (UTC).
+`rehash_main.py` converted 33 packages to bucket contract v2 on 2026-11-24 (UTC)
+(the table below lists only the packages still in the bucket after the
+2026-12-15 removal).
 Each archive was verified against its old SHA-256 pin before `modn catalog hash`
 printed its BLAKE3 pin. Git-only records keep their commit pin and have no archive digest.
 
