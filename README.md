@@ -80,10 +80,14 @@ earlier releases cannot verify `main-bucket.zip.minisig`. The `stores` and
 `.github/modn-ref` pins the current Modn `main` commit, which supports bucket
 contract v2 and host API 3.
 
-The Cyberpunk module declares `nexus_domain` `cyberpunk2077` (module 0.4.0).
-Modn reads the declaration to resolve direct `nxm://` links for the game;
-Lua never receives it. Modn 0.9.0 and earlier refuse the field as unknown, so
-the module requires Modn 0.10.0.
+The Cyberpunk module declares `nexus_domain` `cyberpunk2077` and REDmod
+`deploy` (module 0.5.0). Modn reads `nexus_domain` to resolve direct `nxm://`
+links for the game and `deploy` to run `tools/redmod/bin/redMod.exe deploy`
+through `modn deploy`, with `r6/cache/modded` as its output; Lua never receives
+either. `mods/` is the tool's input directory. Do not declare it as a deploy
+output, because Modn refuses an output that overlaps a manager-owned file.
+The `deploy` declaration needs Modn 0.9.0 or later. Modn 0.9.0 and earlier
+refuse `nexus_domain` as unknown, so the module requires Modn 0.10.0.
 
 ## Releasing
 
