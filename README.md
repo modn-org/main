@@ -3,8 +3,8 @@
 This repository is the official `main` bucket of
 [Modn](https://github.com/modn-org/modn). It holds the mod package manifests,
 the first-party Lua game modules and the official game themes. The bucket
-contract is in Modn's
-[`buckets/README.md`](https://github.com/modn-org/modn/blob/main/buckets/README.md).
+contract is in the Modn wiki:
+[Bucket contract v2](https://github.com/modn-org/modn/wiki/Bucket-Contract-v2).
 
 ```text
 bucket.json
@@ -47,8 +47,8 @@ compress differently, so only CI publishes the release ZIP.
 ## Themes
 
 `themes/<game-id>/<theme-id>/` holds `theme.json`, `theme.css`, optional
-`theme.<variant>.css` files and `assets/`. The contract is in Modn's
-[`docs/themes.md`](https://github.com/modn-org/modn/blob/main/docs/themes.md).
+`theme.<variant>.css` files and `assets/`. The contract is in the Modn wiki:
+[Game themes](https://github.com/modn-org/modn/wiki/Game-Themes).
 CI runs `modn theme check` on every theme. The official Cyberpunk 2077 theme is
 `themes/cyberpunk-2077/night-city/`.
 
