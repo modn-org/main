@@ -12,6 +12,13 @@
     "content",
     "jokers"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/MikaSchoenmakers/MikasBalatro/496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc/gitresources/LogoFullFlat.png",
+      "blake3": "dc8285a34931ef2fb633c01d2c02c7161468e1d1cf7fc37a135667d0fe1e918f",
+      "size": 165422
+    }
+  ],
   "sources": [
     {
       "kind": "git",

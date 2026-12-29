@@ -13,6 +13,28 @@
     "interface",
     "quality-of-life"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/stupxd/Cartomancer/f328d4684c9e404062cff840b7a8b5e815a61e1f/git-assets/deck-pile.jpg",
+      "blake3": "f04cc33b868a1ddb3cd022e83ef5267b3612470f3c756c68aae0f17063d4e9b8",
+      "size": 109242
+    },
+    {
+      "url": "https://raw.githubusercontent.com/stupxd/Cartomancer/f328d4684c9e404062cff840b7a8b5e815a61e1f/git-assets/stackable-cards.jpg",
+      "blake3": "05c13604fc103963acf68e1d5609ac976faf38ea384d03662dec5b83536f2edf",
+      "size": 171463
+    },
+    {
+      "url": "https://raw.githubusercontent.com/stupxd/Cartomancer/f328d4684c9e404062cff840b7a8b5e815a61e1f/git-assets/peek-shop.jpg",
+      "blake3": "9b8f9f4256ae4d0df85c1409c7b44d2576e9a3bfe00f401febdbcb7bb449296c",
+      "size": 347565
+    },
+    {
+      "url": "https://raw.githubusercontent.com/stupxd/Cartomancer/f328d4684c9e404062cff840b7a8b5e815a61e1f/git-assets/blinds-info.jpg",
+      "blake3": "43122c297dda1a2b6399ed84cd12d959e0973e6e8a5fa2d3eb33fa45e3a47ec6",
+      "size": 271176
+    }
+  ],
   "sources": [
     {
       "kind": "git",

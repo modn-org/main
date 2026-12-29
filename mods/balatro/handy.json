@@ -13,6 +13,13 @@
     "controls",
     "quality-of-life"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/SleepyG11/HandyBalatro/3febfc63056062269ded8648273d6cc4987c19f7/icon.png",
+      "blake3": "5743cb8e795c3ce62190aaa57033f035349b4117d7897150b0ee1d43853ea21f",
+      "size": 50648
+    }
+  ],
   "sources": [
     {
       "kind": "git",

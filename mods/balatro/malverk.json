@@ -13,6 +13,13 @@
     "framework",
     "textures"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Eremel/Malverk/6eebce050a591e80bc4962f30d200a718ac68943/assets/2x/modicon.png",
+      "blake3": "9abe5743cfbca65b6c86b94f8ae8900e5309cb9d8a6a532410edc805825e1617",
+      "size": 523
+    }
+  ],
   "sources": [
     {
       "kind": "git",

@@ -12,6 +12,13 @@
   "tags": [
     "multiplayer"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Balatro-Multiplayer/BalatroMultiplayerPvP/9e54f17178ceea7ec7bf5d96e11d70a8a4f0a8f2/icon.png",
+      "blake3": "318d94aaed41d747fb1091df6a4773d386f5add599ca15ef39d302e6ec2bd638",
+      "size": 1604
+    }
+  ],
   "sources": [
     {
       "kind": "git",

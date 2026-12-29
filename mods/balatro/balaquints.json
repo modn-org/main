@@ -12,6 +12,13 @@
   "tags": [
     "textures"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Luuumine/BalaQuints/cf284d9f0622a59b5e442a8e2621b8e032cd580c/images/thumbnail.jpg",
+      "blake3": "4aafd735679a37bd83da3c03d19e55825e73ebf69be585f7b025c78678d08b8d",
+      "size": 125468
+    }
+  ],
   "sources": [
     {
       "kind": "git",

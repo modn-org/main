@@ -11,6 +11,18 @@
   "tags": [
     "jokers"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/JulianDeclercq/harambes-chosen/46443f892f49e53e70cf304d4f1fdb222ccfb6df/assets/github/banner.webp",
+      "blake3": "39bf32e7d2ca193a2c34b13cca302dc0ff490906003486e5ef68334ffe8f450c",
+      "size": 71446
+    },
+    {
+      "url": "https://raw.githubusercontent.com/JulianDeclercq/harambes-chosen/46443f892f49e53e70cf304d4f1fdb222ccfb6df/assets/github/description.webp",
+      "blake3": "6b0fa5f5d837d3b01953f4613162e8cedd57ec70db8c26e481fbe6d86f4a67c4",
+      "size": 13888
+    }
+  ],
   "sources": [
     {
       "kind": "git",

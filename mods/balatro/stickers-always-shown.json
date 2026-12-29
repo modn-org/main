@@ -11,6 +11,13 @@
   "tags": [
     "interface"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/SirMaiquis/Balatro-Stickers-Always-Shown/8bc6d74796aee5e78e817591ea42575099519964/icon.png",
+      "blake3": "f9b1ab33bae4d27f292c7b4c2d3e4007c042028702e9566ab8ff89b024cb5e1a",
+      "size": 102319
+    }
+  ],
   "sources": [
     {
       "kind": "git",

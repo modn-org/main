@@ -12,6 +12,13 @@
   "tags": [
     "tools"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/OceanRamen/Brainstorm/9a8fd6a0b9db081087c3359f7fdb9326e58503f9/Assets/BrainstormLogo.jpg",
+      "blake3": "25a12d8c70f8ac09234eb1328b587187f4db5d62018a90d88235fef41c55e9e2",
+      "size": 86081
+    }
+  ],
   "sources": [
     {
       "kind": "git",

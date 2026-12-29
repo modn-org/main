@@ -13,6 +13,13 @@
     "framework",
     "multiplayer"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Balatro-Multiplayer/BalatroMultiplayerAPI/8e106e2feb33d2fd8817a7fe9b0d9f058e9b3500/icon.png",
+      "blake3": "318d94aaed41d747fb1091df6a4773d386f5add599ca15ef39d302e6ec2bd638",
+      "size": 1604
+    }
+  ],
   "sources": [
     {
       "kind": "git",
