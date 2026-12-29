@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "essentials",
+  "game": "balatro",
+  "name": "Essentials",
+  "summary": "The loader and API that most Balatro mods need.",
+  "mods": [
+    "lovely",
+    "steamodded"
+  ],
+  "suggest_on_first_install": true
+}

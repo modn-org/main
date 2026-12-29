@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "featured",
+  "game": "balatro",
+  "name": "Featured",
+  "summary": "Popular mods that improve the interface, controls, decks and art.",
+  "mods": [
+    "joker-display",
+    "handy",
+    "card-sleeves",
+    "cartomancer",
+    "blueprint",
+    "malverk"
+  ]
+}
