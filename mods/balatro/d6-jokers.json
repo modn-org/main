@@ -13,13 +13,6 @@
     "consumables",
     "jokers"
   ],
-  "media": [
-    {
-      "url": "https://raw.githubusercontent.com/GauntletGames-2086/D6-Jokers/ac2a2ae675aa81525fefefb7d07136b307f7aa9b/assets/2x/d6_jokers_mod_tag.png",
-      "blake3": "a1e6710573415bd951c30334c252a849bc4fb0186c55751b2ceadc985aa48a8a",
-      "size": 633
-    }
-  ],
   "sources": [
     {
       "kind": "git",

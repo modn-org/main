@@ -12,13 +12,6 @@
   "tags": [
     "decks"
   ],
-  "media": [
-    {
-      "url": "https://raw.githubusercontent.com/larswijn/CardSleeves/f655dfc5687c84592dcd558b49e2bd06a61a74eb/Balatro_Card_Sleeves.png",
-      "blake3": "17e47e5f5006d86afc546c88c67f4d2a4055d195dbf4c3bacf7a461dc389d472",
-      "size": 381142
-    }
-  ],
   "sources": [
     {
       "kind": "git",

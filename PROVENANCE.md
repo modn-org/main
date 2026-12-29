@@ -358,35 +358,29 @@ printed its BLAKE3 pin. Git-only records keep their commit pin and have no archi
 
 ## Images
 
-On 2026-12-29, 25 of 83 packages got images in `media`. Each URL points to a file in the
+On 2026-12-29, 19 of 83 packages got images in `media`. Each URL points to a file in the
 author's own repository at the commit that the package pins. The bucket holds no copy.
 `modn catalog pin-image` computed each pin. Screenshots show the game with the mod.
 
 | Package | Images, thumbnail first | Repository licence |
 | --- | --- | --- |
 | `amplified-screen-shake` | `preview.png` | MIT |
-| `balaquints` | `images/thumbnail.jpg` | MIT |
 | `balatro-multiplayer-api` | `icon.png` | GPL-3.0 |
 | `balatro-multiplayer-pvp` | `icon.png` | GPL-3.0 |
 | `brainstorm` | `Assets/BrainstormLogo.jpg` | MPL-2.0 |
-| `card-sleeves` | `Balatro_Card_Sleeves.png` | GPL-3.0 |
 | `cardsharp` | `docs/cards.jpg`, `docs/blinds.jpg`, `docs/edit.jpg` | MIT |
 | `cartomancer` | `git-assets/deck-pile.jpg`, `git-assets/stackable-cards.jpg`, `git-assets/peek-shop.jpg`, `git-assets/blinds-info.jpg` | GPL-3.0 |
-| `d6-jokers` | `assets/2x/d6_jokers_mod_tag.png` | MIT |
 | `debug-plus` | `assets/2x/modicon.png` | MPL-2.0 |
 | `deck-inversion-challenge-config` | `screenshots/gameplay2.png`, `screenshots/gameplay1.png` | GPL-3.0 |
 | `dismiss-alert` | `assets/2x/icon.png` | GPL-3.0 |
 | `flush-hotkeys` | `banner.gif` | MIT |
 | `foresight` | `docs/filter-editor.jpg`, `docs/crystal-ball.jpg`, `docs/save-states.jpg` | MIT |
-| `handy` | `icon.png` | GPL-3.0 |
 | `harambes-chosen` | `assets/github/description.webp` | MIT |
 | `joker-display` | `examples/example_3.png`, `examples/example_1.png` | GPL-3.0 |
 | `malverk` | `assets/2x/modicon.png` | GPL-3.0 |
-| `mikas-mod-collection` | `gitresources/LogoFullFlat.png` | GPL-3.0 |
 | `one-too-many-api` | `preview/4.jpg`, `preview/5.jpg` | MIT |
 | `redux-arcanum` | `art/alchemical_1_menu.png`, `art/booster_menu.png`, `art/jokers_menu.png` | GPL-3.0 |
 | `steamodded` | `icon.png` | GPL-3.0 |
-| `stickers-always-shown` | `icon.png` | MIT |
 | `system-clock` | `assets/2x/icon.png` | GPL-3.0 |
 | `typist` | `assets/controller-hints.png` | GPL-3.0 |
 
@@ -394,7 +388,8 @@ These packages have no image:
 
 - The repository has no licence file: `badlatro`, `balatro-draft`, `balatro-plus`, `balatro-stats`, `balatroman`, `card-back-injection`, `date-alive`, `distro`, `faint-disarray`, `fantoms-preview`, `gay`, `go-to-bed-minty`, `house-of-hearts`, `jank-jonklers`, `joker-evolution`, `joker-sell-value`, `left-tags`, `manual-flip`, `math-blinds`, `milatro`, `mor-jokers`, `more-fluff`, `neow-blessings`, `opandoras-box`, `planet-x`, `plus-joker`, `re-blue-stake`, `sculio`, `sdm0s-stuff`, `shop-curator`, `simple-fps-display`, `starrail-events`, `sticky-fingers`, `themed-jokers-retriggered`, `better-loot-markers`.
 - The repository has a custom licence, not a standard one: `menthol`, `re-unlock-all`, `spectrum-framework`.
-- The logo is edited artwork of the game: `blueprint`.
+- The picture copies or imitates artwork of the game: `blueprint`, `card-sleeves`, `d6-jokers`, `handy`, `mikas-mod-collection`, `stickers-always-shown`.
+- The picture shows characters of another franchise: `balaquints`.
 - The author hosts the README images outside the repository, so their licence is unclear: `balatro-safety`, `dealers-choice`, `deselect-all`, `mod-settings`, `redscript`.
 - The repository has no image: `lovely`, `saturn`, `spectral-recolours`, `survival`, `archivexl`, `cet`, `codeware`, `input-loader`, `red4ext`, `tweakxl`.
 - The repository has only texture sheets, which can hold game artwork: `deluxe-consumables`, `lynverse-jokers`, `six-suits`.
