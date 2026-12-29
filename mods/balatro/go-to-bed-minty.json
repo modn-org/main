@@ -5,7 +5,7 @@
   "name": "Go to bed, Minty",
   "version": "1.1.1",
   "summary": "Replaces New Run with Quit on the end screens, on a schedule you set.",
-  "description": "Replaces New Run with Quit after a win or a loss, so that one more run does not cost you sleep. You can set a bedtime. It can also turn off Endless Mode.",
+  "description": "Replaces New Run with Quit, so that one more run does not cost you sleep. By default it acts only after a win, between 22:00 and 8:00. You can change the hours, include losses and turn off Endless Mode.",
   "authors": [
     "wingedcatgirl"
   ],

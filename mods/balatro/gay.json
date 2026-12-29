@@ -4,7 +4,8 @@
   "game": "balatro",
   "name": "Gay",
   "version": "0.6.9",
-  "summary": "Renames the Straight hand to Gay in the English text.",
+  "summary": "Renames the Straight hands to Gay in the English text. Made for Balamod.",
+  "description": "Renames Straight, Straight Flush and Royal Flush to their Gay versions in the English text. The author made it for the Balamod loader, which this catalog does not provide.",
   "authors": [
     "Kyu",
     "UwUdev"

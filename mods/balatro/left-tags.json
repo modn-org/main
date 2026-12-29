@@ -5,7 +5,7 @@
   "name": "Left Tags",
   "version": "1.2.1",
   "summary": "Moves skip tags to the left edge of the screen.",
-  "description": "Stacks skip tags on the left edge instead of the right one, which frees the bottom-right corner. Equal tags that are next to each other collapse into one with a count.",
+  "description": "Stacks skip tags on the left edge instead of the right one, which frees the bottom-right corner. Equal tags that are next to each other collapse into one with a count. Windows narrower than 16:9 cut the tags off. Mods that also replace the game's add_tag function do not work with it.",
   "authors": [
     "andy-balatro"
   ],
