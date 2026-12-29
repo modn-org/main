@@ -11,16 +11,24 @@ import math
 from pathlib import Path
 import struct
 import sys
+from typing import NamedTuple
 import zlib
 
 SWIRL_CELLS = 256
 SWIRL_CELL_PIXELS = 6
 SWIRL_SHADES = 5
 
-# Centre x, centre y, radius and turns, inside one tile of tau by tau.
+
+class Vortex(NamedTuple):
+    centre_x: float
+    centre_y: float
+    radius: float
+    turns: float
+
+
 VORTICES = (
-    (1.9, 2.0, 1.9, 0.9),
-    (4.4, 4.5, 1.75, -0.8),
+    Vortex(centre_x=1.9, centre_y=2.0, radius=1.9, turns=0.9),
+    Vortex(centre_x=4.4, centre_y=4.5, radius=1.75, turns=-0.8),
 )
 
 SWIRLS = {
@@ -81,7 +89,6 @@ def chunk(tag, payload):
 
 
 def write_indexed_png(path, palette, rows, scale):
-    """Write rows of palette indexes, each cell drawn as a scale x scale square."""
     raw = b"".join(
         (b"\0" + b"".join(bytes([index]) * scale for index in row)) * scale for row in rows
     )
@@ -98,25 +105,23 @@ def write_indexed_png(path, palette, rows, scale):
     print(f"wrote {path} ({width}x{height}, {path.stat().st_size} bytes)")
 
 
-def twist(x, y, centre_x, centre_y, radius, turns):
-    """Rotate a point around a centre. The effect fades to zero at the radius."""
-    offset_x, offset_y = x - centre_x, y - centre_y
-    distance = math.hypot(offset_x, offset_y) / radius
+def twist(x, y, vortex):
+    offset_x, offset_y = x - vortex.centre_x, y - vortex.centre_y
+    distance = math.hypot(offset_x, offset_y) / vortex.radius
     if distance >= 1:
         return x, y
-    angle = math.tau * turns * (1 - distance) ** 2
+    angle = math.tau * vortex.turns * (1 - distance) ** 2
     return (
-        centre_x + offset_x * math.cos(angle) - offset_y * math.sin(angle),
-        centre_y + offset_x * math.sin(angle) + offset_y * math.cos(angle),
+        vortex.centre_x + offset_x * math.cos(angle) - offset_y * math.sin(angle),
+        vortex.centre_y + offset_x * math.sin(angle) + offset_y * math.cos(angle),
     )
 
 
 def swirl_height(column, row):
-    """Return the paint height from -1 to 1. Whole-number frequencies keep it tileable."""
     x = math.tau * column / SWIRL_CELLS
     y = math.tau * row / SWIRL_CELLS
     for vortex in VORTICES:
-        x, y = twist(x, y, *vortex)
+        x, y = twist(x, y, vortex)
     for step in range(1, 5):
         x, y = (
             x + 0.5 / step * math.sin(step * y + 1.7 * step),
@@ -130,14 +135,12 @@ def mix(left, right, amount):
 
 
 def swirl_palette(first, second, gap):
-    """Shade from `first` through `gap` to `second`."""
     steps = [index / (SWIRL_SHADES - 1) for index in range(SWIRL_SHADES)]
     colours = [mix(first, gap, step) for step in steps] + [mix(gap, second, step) for step in steps]
     return [(*colour, 255) for colour in colours]
 
 
 def swirl_rows():
-    """Return palette indexes: wide flat paint with short shaded edges."""
     rows = []
     for row in range(SWIRL_CELLS):
         cells = []

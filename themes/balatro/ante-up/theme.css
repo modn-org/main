@@ -57,7 +57,6 @@
   --modn-ante-card-back-stripe: #ae2d26;
 }
 
-/* Table: the paint shows around one dark menu panel. */
 .modn-app {
   background-color: var(--modn-ante-ink);
   background-image: url(assets/swirl.png);
@@ -124,7 +123,6 @@
   text-shadow: 0 2px 0 var(--modn-ante-ink);
 }
 
-/* Buttons: chunky chips that sink when pressed. */
 .modn-button {
   position: relative;
   top: 0;
@@ -197,7 +195,6 @@
   opacity: 1;
 }
 
-/* Mods: each tile is a card that lifts off the table. */
 .modn-card {
   border: 2px solid var(--modn-ante-ink);
   background-color: var(--modn-ante-inset);
@@ -248,7 +245,6 @@
   background-color: var(--modn-ante-red);
 }
 
-/* Filters: red tabs, the current one bright. */
 .modn-tabs {
   gap: 6px;
   padding: 0;
@@ -284,7 +280,6 @@
   outline-offset: 2px;
 }
 
-/* Floating surfaces. */
 .modn-recent__menu,
 .modn-theme-panel {
   border: 3px solid var(--modn-ante-frame);
