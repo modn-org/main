@@ -12,13 +12,6 @@
   "tags": [
     "textures"
   ],
-  "media": [
-    {
-      "url": "https://raw.githubusercontent.com/stupxd/Blueprint/0d900d8bde09f8685f1e0df823a243bf122f8ea8/icon.png",
-      "blake3": "d0103a0ae3e04d364535cf79f4ee659d4737b2fe2e6352489f72239d03e87f3a",
-      "size": 7468
-    }
-  ],
   "sources": [
     {
       "kind": "git",

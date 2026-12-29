@@ -13,11 +13,6 @@
   ],
   "media": [
     {
-      "url": "https://raw.githubusercontent.com/kasimeka/balatro-typist-mod/5aff78725b1e27c0c9c3233e331ff44bc2af0a78/assets/typist-joker-hd.png",
-      "blake3": "b78d7dee0b0b8ca4e7e033202242ac1f6cf7cf5cc7e246df0943451b5fac72b9",
-      "size": 22852
-    },
-    {
       "url": "https://raw.githubusercontent.com/kasimeka/balatro-typist-mod/5aff78725b1e27c0c9c3233e331ff44bc2af0a78/assets/controller-hints.png",
       "blake3": "0231dadf682c422bcb39bdb2bb80a82adf8582611aa18d5f1ffce88a7aedb4b6",
       "size": 33217

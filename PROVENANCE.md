@@ -358,7 +358,7 @@ printed its BLAKE3 pin. Git-only records keep their commit pin and have no archi
 
 ## Images
 
-On 2026-12-29, 26 of 83 packages got images in `media`. Each URL points to a file in the
+On 2026-12-29, 25 of 83 packages got images in `media`. Each URL points to a file in the
 author's own repository at the commit that the package pins. The bucket holds no copy.
 `modn catalog pin-image` computed each pin. Screenshots show the game with the mod.
 
@@ -368,7 +368,6 @@ author's own repository at the commit that the package pins. The bucket holds no
 | `balaquints` | `images/thumbnail.jpg` | MIT |
 | `balatro-multiplayer-api` | `icon.png` | GPL-3.0 |
 | `balatro-multiplayer-pvp` | `icon.png` | GPL-3.0 |
-| `blueprint` | `icon.png` | GPL-3.0 |
 | `brainstorm` | `Assets/BrainstormLogo.jpg` | MPL-2.0 |
 | `card-sleeves` | `Balatro_Card_Sleeves.png` | GPL-3.0 |
 | `cardsharp` | `docs/cards.jpg`, `docs/blinds.jpg`, `docs/edit.jpg` | MIT |
@@ -380,7 +379,7 @@ author's own repository at the commit that the package pins. The bucket holds no
 | `flush-hotkeys` | `banner.gif` | MIT |
 | `foresight` | `docs/filter-editor.jpg`, `docs/crystal-ball.jpg`, `docs/save-states.jpg` | MIT |
 | `handy` | `icon.png` | GPL-3.0 |
-| `harambes-chosen` | `assets/github/banner.webp`, `assets/github/description.webp` | MIT |
+| `harambes-chosen` | `assets/github/description.webp` | MIT |
 | `joker-display` | `examples/example_3.png`, `examples/example_1.png` | GPL-3.0 |
 | `malverk` | `assets/2x/modicon.png` | GPL-3.0 |
 | `mikas-mod-collection` | `gitresources/LogoFullFlat.png` | GPL-3.0 |
@@ -389,12 +388,14 @@ author's own repository at the commit that the package pins. The bucket holds no
 | `steamodded` | `icon.png` | GPL-3.0 |
 | `stickers-always-shown` | `icon.png` | MIT |
 | `system-clock` | `assets/2x/icon.png` | GPL-3.0 |
-| `typist` | `assets/typist-joker-hd.png`, `assets/controller-hints.png` | GPL-3.0 |
+| `typist` | `assets/controller-hints.png` | GPL-3.0 |
 
 These packages have no image:
 
 - The repository has no licence file: `badlatro`, `balatro-draft`, `balatro-plus`, `balatro-stats`, `balatroman`, `card-back-injection`, `date-alive`, `distro`, `faint-disarray`, `fantoms-preview`, `gay`, `go-to-bed-minty`, `house-of-hearts`, `jank-jonklers`, `joker-evolution`, `joker-sell-value`, `left-tags`, `manual-flip`, `math-blinds`, `milatro`, `mor-jokers`, `more-fluff`, `neow-blessings`, `opandoras-box`, `planet-x`, `plus-joker`, `re-blue-stake`, `sculio`, `sdm0s-stuff`, `shop-curator`, `simple-fps-display`, `starrail-events`, `sticky-fingers`, `themed-jokers-retriggered`, `better-loot-markers`.
 - The repository has a custom licence, not a standard one: `menthol`, `re-unlock-all`, `spectrum-framework`.
-- The repository has no image: `balatro-safety`, `deselect-all`, `lovely`, `saturn`, `spectral-recolours`, `survival`, `archivexl`, `cet`, `codeware`, `input-loader`, `mod-settings`, `red4ext`, `redscript`, `tweakxl`.
-- The repository has only texture sheets, which can hold game artwork: `dealers-choice`, `deluxe-consumables`, `lynverse-jokers`, `six-suits`.
+- The logo is edited artwork of the game: `blueprint`.
+- The author hosts the README images outside the repository, so their licence is unclear: `balatro-safety`, `dealers-choice`, `deselect-all`, `mod-settings`, `redscript`.
+- The repository has no image: `lovely`, `saturn`, `spectral-recolours`, `survival`, `archivexl`, `cet`, `codeware`, `input-loader`, `red4ext`, `tweakxl`.
+- The repository has only texture sheets, which can hold game artwork: `deluxe-consumables`, `lynverse-jokers`, `six-suits`.
 - The only image is a 28 MB GIF, over the 8 MiB limit: `planet-card-cash-out`.
