@@ -5,7 +5,7 @@
   "name": "JokerDisplay",
   "version": "2.0.9",
   "summary": "Shows useful information, such as current modifiers, below each Joker.",
-  "description": "Shows information below each Joker, such as modifiers and the hands, ranks or suits that matter. Hide or collapse each display with the mouse, keyboard or controller.",
+  "description": "Shows information below each Joker, such as modifiers and the hands, ranks or suits that matter. Hide or collapse each display with the mouse or a controller.",
   "authors": [
     "nh6574"
   ],

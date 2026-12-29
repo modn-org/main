@@ -4,7 +4,7 @@
   "game": "balatro",
   "name": "re:Blue Stake",
   "version": "0.2.1",
-  "summary": "Changes Blue Stake to make Showdown Blinds appear twice as often.",
+  "summary": "Blue Stake makes Showdown Blinds twice as frequent instead of removing a discard.",
   "authors": [
     "wingedcatgirl"
   ],
