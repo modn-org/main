@@ -2,7 +2,8 @@
 
 The script uses only the Python standard library and reads no game file. It
 writes `icon.png` and one tileable paint swirl for the theme and for each
-variant.
+variant. The pixels are always the same. The file bytes also depend on the zlib
+build, because builds compress differently.
 
 Usage:
     python .github/scripts/balatro_theme_art.py themes/balatro/ante-up/assets

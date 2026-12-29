@@ -124,17 +124,14 @@
 }
 
 .modn-button {
-  position: relative;
-  top: 0;
   min-height: 40px;
   border-radius: 8px;
   box-shadow: 0 4px 0 var(--modn-ante-ink);
-  transition: top 80ms ease-out, box-shadow 80ms ease-out;
+  transition: box-shadow 80ms ease-out;
 }
 
 .modn-button:active {
-  top: 3px;
-  box-shadow: 0 1px 0 var(--modn-ante-ink);
+  box-shadow: inset 0 3px 0 var(--modn-ante-ink);
 }
 
 .modn-button--secondary {
@@ -164,12 +161,12 @@
   background-color: var(--modn-ante-ink);
 }
 
-.modn-tile[data-installed="true"] .modn-op:first-child .modn-op__button:not([data-state="blocked"]) {
+.modn-tile[data-installed="true"] .modn-op:first-child .modn-op__button {
   background-color: var(--modn-ante-red);
   color: var(--modn-color-text);
 }
 
-.modn-tile[data-installed="true"] .modn-op:first-child .modn-op__button:not([data-state="blocked"]):hover {
+.modn-tile[data-installed="true"] .modn-op:first-child .modn-op__button:hover {
   background-color: var(--modn-ante-red-hover);
 }
 
@@ -187,8 +184,8 @@
 }
 
 .modn-button:disabled,
-.modn-button:disabled:hover {
-  top: 0;
+.modn-button:disabled:hover,
+.modn-tile[data-installed="true"] .modn-op:first-child .modn-op__button:disabled {
   background-color: var(--modn-color-surface);
   color: var(--modn-color-text-muted);
   box-shadow: none;
@@ -201,16 +198,13 @@
 }
 
 .modn-tile {
-  position: relative;
-  top: 4px;
   padding: 12px;
   border-radius: 12px;
   box-shadow: 0 4px 0 var(--modn-ante-ink);
-  transition: top 120ms ease-out, box-shadow 120ms ease-out;
+  transition: box-shadow 120ms ease-out;
 }
 
 .modn-tile:hover {
-  top: 0;
   border-color: var(--modn-ante-frame);
   box-shadow: 0 10px 0 var(--modn-ante-ink);
 }
@@ -220,11 +214,19 @@
 }
 
 .modn-tile__art {
+  position: relative;
+  top: 4px;
   border: 5px solid var(--modn-color-text);
   border-radius: 10px;
   background-color: var(--modn-ante-card-back);
   background-image: repeating-linear-gradient(45deg, var(--modn-ante-card-back) 0 10px, var(--modn-ante-card-back-stripe) 10px 20px);
   color: var(--modn-color-text);
+  transition: top 120ms ease-out, box-shadow 120ms ease-out;
+}
+
+.modn-tile:hover .modn-tile__art {
+  top: 0;
+  box-shadow: 0 6px 0 var(--modn-ante-ink);
 }
 
 .modn-tile__initials {
@@ -299,7 +301,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .modn-button,
-  .modn-tile {
+  .modn-tile,
+  .modn-tile__art {
     transition: none;
   }
 }
