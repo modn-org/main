@@ -1,0 +1,21 @@
+/* The dark table of a boss round, with a purple deck. */
+:root {
+  --modn-color-surface: #1a1520;
+  --modn-color-surface-raised: #2c2436;
+  --modn-color-text-muted: #c3b8cf;
+  --modn-color-border: #66557a;
+
+  --modn-ante-ink: #120e17;
+  --modn-ante-frame: #a893bd;
+  --modn-ante-inset: #221b2a;
+  --modn-ante-grey: #55446a;
+  --modn-ante-grey-hover: #48395a;
+  --modn-ante-card-back: #6f4489;
+  --modn-ante-card-back-stripe: #613a79;
+}
+
+.modn-app,
+.modn-library__hero,
+.modn-details__header {
+  background-image: url(assets/swirl-boss-blind.png);
+}
