@@ -13,7 +13,8 @@
   ],
   "redistributable": false,
   "dependencies": [
-    "lovely"
+    "lovely",
+    "steamodded"
   ],
   "homepage": "https://github.com/dvrp0/distro"
 }
