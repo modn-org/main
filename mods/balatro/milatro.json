@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Milatro",
   "version": "1.1.0",
+  "summary": "Adds 30 Jokers inspired by the vanilla ones.",
+  "authors": [
+    "Milan",
+    "Emilia",
+    "Emma"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Malverk",
   "version": "1.1.5",
+  "summary": "Texture pack manager with an in-game menu.",
+  "description": "Texture pack manager with an in-game menu. Choose packs, change their priority and combine partial packs. Other mods can add textures through its API.",
+  "authors": [
+    "Eremel_"
+  ],
+  "tags": [
+    "framework",
+    "textures"
+  ],
   "sources": [
     {
       "kind": "git",

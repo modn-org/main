@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Mor_Jokers",
   "version": "4.0.0",
+  "summary": "Adds Jokers and the Tarot cards that upgrade them.",
+  "authors": [
+    "Morpline"
+  ],
+  "tags": [
+    "consumables",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

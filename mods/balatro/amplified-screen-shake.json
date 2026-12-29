@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Amplied Screen Shake",
   "version": "1.0.1",
+  "summary": "Raises the screen shake far beyond the normal limit.",
+  "description": "Raises the screen shake far beyond the normal limit. Card easing and rotation stay capped, and the reduced motion setting still applies.",
+  "authors": [
+    "DeveloperRowan"
+  ],
+  "tags": [
+    "gameplay"
+  ],
   "sources": [
     {
       "kind": "git",

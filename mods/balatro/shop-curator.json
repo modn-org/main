@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Shop Curator",
   "version": "1.2.0",
+  "summary": "Chooses which cards, vouchers, packs and tags a run can offer.",
+  "description": "In-game menu that chooses which cards, vouchers, booster packs and skip tags can appear in a run. You can also choose how likely each Joker is.",
+  "authors": [
+    "BaconRollz"
+  ],
+  "tags": [
+    "gameplay"
+  ],
   "sources": [
     {
       "kind": "git",

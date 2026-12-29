@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Brainstorm",
   "version": "1.1.0-alpha",
+  "summary": "Save states, fast rerolls and automatic rerolls until a run fits your filters.",
+  "description": "Adds five save states, a key that rerolls a run quickly, and automatic rerolls until a run fits the filters you set in the game menu.",
+  "authors": [
+    "OceanRamen"
+  ],
+  "tags": [
+    "tools"
+  ],
   "sources": [
     {
       "kind": "git",

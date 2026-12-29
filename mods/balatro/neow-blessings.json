@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "NeowBlessings",
   "version": "1.0.0",
+  "summary": "Offers four blessings at the start of a run, inspired by Slay the Spire.",
+  "authors": [
+    "kjossul"
+  ],
+  "tags": [
+    "gameplay"
+  ],
   "sources": [
     {
       "kind": "git",

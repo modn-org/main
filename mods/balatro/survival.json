@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Survival",
   "version": "1.0.0",
+  "summary": "Extends a run to 16 antes, with a harder Survival+ mode.",
+  "description": "Extends a run to 16 antes, with a final boss blind every 4 antes. Survival+ starts with two fewer Joker slots and returns one for each final boss blind you beat.",
+  "authors": [
+    "Aure"
+  ],
+  "tags": [
+    "gameplay"
+  ],
   "sources": [
     {
       "kind": "git",

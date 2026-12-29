@@ -44,7 +44,27 @@ def missing_min_modn_version(bucket: Path) -> None:
     edit(module, lambda m: m.pop("min_modn_version", None))
 
 
+def missing_summary(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m.pop("summary"))
+
+
+def missing_authors(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m.pop("authors"))
+
+
+def empty_tags(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m.update(tags=[]))
+
+
+def unknown_tag(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m["tags"].append("validation-unknown"))
+
+
 CASES = {
+    "missing summary": (missing_summary, "missing summary"),
+    "missing authors": (missing_authors, "missing authors"),
+    "empty tags": (empty_tags, "missing tags"),
+    "unknown tag": (unknown_tag, "unknown tag 'validation-unknown'"),
     "future host API": (future_host_api, "incompatible host API"),
     "unavailable dependency": (unavailable_dependency, "validation-missing"),
     "unsatisfied version requirement": (unsatisfied_requirement, ">=999999"),

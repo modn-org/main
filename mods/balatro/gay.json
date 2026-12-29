@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Gay",
   "version": "0.6.9",
+  "summary": "Renames the Straight hand to Gay in the English text.",
+  "authors": [
+    "Kyu",
+    "UwUdev"
+  ],
+  "tags": [
+    "humor"
+  ],
   "sources": [
     {
       "kind": "git",

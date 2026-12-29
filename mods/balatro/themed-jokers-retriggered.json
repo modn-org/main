@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Themed Jokers: Retriggered",
   "version": "0.1.0",
+  "summary": "Adds themed sets of Jokers. The author points to a newer version.",
+  "description": "Adds themed sets of Jokers that work together. The author marks this repository as outdated and points to a newer one.",
+  "authors": [
+    "Blizzow"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Dealer's Choice",
   "version": "1.1.0",
+  "summary": "Vanilla-style expansion with 23 Jokers, a Spectral card and a seal.",
+  "authors": [
+    "NOX",
+    "mysteryAftermath"
+  ],
+  "tags": [
+    "content",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

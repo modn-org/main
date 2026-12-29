@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Blueprint",
   "version": "3.3.3",
+  "summary": "Makes Blueprint and Brainstorm look like the Joker they copy.",
+  "authors": [
+    "stupxd",
+    "Jonathan"
+  ],
+  "tags": [
+    "textures"
+  ],
   "sources": [
     {
       "kind": "git",

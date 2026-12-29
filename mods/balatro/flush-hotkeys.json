@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Flush Hotkeys",
   "version": "1.0.7",
+  "summary": "Hotkeys that select flushes, full houses, straights and other hands.",
+  "description": "Hotkeys that select flushes, full houses, straights and other hands. Press a key again to cycle through the options. You can change the keys in the mod's settings.",
+  "authors": [
+    "Agoraaa"
+  ],
+  "tags": [
+    "controls"
+  ],
   "sources": [
     {
       "kind": "git",

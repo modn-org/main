@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "re:Unlock All",
   "version": "1.1.2",
+  "summary": "Brings back Unlock All when a mod adds new content.",
+  "authors": [
+    "wingedcatgirl"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",

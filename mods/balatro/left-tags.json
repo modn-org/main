@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Left Tags",
   "version": "1.2.1",
+  "summary": "Moves skip tags to the left edge of the screen.",
+  "description": "Stacks skip tags on the left edge instead of the right one, which frees the bottom-right corner. Equal tags that are next to each other collapse into one with a count.",
+  "authors": [
+    "andy-balatro"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",

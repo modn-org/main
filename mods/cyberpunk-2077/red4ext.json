@@ -4,6 +4,13 @@
   "game": "cyberpunk-2077",
   "name": "RED4ext",
   "version": "1.31.0",
+  "summary": "Script extender that loads native plugins. Many mods need it.",
+  "authors": [
+    "WopsS"
+  ],
+  "tags": [
+    "framework"
+  ],
   "archive_format": "zip",
   "blake3": "0702ab607c8269acdd3ad7113bddf950118714824a08459b3e5d9a766bcfb9c4",
   "sources": [

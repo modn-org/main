@@ -4,6 +4,14 @@
   "game": "cyberpunk-2077",
   "name": "Mod Settings",
   "version": "0.2.28",
+  "summary": "Adds a settings menu that other mods can use.",
+  "authors": [
+    "jackhumbert"
+  ],
+  "tags": [
+    "framework",
+    "interface"
+  ],
   "archive_format": "zip",
   "blake3": "77a58eb48fdcddec17fe51d27fbcdaae3d10ed3c9c321dbcbbeca28c815bf3c4",
   "sources": [

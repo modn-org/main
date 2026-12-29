@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Go to bed, Minty",
   "version": "1.1.1",
+  "summary": "Replaces New Run with Quit on the end screens, on a schedule you set.",
+  "description": "Replaces New Run with Quit after a win or a loss, so that one more run does not cost you sleep. You can set a bedtime. It can also turn off Endless Mode.",
+  "authors": [
+    "wingedcatgirl"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",

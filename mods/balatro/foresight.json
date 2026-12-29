@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Foresight",
   "version": "1.0.0",
+  "summary": "Seed finder, run forecast, save states and undo in one menu.",
+  "description": "Finds seeds that match your filters, previews upcoming shops and packs, keeps ten save states and undoes hands. It counts content from other mods too.",
+  "authors": [
+    "Wickedlizerd"
+  ],
+  "tags": [
+    "cheats",
+    "tools"
+  ],
   "sources": [
     {
       "kind": "git",

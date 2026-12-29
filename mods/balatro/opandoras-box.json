@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Opandoras Box",
   "version": "1.0.0",
+  "summary": "Adds 60 Jokers and a choice of custom music.",
+  "authors": [
+    "opan"
+  ],
+  "tags": [
+    "audio",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

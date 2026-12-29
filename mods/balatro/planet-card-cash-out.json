@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Planet Card Cash-Out Mod",
   "version": "1.0.0",
+  "summary": "Lets you use a planet card while the cash-out animations play.",
+  "authors": [
+    "antlers"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",

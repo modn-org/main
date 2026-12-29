@@ -4,6 +4,14 @@
   "game": "cyberpunk-2077",
   "name": "redscript",
   "version": "0.5.32",
+  "summary": "Compiler that loads script mods into the game. Many mods need it.",
+  "authors": [
+    "jac3km4"
+  ],
+  "tags": [
+    "framework",
+    "scripting"
+  ],
   "archive_format": "zip",
   "blake3": "dc1e6b17595832d5c95b72ac3f3ef596688827a93588c58fe474db5617ad608e",
   "sources": [

@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Deselect All",
   "version": "1.0.0",
+  "summary": "Adds a button that deselects every highlighted card. Made for Balamod.",
+  "description": "Adds a button that deselects every highlighted card. The author made it for the Balamod loader, version 1.0.5 or later, which this catalog does not provide.",
+  "authors": [
+    "Zei33"
+  ],
+  "tags": [
+    "controls"
+  ],
   "sources": [
     {
       "kind": "git",

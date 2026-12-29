@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "FPS Display",
   "version": "1.0.0",
+  "summary": "Shows a small frame rate counter.",
+  "authors": [
+    "Ryan"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "I wanna be the balatroman",
   "version": "0",
+  "summary": "Adds The Deck, which halves the growth of blind requirements.",
+  "authors": [
+    "Guaranavaski"
+  ],
+  "tags": [
+    "decks"
+  ],
   "sources": [
     {
       "kind": "git",

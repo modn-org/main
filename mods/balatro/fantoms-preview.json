@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Fantoms Preview",
   "version": "2.5.0",
+  "summary": "Previews the score and money of a hand before you play it.",
+  "authors": [
+    "Fantom",
+    "Divvy"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",
