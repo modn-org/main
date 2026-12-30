@@ -3,7 +3,7 @@
   "id": "input-loader",
   "game": "cyberpunk-2077",
   "name": "Input Loader",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "summary": "Loads the custom key bindings that other mods supply.",
   "description": "Merges the input files that other mods supply with the game's own input configuration when the game starts.",
   "authors": [
@@ -14,15 +14,14 @@
     "framework"
   ],
   "archive_format": "zip",
-  "blake3": "16213be32efbb5794ed37bb4ea7b316c778562bfdad31d119fb85569b7792fff",
+  "blake3": "709084ae994af11304b4316b4120cee483dd21ea89673065eb19e14d3a66da04",
   "sources": [
     {
       "kind": "https",
-      "url": "https://github.com/jackhumbert/cyberpunk2077-input-loader/releases/download/v0.2.6/input_loader_v0.2.6.zip"
+      "url": "https://github.com/jackhumbert/cyberpunk2077-input-loader/releases/download/v0.2.7/input_loader_v0.2.7.zip"
     }
   ],
   "redistributable": false,
-  "upstream_sha256": "6b420ba1e27b2e13c275a576a37a17d48771a0d35e52731f08e3584444a3e2b9",
   "dependencies": [
     "red4ext"
   ],
