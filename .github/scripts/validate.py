@@ -17,6 +17,8 @@ import zipfile
 from metadata import metadata_problems
 from pack import pack
 
+REQUIRED_COLLECTIONS = ("essentials", "featured")
+
 SEMVER_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
 
 GAME_MARKERS = {
@@ -145,6 +147,13 @@ def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str
             marker = work / "games" / game / GAME_MARKERS[game]
             marker.parent.mkdir(parents=True, exist_ok=True)
             marker.write_bytes(b"validation fixture")
+            for collection in REQUIRED_COLLECTIONS:
+                path = bucket / "collections" / game / f"{collection}.json"
+                require(path.is_file(), f"no {collection} collection for {game}")
+        for listing in modn("collection", "list"):
+            reference = f"main/{listing['game']}/{listing['id']}"
+            missing = modn("collection", "show", reference)["missing"]
+            require(not missing, f"{reference} lists unpublished mods: {', '.join(missing)}")
         for game, package in sorted(expected):
             reference = f"main/{game}/{package}"
             # The validator is a disposable fixture, so it approves every

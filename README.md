@@ -10,6 +10,7 @@ contract is in the Modn wiki:
 bucket.json
 PROVENANCE.md
 mods/<game-id>/<package-id>.json
+collections/<game-id>/<collection-id>.json
 games/<game-id>/module.json
 games/<game-id>/module.lua
 themes/<game-id>/<theme-id>/
@@ -51,6 +52,19 @@ dependency and an unsatisfied version requirement.
 
 The ZIP bytes repeat for the same Python and zlib build. Other zlib builds can
 compress differently, so only CI publishes the release ZIP.
+
+## Collections
+
+A collection is a curated list of mods of one game. Each game has two:
+
+- `featured` sets the mods and the order of the Featured view in Modn Desktop.
+- `essentials` lists the frameworks that most mods of the game need. It is the
+  only collection that sets `suggest_on_first_install`. Modn Desktop then offers
+  it once, on the game's first install.
+
+A player can install a whole collection in one click, so list only mods that
+make sense together. CI refuses a game without both collections and a
+collection that lists a mod this bucket does not publish.
 
 ## Themes
 

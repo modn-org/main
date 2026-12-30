@@ -60,7 +60,20 @@ def unknown_tag(bucket: Path) -> None:
     edit(manifests(bucket)[0], lambda m: m["tags"].append("validation-unknown"))
 
 
+def missing_featured_collection(bucket: Path) -> None:
+    (bucket / "collections" / "balatro" / "featured.json").unlink()
+
+
+def unpublished_collection_mod(bucket: Path) -> None:
+    edit(bucket / "collections" / "balatro" / "featured.json",
+         lambda c: c["mods"].append("validation-missing"))
+
+
 CASES = {
+    "missing featured collection": (
+        missing_featured_collection, "no featured collection for balatro"),
+    "unpublished collection mod": (
+        unpublished_collection_mod, "main/balatro/featured lists unpublished mods"),
     "missing summary": (missing_summary, "missing summary"),
     "missing authors": (missing_authors, "missing authors"),
     "empty tags": (empty_tags, "missing tags"),

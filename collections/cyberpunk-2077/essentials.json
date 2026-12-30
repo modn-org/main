@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "essentials",
+  "game": "cyberpunk-2077",
+  "name": "Essentials",
+  "summary": "The frameworks that most Cyberpunk 2077 mods need.",
+  "mods": [
+    "red4ext",
+    "redscript",
+    "cet",
+    "archivexl",
+    "tweakxl",
+    "codeware"
+  ],
+  "suggest_on_first_install": true
+}
