@@ -27,7 +27,7 @@
   ],
   "homepage": "https://github.com/psiberx/cp2077-codeware",
   "dependency_versions": {
-    "red4ext": ">=1.31.0",
+    "red4ext": ">=1.32.0",
     "redscript": ">=0.5.32"
   },
   "checkver": {

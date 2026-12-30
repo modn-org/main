@@ -61,13 +61,15 @@ anything the inspected archive needs to load. Optional integrations are left
 out.
 
 - `cet`: the v1.38.1 README says to install RED4ext first.
-- `archivexl`, `tweakxl`, `codeware`: their READMEs require RED4ext 1.31.0+
+- `archivexl`, `tweakxl`, `codeware`: their READMEs require RED4ext 1.32.0+
   and list redscript 0.5.32+ for compatibility. Each ships `.reds` scripts.
   Their manifests declare both as `dependency_versions`.
-- `mod-settings`: its README requires RED4ext and redscript. It also ships
-  `ModSettings.archive.xl`, which ArchiveXL loads.
+- `mod-settings`: its v0.2.39 release requires RED4ext 1.32.0+, ArchiveXL
+  1.29.0+ and redscript 0.5.32+, which the manifest declares as
+  `dependency_versions`. It ships `ModSettings.archive.xl`, which ArchiveXL
+  loads.
 - `input-loader`: its README says to install RED4ext first, and its release
-  requirements list RED4ext 1.31.0+, which the manifest declares as a
+  requirements list RED4ext 1.32.0+, which the manifest declares as a
   `dependency_version`.
 - `better-loot-markers`: its README requires Cyber Engine Tweaks 1.34.1+, which
   its manifest declares as a `dependency_version`.
