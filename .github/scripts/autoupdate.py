@@ -235,12 +235,12 @@ def update_provenance(text: str, old: dict, new: dict) -> str:
 
 
 def commit(bucket: Path, outcome: Outcome) -> None:
-    manifest = bucket / "mods" / outcome.game / f"{outcome.id}.json"
-    manifest.write_bytes(outcome.text.encode("utf-8"))
+    manifest = f"mods/{outcome.game}/{outcome.id}.json"
+    (bucket / manifest).write_bytes(outcome.text.encode("utf-8"))
     provenance = bucket / "PROVENANCE.md"
     text = provenance.read_bytes().decode("utf-8")
     provenance.write_bytes(update_provenance(text, outcome.old, outcome.new).encode("utf-8"))
-    run("git", "add", manifest, provenance, cwd=bucket)
+    run("git", "add", manifest, provenance.name, cwd=bucket)
     run("git", "commit", "--quiet", "-m",
         f"{outcome.id}: Update to version {outcome.new['version']}", cwd=bucket)
 
