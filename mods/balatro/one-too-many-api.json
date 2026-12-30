@@ -4,6 +4,27 @@
   "game": "balatro",
   "name": "One Too Many API",
   "version": "1.0.0",
+  "summary": "Library for playing hands of more than five cards.",
+  "authors": [
+    "theAstra",
+    "Maxiss02",
+    "RakibRyan"
+  ],
+  "tags": [
+    "framework"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/RakibRyan/after-five-api/4280237dd66a4902479781d3724fa6268465c908/preview/4.jpg",
+      "blake3": "67dd04c5a848ef54bece61bf7652cdbd355e5ee6d78ac368c4fc941673c6f9ff",
+      "size": 707068
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RakibRyan/after-five-api/4280237dd66a4902479781d3724fa6268465c908/preview/5.jpg",
+      "blake3": "d3e75938d52254199a373fbce3b3cfdde0b5ac923139be4fc88c00f523148203",
+      "size": 774288
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +37,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/RakibRyan/after-five-api"
+  "homepage": "https://github.com/RakibRyan/after-five-api",
+  "checkver": {
+    "kind": "git",
+    "repository": "RakibRyan/after-five-api",
+    "branch": "main"
+  }
 }

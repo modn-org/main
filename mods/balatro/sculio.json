@@ -4,6 +4,16 @@
   "game": "balatro",
   "name": "Sculio",
   "version": "1.7.7",
+  "summary": "Adds Jokers, consumables and mechanics in the vanilla style.",
+  "authors": [
+    "Seb",
+    "Marffe",
+    "BrandonE"
+  ],
+  "tags": [
+    "content",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +26,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/crmykybord/Sculio"
+  "homepage": "https://github.com/crmykybord/Sculio",
+  "checkver": {
+    "kind": "git",
+    "repository": "crmykybord/Sculio",
+    "branch": "main"
+  }
 }

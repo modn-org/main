@@ -4,6 +4,21 @@
   "game": "balatro",
   "name": "DismissAlert",
   "version": "1.0.0",
+  "summary": "Dismisses discovery alert icons with one click.",
+  "authors": [
+    "Breezebuilder"
+  ],
+  "tags": [
+    "interface",
+    "quality-of-life"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Breezebuilder/DismissAlert/391f0d848d8d2ae8739c55d239fa0125b222338b/assets/2x/icon.png",
+      "blake3": "684bebd8112a949b3271c6c73fcfac188a9b506467e23b19150eb670e66b02db",
+      "size": 2702
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +31,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Breezebuilder/DismissAlert"
+  "homepage": "https://github.com/Breezebuilder/DismissAlert",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Breezebuilder/DismissAlert",
+    "tag_pattern": "*"
+  }
 }

@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "MikasModCollection",
   "version": "0.13.3",
+  "summary": "Adds 60 Jokers, 7 decks, 2 Tarots and a Spectral card.",
+  "authors": [
+    "Mikadoe"
+  ],
+  "tags": [
+    "content",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/MikaSchoenmakers/MikasBalatro"
+  "homepage": "https://github.com/MikaSchoenmakers/MikasBalatro",
+  "checkver": {
+    "kind": "git",
+    "repository": "MikaSchoenmakers/MikasBalatro",
+    "branch": "main"
+  }
 }

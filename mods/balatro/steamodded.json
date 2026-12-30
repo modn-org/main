@@ -4,6 +4,20 @@
   "game": "balatro",
   "name": "Steamodded",
   "version": "26.1002.0",
+  "summary": "Mod loader and API for Balatro. Many mods need it.",
+  "authors": [
+    "Steamodded"
+  ],
+  "tags": [
+    "framework"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Steamodded/smods/af0fdb1eb2c9e191262c128bc88bbc4da991e12d/icon.png",
+      "blake3": "ca3a82d31b1871dc75a042490f449f88c767c1903c860e4bdadca2a8c1c3102a",
+      "size": 32481
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -15,5 +29,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/Steamodded/smods"
+  "homepage": "https://github.com/Steamodded/smods",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Steamodded/smods",
+    "tag_pattern": "*"
+  }
 }

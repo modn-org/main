@@ -4,6 +4,20 @@
   "game": "balatro",
   "name": "typist",
   "version": "2.3.0",
+  "summary": "Adds keyboard controls for almost every action.",
+  "authors": [
+    "kasimeka"
+  ],
+  "tags": [
+    "controls"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/kasimeka/balatro-typist-mod/5aff78725b1e27c0c9c3233e331ff44bc2af0a78/assets/controller-hints.png",
+      "blake3": "0231dadf682c422bcb39bdb2bb80a82adf8582611aa18d5f1ffce88a7aedb4b6",
+      "size": 33217
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -15,5 +29,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/kasimeka/balatro-typist-mod"
+  "homepage": "https://github.com/kasimeka/balatro-typist-mod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "kasimeka/balatro-typist-mod",
+    "tag_pattern": "*"
+  }
 }

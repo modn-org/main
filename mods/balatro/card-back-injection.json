@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "CardBackInjection",
   "version": "2.1.1",
+  "summary": "Loads custom card backs from image files.",
+  "authors": [
+    "Kenny Stone"
+  ],
+  "tags": [
+    "framework",
+    "textures"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Ken-Shi/Balatro_CardBackInjection"
+  "homepage": "https://github.com/Ken-Shi/Balatro_CardBackInjection",
+  "checkver": {
+    "kind": "git",
+    "repository": "Ken-Shi/Balatro_CardBackInjection",
+    "branch": "main"
+  }
 }

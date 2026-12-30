@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "re:Blue Stake",
   "version": "0.2.1",
+  "summary": "Blue Stake makes Showdown Blinds twice as frequent instead of removing a discard.",
+  "authors": [
+    "wingedcatgirl"
+  ],
+  "tags": [
+    "gameplay"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/wingedcatgirl/re-Blue-Stake"
+  "homepage": "https://github.com/wingedcatgirl/re-Blue-Stake",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "wingedcatgirl/re-Blue-Stake",
+    "tag_pattern": "*"
+  }
 }

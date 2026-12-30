@@ -4,6 +4,14 @@
   "game": "cyberpunk-2077",
   "name": "Cyber Engine Tweaks",
   "version": "1.38.1",
+  "summary": "Lua scripting framework with an in-game console and game tweaks.",
+  "authors": [
+    "maximegmd"
+  ],
+  "tags": [
+    "framework",
+    "scripting"
+  ],
   "archive_format": "zip",
   "blake3": "8b81ebcd75af7c8322cb2fa06ddd3e00bc77cd3eb84b0cd7fcb1e36563d86dd7",
   "sources": [
@@ -17,5 +25,10 @@
   "dependencies": [
     "red4ext"
   ],
-  "homepage": "https://github.com/maximegmd/CyberEngineTweaks"
+  "homepage": "https://github.com/maximegmd/CyberEngineTweaks",
+  "checkver": {
+    "kind": "github-release",
+    "repository": "maximegmd/CyberEngineTweaks",
+    "asset_pattern": "cet_*.zip"
+  }
 }

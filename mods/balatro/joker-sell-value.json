@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "JokerSellValue",
   "version": "1.3.0",
+  "summary": "Shows the sell value of Jokers in the shop and in Buffoon Packs.",
+  "authors": [
+    "OppositeWolf770"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/OppositeWolf770/JokerSellValue"
+  "homepage": "https://github.com/OppositeWolf770/JokerSellValue",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "OppositeWolf770/JokerSellValue",
+    "tag_pattern": "*"
+  }
 }

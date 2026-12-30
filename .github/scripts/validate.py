@@ -14,7 +14,10 @@ import subprocess
 import tempfile
 import zipfile
 
+from metadata import metadata_problems
 from pack import pack
+
+REQUIRED_COLLECTIONS = ("essentials", "featured")
 
 SEMVER_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
 
@@ -39,6 +42,12 @@ def current_releases(bucket: Path) -> set[tuple[str, str]]:
         for path in (bucket / "mods").glob("*/*.json")
         if "@" not in path.stem
     }
+
+
+def require_metadata(bucket: Path) -> None:
+    for path in sorted((bucket / "mods").glob("*/*.json")):
+        problems = metadata_problems(json.loads(path.read_text(encoding="utf-8")))
+        require(not problems, f"{path.relative_to(bucket).as_posix()}: {', '.join(problems)}")
 
 
 def sign_copy(archive: Path, signer: Path, work: Path) -> tuple[Path, str]:
@@ -95,7 +104,29 @@ def write_requires(archive: Path, output: Path) -> dict[str, object]:
     return document
 
 
+def fixture_modn(archive: Path, modn_binary: Path, signer: Path, work: Path):
+    """Return a function that runs modn against a signed copy of the archive, with its state in work."""
+    signed, public_key = sign_copy(archive, signer, work)
+    env = {key: value for key, value in os.environ.items() if not key.startswith("MODN_")}
+    env["LOCALAPPDATA"] = str(work / "data")
+    env["APPDATA"] = str(work / "appdata")
+    (work / "appdata").mkdir()
+    env["MODN_MAIN_BUCKET_SOURCE"] = str(signed)
+    env["MODN_TEST_MAIN_BUCKET_PUBLIC_KEY"] = public_key
+
+    def modn(*command: str):
+        result = subprocess.run(
+            [str(modn_binary.resolve()), "--json", "--state-dir", str(work / "state"),
+             *command],
+            env=env, capture_output=True, text=True, check=False)
+        require(result.returncode == 0, f"modn {' '.join(command)}: {result.stderr.strip()}")
+        return json.loads(result.stdout)
+
+    return modn
+
+
 def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str:
+    require_metadata(bucket)
     archive = output.resolve() / "main-bucket.zip"
     pack(bucket, archive)
     requires = write_requires(archive, output)
@@ -104,22 +135,7 @@ def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str
         repeat = work / "repeat.zip"
         pack(bucket, repeat)
         require(repeat.read_bytes() == archive.read_bytes(), "packing is not deterministic")
-        signed, public_key = sign_copy(archive, signer, work)
-        env = {key: value for key, value in os.environ.items() if not key.startswith("MODN_")}
-        env["LOCALAPPDATA"] = str(work / "data")
-        env["APPDATA"] = str(work / "appdata")
-        (work / "appdata").mkdir()
-        env["MODN_MAIN_BUCKET_SOURCE"] = str(signed)
-        env["MODN_TEST_MAIN_BUCKET_PUBLIC_KEY"] = public_key
-
-        def modn(*command: str):
-            result = subprocess.run(
-                [str(modn_binary.resolve()), "--json", "--state-dir", str(work / "state"),
-                 *command],
-                env=env, capture_output=True, text=True, check=False)
-            require(result.returncode == 0, f"modn {' '.join(command)}: {result.stderr.strip()}")
-            return json.loads(result.stdout)
-
+        modn = fixture_modn(archive, modn_binary, signer, work)
         require(modn("bucket", "update")["changed"], "first update reported no change")
         require(not modn("bucket", "update")["changed"], "repeated update reported a change")
         listed = {(p["game"], p["id"]) for p in modn("search") if p["bucket"] == "main"}
@@ -131,6 +147,13 @@ def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str
             marker = work / "games" / game / GAME_MARKERS[game]
             marker.parent.mkdir(parents=True, exist_ok=True)
             marker.write_bytes(b"validation fixture")
+            for collection in REQUIRED_COLLECTIONS:
+                path = bucket / "collections" / game / f"{collection}.json"
+                require(path.is_file(), f"no {collection} collection for {game}")
+        for listing in modn("collection", "list"):
+            reference = f"main/{listing['game']}/{listing['id']}"
+            missing = modn("collection", "show", reference)["missing"]
+            require(not missing, f"{reference} lists unpublished mods: {', '.join(missing)}")
         for game, package in sorted(expected):
             reference = f"main/{game}/{package}"
             # The validator is a disposable fixture, so it approves every

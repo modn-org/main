@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "House of Hearts",
   "version": "1.8.2",
+  "summary": "Adds 15 Jokers and a deck, made for a heart health charity event.",
+  "description": "Adds 15 Jokers, a deck and 15 achievements. The Balatro University community made it for the American Heart Association's House of Hearts event in 2026.",
+  "authors": [
+    "Balatro University Discord"
+  ],
+  "tags": [
+    "decks",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/plagger7/house-of-hearts"
+  "homepage": "https://github.com/plagger7/house-of-hearts",
+  "checkver": {
+    "kind": "git",
+    "repository": "plagger7/house-of-hearts",
+    "branch": "master"
+  }
 }

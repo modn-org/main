@@ -4,6 +4,34 @@
   "game": "balatro",
   "name": "Redux Arcanum",
   "version": "2.0.3",
+  "summary": "Adds Alchemical Cards with strong, temporary effects.",
+  "description": "Rewrite of Codex Arcanum. It adds Alchemical Cards that you use during a blind to gain hands and discards, duplicate cards, remove debuffs and more.",
+  "authors": [
+    "itayfeder",
+    "Lyman",
+    "Jumbo"
+  ],
+  "tags": [
+    "consumables",
+    "content"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/jumbocarrot0/Redux-Arcanum/45bfdf552d615f4c6ef604111498d322a5a83fbd/art/alchemical_1_menu.png",
+      "blake3": "fab54e716d0eb1bba3ef20610ed70028653319f3827ed1d68ae93a3d6186397f",
+      "size": 670002
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jumbocarrot0/Redux-Arcanum/45bfdf552d615f4c6ef604111498d322a5a83fbd/art/booster_menu.png",
+      "blake3": "79060e648864fc5cc34d9fadcf27c65aea32a306a52b5e8cd9b287b374e37eff",
+      "size": 851764
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jumbocarrot0/Redux-Arcanum/45bfdf552d615f4c6ef604111498d322a5a83fbd/art/jokers_menu.png",
+      "blake3": "4ab46553d412c7f276b1a66032214ab33464ac53dfb65e4512d2c690708e57c4",
+      "size": 602563
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +44,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/jumbocarrot0/Redux-Arcanum"
+  "homepage": "https://github.com/jumbocarrot0/Redux-Arcanum",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "jumbocarrot0/Redux-Arcanum",
+    "tag_pattern": "*"
+  }
 }

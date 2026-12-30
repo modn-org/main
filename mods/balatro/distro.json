@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Distro",
   "version": "1.0.0",
+  "summary": "Shows your run in Discord Rich Presence.",
+  "authors": [
+    "DVRP"
+  ],
+  "tags": [
+    "integration"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/dvrp0/distro"
+  "homepage": "https://github.com/dvrp0/distro",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "dvrp0/distro",
+    "tag_pattern": "*"
+  }
 }

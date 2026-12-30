@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Balatro Stats",
   "version": "0.3.0",
+  "summary": "Shows your personal best for each scaling Joker on its card.",
+  "description": "Records your personal best for each scaling Joker and the highest level of each poker hand. It also extends the Card Stats screen to every discovered card.",
+  "authors": [
+    "jagodben"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/jagodben/Balatro-Record-Stats-Mod"
+  "homepage": "https://github.com/jagodben/Balatro-Record-Stats-Mod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "jagodben/Balatro-Record-Stats-Mod",
+    "tag_pattern": "*"
+  }
 }

@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Spectral Recolours",
   "version": "1.0.0",
+  "summary": "Recolours every Spectral card with a shader and a palette you define.",
+  "authors": [
+    "Eremel_"
+  ],
+  "tags": [
+    "textures"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Eremel/SpectralRecolours"
+  "homepage": "https://github.com/Eremel/SpectralRecolours",
+  "checkver": {
+    "kind": "git",
+    "repository": "Eremel/SpectralRecolours",
+    "branch": "main"
+  }
 }

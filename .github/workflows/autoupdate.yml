@@ -1,0 +1,96 @@
+name: Update manifests
+
+on:
+  schedule:
+    - cron: '20 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: autoupdate
+
+env:
+  BRANCH: autoupdate/manifests
+  BOT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          path: bucket
+      - name: Read the pinned modn revision
+        id: modn
+        run: echo "ref=$(tr -d '[:space:]' < bucket/.github/modn-ref)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: modn-org/modn
+          ref: ${{ steps.modn.outputs.ref }}
+          path: modn
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: modn
+      - name: Build the pinned modn with the test signer key
+        working-directory: modn
+        run: |
+          cargo build --locked -p modn-cli --features modn-core/test-main-key
+          cargo build --locked -p modn-core --example sign_catalog
+      - name: Commit each safe update
+        id: update
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git -C bucket config user.name "github-actions[bot]"
+          git -C bucket config user.email "$BOT_EMAIL"
+          python3 bucket/.github/scripts/autoupdate.py bucket modn/target/debug/modn \
+            modn/target/debug/examples/sign_catalog "$RUNNER_TEMP/summary.md"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Open or refresh the pull request
+        if: steps.update.outputs.updated != '0'
+        working-directory: bucket
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UPDATED: ${{ steps.update.outputs.updated }}
+        run: |
+          remote="refs/remotes/origin/$BRANCH"
+          if git rev-parse --quiet --verify "$remote" > /dev/null; then
+            authors="$(git log --no-merges --format=%ae "origin/main..$remote")"
+            if [ -n "$authors" ] && grep -qvxF "$BOT_EMAIL" <<< "$authors"; then
+              echo "::warning::$BRANCH has a commit from a person. Merge or delete it to resume updates."
+              exit 0
+            fi
+          fi
+          title="Update $UPDATED mods from upstream"
+          start_ci=false
+          # An unchanged branch keeps its review and its CI result.
+          if ! git diff --quiet "$remote" HEAD 2> /dev/null; then
+            git push --force origin "HEAD:refs/heads/$BRANCH"
+            start_ci=true
+          fi
+          number="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --title "$title" --body-file "$RUNNER_TEMP/summary.md"
+          else
+            gh pr create --head "$BRANCH" --base main --title "$title" --body-file "$RUNNER_TEMP/summary.md"
+            start_ci=true
+          fi
+          if [ "$start_ci" = true ]; then
+            gh workflow run ci.yml --ref "$BRANCH"
+          fi
+      - name: Report failed checks
+        if: steps.update.outputs.error != '0'
+        env:
+          ERRORS: ${{ steps.update.outputs.error }}
+        run: |
+          echo "::error::$ERRORS packages could not be checked. See the run summary."
+          exit 1

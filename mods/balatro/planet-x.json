@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Planet X",
   "version": "0.1.0",
+  "summary": "Groups the collection pages by the mod that adds each item.",
+  "authors": [
+    "PokeRen"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/RenSnek/PlanetX"
+  "homepage": "https://github.com/RenSnek/PlanetX",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "RenSnek/PlanetX",
+    "tag_pattern": "*"
+  }
 }

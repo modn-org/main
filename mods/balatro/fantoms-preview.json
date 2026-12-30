@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Fantoms Preview",
   "version": "2.5.0",
+  "summary": "Previews the score and money of a hand before you play it.",
+  "authors": [
+    "Fantom",
+    "Divvy"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Fantom-Balatro/Fantoms-Preview"
+  "homepage": "https://github.com/Fantom-Balatro/Fantoms-Preview",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Fantom-Balatro/Fantoms-Preview",
+    "tag_pattern": "*"
+  }
 }

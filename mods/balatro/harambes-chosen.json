@@ -4,6 +4,20 @@
   "game": "balatro",
   "name": "Harambe's Chosen",
   "version": "1.0.1",
+  "summary": "Adds a Joker that takes over when Cavendish goes extinct.",
+  "authors": [
+    "Joolean"
+  ],
+  "tags": [
+    "jokers"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/JulianDeclercq/harambes-chosen/46443f892f49e53e70cf304d4f1fdb222ccfb6df/assets/github/description.webp",
+      "blake3": "6b0fa5f5d837d3b01953f4613162e8cedd57ec70db8c26e481fbe6d86f4a67c4",
+      "size": 13888
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +30,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/JulianDeclercq/harambes-chosen"
+  "homepage": "https://github.com/JulianDeclercq/harambes-chosen",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "JulianDeclercq/harambes-chosen",
+    "tag_pattern": "*"
+  }
 }

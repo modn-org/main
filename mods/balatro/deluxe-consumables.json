@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Deluxe Consumables",
   "version": "2.0.0",
+  "summary": "Adds Deluxe versions of the consumable cards.",
+  "authors": [
+    "JeffVi"
+  ],
+  "tags": [
+    "consumables"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/JeffVi/DX-Tarots"
+  "homepage": "https://github.com/JeffVi/DX-Tarots",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "JeffVi/DX-Tarots",
+    "tag_pattern": "*"
+  }
 }

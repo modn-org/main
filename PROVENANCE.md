@@ -13,8 +13,10 @@ describe them stay as history.
 
 ## Sources
 
-- **https**: the original GitHub release asset. Its SHA-256 matches the
-  `digest` GitHub publishes for that asset and a fresh download.
+- **https**: the original GitHub release asset. When the manifest has
+  `upstream_sha256`, that value matches the `digest` GitHub publishes for the
+  asset and a fresh download. The update workflow downloads a newer asset, pins
+  its BLAKE3 and removes `upstream_sha256`, which described the old asset.
 - **nexus**: no package in this bucket uses a Nexus source after 2026-12-15.
   Nexus-hosted mods install through direct `nxm://` links instead. The bucket
   contract still allows other buckets to pin one Nexus Mods file by `mod_id`
@@ -119,7 +121,7 @@ rollback also remove the empty directories that Modn created.
 
 | Package | Version | Source | Upstream | License | Pin |
 | --- | --- | --- | --- | --- | --- |
-| `lovely` | 0.10.0 | github-release | [ethangreen-dev/lovely-injector](https://github.com/ethangreen-dev/lovely-injector) | MIT | tag `v0.10.0`, asset `lovely-x86_64-pc-windows-msvc.zip`, SHA-256 `7f481f984ab8ee633c90ce18220c88a2da8f93ca86b6c3e3ff70a725c05807ab` |
+| `lovely` | 0.10.0 | https | [ethangreen-dev/lovely-injector](https://github.com/ethangreen-dev/lovely-injector) | MIT | tag `v0.10.0`, asset `lovely-x86_64-pc-windows-msvc.zip`, SHA-256 `7f481f984ab8ee633c90ce18220c88a2da8f93ca86b6c3e3ff70a725c05807ab` |
 | `steamodded` | 26.1002.0 | git | [Steamodded/smods](https://github.com/Steamodded/smods) | GPL-3.0 | tag `26.1002.0`, commit `af0fdb1eb2c9e191262c128bc88bbc4da991e12d` |
 | `balatro-draft` | 1.0.0dev | git | [thaeta-of-diamonds/Balatro-Draft](https://github.com/thaeta-of-diamonds/Balatro-Draft) | Unspecified | commit `7ae347d055380132ae42a926d6bd8ef0a4abb364` |
 | `balatro-multiplayer-api` | 1.0.8 | git | [Balatro-Multiplayer/BalatroMultiplayerAPI](https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI) | GPL-3.0 | commit `8e106e2feb33d2fd8817a7fe9b0d9f058e9b3500` |
@@ -355,3 +357,42 @@ printed its BLAKE3 pin. Git-only records keep their commit pin and have no archi
 | `cyberpunk-2077/red4ext` | `b9ae4351f547f90af58dfbf7445d45c55cd5ba24fbee27fb16fb5d91e9df621e` | `0702ab607c8269acdd3ad7113bddf950118714824a08459b3e5d9a766bcfb9c4` |
 | `cyberpunk-2077/redscript` | `882c57a80b07e453bc8a34cd8430f460aceed789581de8743638e19dcfb7936f` | `dc1e6b17595832d5c95b72ac3f3ef596688827a93588c58fe474db5617ad608e` |
 | `cyberpunk-2077/tweakxl` | `a7c39b769e6c51d9f27412a101fb87e6a1fb8452f0e37ee0d1d1f3f44e656fa8` | `f716680cfd41458f43a808697d2b96e3f1f0a6881992b5fcc95d0fe6894bbf45` |
+
+## Images
+
+On 2026-12-29, 19 of 83 packages got images in `media`. Each URL points to a file in the
+author's own repository at the commit that the package pins. The bucket holds no copy.
+`modn catalog pin-image` computed each pin. Screenshots show the game with the mod.
+
+| Package | Images, thumbnail first | Repository licence |
+| --- | --- | --- |
+| `amplified-screen-shake` | `preview.png` | MIT |
+| `balatro-multiplayer-api` | `icon.png` | GPL-3.0 |
+| `balatro-multiplayer-pvp` | `icon.png` | GPL-3.0 |
+| `brainstorm` | `Assets/BrainstormLogo.jpg` | MPL-2.0 |
+| `cardsharp` | `docs/cards.jpg`, `docs/blinds.jpg`, `docs/edit.jpg` | MIT |
+| `cartomancer` | `git-assets/deck-pile.jpg`, `git-assets/stackable-cards.jpg`, `git-assets/peek-shop.jpg`, `git-assets/blinds-info.jpg` | GPL-3.0 |
+| `debug-plus` | `assets/2x/modicon.png` | MPL-2.0 |
+| `deck-inversion-challenge-config` | `screenshots/gameplay2.png`, `screenshots/gameplay1.png` | GPL-3.0 |
+| `dismiss-alert` | `assets/2x/icon.png` | GPL-3.0 |
+| `flush-hotkeys` | `banner.gif` | MIT |
+| `foresight` | `docs/filter-editor.jpg`, `docs/crystal-ball.jpg`, `docs/save-states.jpg` | MIT |
+| `harambes-chosen` | `assets/github/description.webp` | MIT |
+| `joker-display` | `examples/example_3.png`, `examples/example_1.png` | GPL-3.0 |
+| `malverk` | `assets/2x/modicon.png` | GPL-3.0 |
+| `one-too-many-api` | `preview/4.jpg`, `preview/5.jpg` | MIT |
+| `redux-arcanum` | `art/alchemical_1_menu.png`, `art/booster_menu.png`, `art/jokers_menu.png` | GPL-3.0 |
+| `steamodded` | `icon.png` | GPL-3.0 |
+| `system-clock` | `assets/2x/icon.png` | GPL-3.0 |
+| `typist` | `assets/controller-hints.png` | GPL-3.0 |
+
+These packages have no image:
+
+- The repository has no licence file: `badlatro`, `balatro-draft`, `balatro-plus`, `balatro-stats`, `balatroman`, `card-back-injection`, `date-alive`, `distro`, `faint-disarray`, `fantoms-preview`, `gay`, `go-to-bed-minty`, `house-of-hearts`, `jank-jonklers`, `joker-evolution`, `joker-sell-value`, `left-tags`, `manual-flip`, `math-blinds`, `milatro`, `mor-jokers`, `more-fluff`, `neow-blessings`, `opandoras-box`, `planet-x`, `plus-joker`, `re-blue-stake`, `sculio`, `sdm0s-stuff`, `shop-curator`, `simple-fps-display`, `starrail-events`, `sticky-fingers`, `themed-jokers-retriggered`, `better-loot-markers`.
+- The repository has a custom licence, not a standard one: `menthol`, `re-unlock-all`, `spectrum-framework`.
+- The picture copies or imitates artwork of the game: `blueprint`, `card-sleeves`, `d6-jokers`, `handy`, `mikas-mod-collection`, `stickers-always-shown`.
+- The picture shows characters of another franchise: `balaquints`.
+- The author hosts the README images outside the repository, so their licence is unclear: `balatro-safety`, `dealers-choice`, `deselect-all`, `mod-settings`, `redscript`.
+- The repository has no image: `lovely`, `saturn`, `spectral-recolours`, `survival`, `archivexl`, `cet`, `codeware`, `input-loader`, `red4ext`, `tweakxl`.
+- The repository has only texture sheets, which can hold game artwork: `deluxe-consumables`, `lynverse-jokers`, `six-suits`.
+- The only image is a 28 MB GIF, over the 8 MiB limit: `planet-card-cash-out`.

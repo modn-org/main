@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Lynverse Jokers",
   "version": "2.0.0",
+  "summary": "Adds 30 Jokers based on Lyn Selensi and other characters.",
+  "authors": [
+    "AlexyoTheFirst"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/AlexyoTheFirst/Lynverse-Jokers"
+  "homepage": "https://github.com/AlexyoTheFirst/Lynverse-Jokers",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "AlexyoTheFirst/Lynverse-Jokers",
+    "tag_pattern": "*"
+  }
 }

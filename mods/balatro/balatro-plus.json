@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Balatro+",
   "version": "1.0.2-a",
+  "summary": "Expansion that adds new content to Balatro.",
+  "authors": [
+    "SomeCoder99"
+  ],
+  "tags": [
+    "content"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/SomeCoder99/balatro-plus"
+  "homepage": "https://github.com/SomeCoder99/balatro-plus",
+  "checkver": {
+    "kind": "git",
+    "repository": "SomeCoder99/balatro-plus",
+    "branch": "main"
+  }
 }

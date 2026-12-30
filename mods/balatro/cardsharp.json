@@ -4,6 +4,32 @@
   "game": "balatro",
   "name": "Cardsharp",
   "version": "1.0.1",
+  "summary": "In-game menu that spawns and edits cards and changes run values.",
+  "description": "In-game menu that spawns cards, creates custom playing cards, edits money, hands and slots, picks boss blinds and saves or loads a run. It lists content from other mods too.",
+  "authors": [
+    "Wickedlizerd"
+  ],
+  "tags": [
+    "cheats",
+    "tools"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/ErikDombi/Cardsharp/7f824f02a9bf34846906de968ac59612d4eb7bec/docs/cards.jpg",
+      "blake3": "e2671263ab88c37d77c02b3cc96c455f48e2415f06ba4b8fafd38f4886839170",
+      "size": 174979
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ErikDombi/Cardsharp/7f824f02a9bf34846906de968ac59612d4eb7bec/docs/blinds.jpg",
+      "blake3": "503d3676f07a98d8ca6681f02526f30803c64abeead8454dc450dc1b7a203ecf",
+      "size": 164366
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ErikDombi/Cardsharp/7f824f02a9bf34846906de968ac59612d4eb7bec/docs/edit.jpg",
+      "blake3": "71213bf91b7e39d04d6d00fa9b3abddc52ee7a62357ccf92b72e352cf0795974",
+      "size": 184726
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +42,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/ErikDombi/Cardsharp"
+  "homepage": "https://github.com/ErikDombi/Cardsharp",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "ErikDombi/Cardsharp",
+    "tag_pattern": "*"
+  }
 }

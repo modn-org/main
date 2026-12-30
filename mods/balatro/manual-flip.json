@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Manual Flip",
   "version": "1.0.0",
+  "summary": "Adds a hotkey that flips the selected cards and Jokers.",
+  "authors": [
+    "ssyangchn"
+  ],
+  "tags": [
+    "controls"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/SSYANGCHN/ManualFlip"
+  "homepage": "https://github.com/SSYANGCHN/ManualFlip",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "SSYANGCHN/ManualFlip",
+    "tag_pattern": "*"
+  }
 }

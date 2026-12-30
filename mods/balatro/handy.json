@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Handy",
   "version": "2.0.8",
+  "summary": "Adds keybinds, faster selection, quick buy and sell, and game speed control.",
+  "description": "Adds keybinds for the standard actions, selection by hovering, and quick buy, sell and use. It can raise the game speed and skip animations.",
+  "authors": [
+    "SleepyG11"
+  ],
+  "tags": [
+    "controls",
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -15,5 +24,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/SleepyG11/HandyBalatro"
+  "homepage": "https://github.com/SleepyG11/HandyBalatro",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "SleepyG11/HandyBalatro",
+    "tag_pattern": "*"
+  }
 }

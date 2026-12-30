@@ -1,0 +1,20 @@
+:root {
+  --modn-color-surface: #1c2b29;
+  --modn-color-surface-raised: #2c4440;
+  --modn-color-text-muted: #b8cdc7;
+  --modn-color-border: #55776e;
+
+  --modn-ante-ink: #14211f;
+  --modn-ante-frame: #a3bdb5;
+  --modn-ante-inset: #243835;
+  --modn-ante-grey: #46675f;
+  --modn-ante-grey-hover: #3b5850;
+  --modn-ante-card-back: #0073ba;
+  --modn-ante-card-back-stripe: #00639f;
+}
+
+.modn-app,
+.modn-library__hero,
+.modn-details__header {
+  background-image: url(assets/swirl-small-blind.png);
+}

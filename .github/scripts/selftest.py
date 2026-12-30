@@ -44,7 +44,40 @@ def missing_min_modn_version(bucket: Path) -> None:
     edit(module, lambda m: m.pop("min_modn_version", None))
 
 
+def missing_summary(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m.pop("summary"))
+
+
+def missing_authors(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m.pop("authors"))
+
+
+def empty_tags(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m.update(tags=[]))
+
+
+def unknown_tag(bucket: Path) -> None:
+    edit(manifests(bucket)[0], lambda m: m["tags"].append("validation-unknown"))
+
+
+def missing_featured_collection(bucket: Path) -> None:
+    (bucket / "collections" / "balatro" / "featured.json").unlink()
+
+
+def unpublished_collection_mod(bucket: Path) -> None:
+    edit(bucket / "collections" / "balatro" / "featured.json",
+         lambda c: c["mods"].append("validation-missing"))
+
+
 CASES = {
+    "missing featured collection": (
+        missing_featured_collection, "no featured collection for balatro"),
+    "unpublished collection mod": (
+        unpublished_collection_mod, "main/balatro/featured lists unpublished mods"),
+    "missing summary": (missing_summary, "missing summary"),
+    "missing authors": (missing_authors, "missing authors"),
+    "empty tags": (empty_tags, "missing tags"),
+    "unknown tag": (unknown_tag, "unknown tag 'validation-unknown'"),
     "future host API": (future_host_api, "incompatible host API"),
     "unavailable dependency": (unavailable_dependency, "validation-missing"),
     "unsatisfied version requirement": (unsatisfied_requirement, ">=999999"),

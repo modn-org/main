@@ -4,6 +4,32 @@
   "game": "balatro",
   "name": "Foresight",
   "version": "1.0.0",
+  "summary": "Seed finder, run forecast, save states and undo in one menu.",
+  "description": "Finds seeds that match your filters, previews upcoming shops and packs, keeps ten save states and undoes hands. It counts content from other mods too.",
+  "authors": [
+    "Wickedlizerd"
+  ],
+  "tags": [
+    "cheats",
+    "tools"
+  ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/ErikDombi/Foresight/31dabff7deb939c79db92eb054006da01d5d5507/docs/filter-editor.jpg",
+      "blake3": "3570aad6166c72f1906948a1c9bcfff6b87f06a23962eb36203e7267bc8cf9f8",
+      "size": 233828
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ErikDombi/Foresight/31dabff7deb939c79db92eb054006da01d5d5507/docs/crystal-ball.jpg",
+      "blake3": "696c95fbd7f5ac64edc5dc3760c92a14bc94d834669edaf967fb0fea94e6c60f",
+      "size": 202966
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ErikDombi/Foresight/31dabff7deb939c79db92eb054006da01d5d5507/docs/save-states.jpg",
+      "blake3": "f21d62ba020f2d20bc3c55ea5aa62ed95957750dffdad7c8d64cff5aa0a40abf",
+      "size": 172050
+    }
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +42,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/ErikDombi/Foresight"
+  "homepage": "https://github.com/ErikDombi/Foresight",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "ErikDombi/Foresight",
+    "tag_pattern": "*"
+  }
 }

@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "D6 Jokers",
   "version": "0.7.22",
+  "summary": "Adds Jokers whose effect depends on a die roll.",
+  "description": "Adds a set of Jokers with six effects each. A die roll picks the effect at the start of a blind. Seven Dice Modifier consumables change the sides.",
+  "authors": [
+    "ItsFlowwey"
+  ],
+  "tags": [
+    "consumables",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/GauntletGames-2086/D6-Jokers"
+  "homepage": "https://github.com/GauntletGames-2086/D6-Jokers",
+  "checkver": {
+    "kind": "git",
+    "repository": "GauntletGames-2086/D6-Jokers",
+    "branch": "main"
+  }
 }

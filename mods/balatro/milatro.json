@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Milatro",
   "version": "1.1.0",
+  "summary": "Adds 30 Jokers inspired by the vanilla ones.",
+  "authors": [
+    "Milan",
+    "Emilia",
+    "Emma"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/milankapitein/milatro-mod"
+  "homepage": "https://github.com/milankapitein/milatro-mod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "milankapitein/milatro-mod",
+    "tag_pattern": "*"
+  }
 }

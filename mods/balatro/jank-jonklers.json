@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "JankJonklers",
   "version": "0.21",
+  "summary": "Adds a set of Jokers and matching challenges.",
+  "authors": [
+    "Lyman"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/SpikeOf2010/JankJonklers"
+  "homepage": "https://github.com/SpikeOf2010/JankJonklers",
+  "checkver": {
+    "kind": "git",
+    "repository": "SpikeOf2010/JankJonklers",
+    "branch": "main"
+  }
 }

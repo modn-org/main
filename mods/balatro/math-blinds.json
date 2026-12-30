@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "MathBlinds",
   "version": "1.0.0",
+  "summary": "Adds blinds based on mathematical symbols.",
+  "authors": [
+    "Bazinga_9000",
+    "tauttie"
+  ],
+  "tags": [
+    "blinds"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -16,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Bazinga9000/MathBlinds"
+  "homepage": "https://github.com/Bazinga9000/MathBlinds",
+  "checkver": {
+    "kind": "git",
+    "repository": "Bazinga9000/MathBlinds",
+    "branch": "main"
+  }
 }

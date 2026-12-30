@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Balatro Safety",
   "version": "1.0.0",
+  "summary": "Asks for confirmation before choices that can ruin a run. Made for Balamod.",
+  "description": "Asks for confirmation before choices that can ruin a run. The author made it for the Balamod loader, version 1.0.5 or later, which this catalog does not provide.",
+  "authors": [
+    "Zei33"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",
@@ -13,5 +21,10 @@
   ],
   "redistributable": false,
   "dependencies": [],
-  "homepage": "https://github.com/Zei33/balatro-safety-balamod"
+  "homepage": "https://github.com/Zei33/balatro-safety-balamod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Zei33/balatro-safety-balamod",
+    "tag_pattern": "*"
+  }
 }

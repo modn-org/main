@@ -4,6 +4,14 @@
   "game": "cyberpunk-2077",
   "name": "Codeware",
   "version": "1.21.2",
+  "summary": "Library for redscript and Cyber Engine Tweaks mods.",
+  "authors": [
+    "psiberx"
+  ],
+  "tags": [
+    "framework",
+    "scripting"
+  ],
   "archive_format": "zip",
   "blake3": "28785048cf3152bc73aff7b2ad4a37f20cbf8a46a75c0d33b6fb563da882afdd",
   "sources": [
@@ -22,5 +30,10 @@
   "dependency_versions": {
     "red4ext": ">=1.31.0",
     "redscript": ">=0.5.32"
+  },
+  "checkver": {
+    "kind": "github-release",
+    "repository": "psiberx/cp2077-codeware",
+    "asset_pattern": "Codeware-*.?.zip"
   }
 }

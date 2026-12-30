@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "featured",
+  "game": "cyberpunk-2077",
+  "name": "Featured",
+  "summary": "Mods and tools to start with in Cyberpunk 2077.",
+  "mods": [
+    "better-loot-markers",
+    "mod-settings",
+    "input-loader",
+    "cet"
+  ]
+}
