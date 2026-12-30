@@ -2,8 +2,8 @@
   "schema_version": 2,
   "id": "one-too-many-api",
   "game": "balatro",
-  "name": "One Too Many API",
-  "version": "1.0.0",
+  "name": "After 5 API",
+  "version": "2.0.0",
   "summary": "Library for playing hands of more than five cards.",
   "authors": [
     "theAstra",
@@ -29,7 +29,7 @@
     {
       "kind": "git",
       "repository": "RakibRyan/after-five-api",
-      "commit": "4280237dd66a4902479781d3724fa6268465c908"
+      "commit": "72d5eb60263db32d1000bc1711ce2f84255bc284"
     }
   ],
   "redistributable": false,
