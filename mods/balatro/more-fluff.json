@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/notmario/MoreFluff"
+  "homepage": "https://github.com/notmario/MoreFluff",
+  "checkver": {
+    "kind": "git",
+    "repository": "notmario/MoreFluff",
+    "branch": "main"
+  }
 }

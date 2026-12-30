@@ -18,5 +18,10 @@
   "homepage": "https://github.com/jac3km4/redscript",
   "executables": [
     "engine/tools/scc.exe"
-  ]
+  ],
+  "checkver": {
+    "kind": "github-release",
+    "repository": "jac3km4/redscript",
+    "asset_pattern": "redscript-v*-windows.zip"
+  }
 }

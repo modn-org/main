@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/Eremel/SpectralRecolours"
+  "homepage": "https://github.com/Eremel/SpectralRecolours",
+  "checkver": {
+    "kind": "git",
+    "repository": "Eremel/SpectralRecolours",
+    "branch": "main"
+  }
 }

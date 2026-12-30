@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/SpikeOf2010/JankJonklers"
+  "homepage": "https://github.com/SpikeOf2010/JankJonklers",
+  "checkver": {
+    "kind": "git",
+    "repository": "SpikeOf2010/JankJonklers",
+    "branch": "main"
+  }
 }

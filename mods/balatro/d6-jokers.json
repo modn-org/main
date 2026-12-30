@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/GauntletGames-2086/D6-Jokers"
+  "homepage": "https://github.com/GauntletGames-2086/D6-Jokers",
+  "checkver": {
+    "kind": "git",
+    "repository": "GauntletGames-2086/D6-Jokers",
+    "branch": "main"
+  }
 }

@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/SDM0/Joker-Evolution"
+  "homepage": "https://github.com/SDM0/Joker-Evolution",
+  "checkver": {
+    "kind": "git",
+    "repository": "SDM0/Joker-Evolution",
+    "branch": "main"
+  }
 }

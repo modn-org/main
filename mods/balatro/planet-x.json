@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/RenSnek/PlanetX"
+  "homepage": "https://github.com/RenSnek/PlanetX",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "RenSnek/PlanetX",
+    "tag_pattern": "*"
+  }
 }

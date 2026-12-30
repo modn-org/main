@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Aurelius7309/SixSuits"
+  "homepage": "https://github.com/Aurelius7309/SixSuits",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Aurelius7309/SixSuits",
+    "tag_pattern": "*"
+  }
 }

@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/CrazyCat911/Badlatro"
+  "homepage": "https://github.com/CrazyCat911/Badlatro",
+  "checkver": {
+    "kind": "git",
+    "repository": "CrazyCat911/Badlatro",
+    "branch": "master"
+  }
 }

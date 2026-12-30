@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/snowylight/datealivebalatro"
+  "homepage": "https://github.com/snowylight/datealivebalatro",
+  "checkver": {
+    "kind": "git",
+    "repository": "snowylight/datealivebalatro",
+    "branch": "steamodded1.0.0"
+  }
 }

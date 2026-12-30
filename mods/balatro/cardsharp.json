@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/ErikDombi/Cardsharp"
+  "homepage": "https://github.com/ErikDombi/Cardsharp",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "ErikDombi/Cardsharp",
+    "tag_pattern": "*"
+  }
 }

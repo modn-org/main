@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/andy-balatro/Left-Tags"
+  "homepage": "https://github.com/andy-balatro/Left-Tags",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "andy-balatro/Left-Tags",
+    "tag_pattern": "*"
+  }
 }

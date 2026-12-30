@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/SSYANGCHN/ManualFlip"
+  "homepage": "https://github.com/SSYANGCHN/ManualFlip",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "SSYANGCHN/ManualFlip",
+    "tag_pattern": "*"
+  }
 }

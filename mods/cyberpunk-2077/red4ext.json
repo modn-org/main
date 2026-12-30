@@ -15,5 +15,10 @@
   "redistributable": false,
   "upstream_sha256": "b9ae4351f547f90af58dfbf7445d45c55cd5ba24fbee27fb16fb5d91e9df621e",
   "dependencies": [],
-  "homepage": "https://github.com/WopsS/RED4ext"
+  "homepage": "https://github.com/WopsS/RED4ext",
+  "checkver": {
+    "kind": "github-release",
+    "repository": "WopsS/RED4ext",
+    "asset_pattern": "red4ext-?.*.zip"
+  }
 }

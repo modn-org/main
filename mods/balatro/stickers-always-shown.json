@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/SirMaiquis/Balatro-Stickers-Always-Shown"
+  "homepage": "https://github.com/SirMaiquis/Balatro-Stickers-Always-Shown",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "SirMaiquis/Balatro-Stickers-Always-Shown",
+    "tag_pattern": "*"
+  }
 }
