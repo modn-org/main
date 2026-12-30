@@ -50,8 +50,12 @@ compress differently, so only CI publishes the release ZIP.
 `themes/<game-id>/<theme-id>/` holds `theme.json`, `theme.css`, optional
 `theme.<variant>.css` files and `assets/`. The contract is in the Modn wiki:
 [Game themes](https://github.com/modn-org/modn/wiki/Game-Themes).
-CI runs `modn theme check` on every theme. The official Cyberpunk 2077 theme is
-`themes/cyberpunk-2077/night-city/`.
+CI runs `modn theme check` on every theme. The official themes are:
+
+- Balatro: `themes/balatro/ante-up/`, with the variants `small-blind` and
+  `boss-blind`. `.github/scripts/balatro_theme_art.py` generates its art.
+- Cyberpunk 2077: `themes/cyberpunk-2077/night-city/`, with the variants `neon`
+  and `noir`.
 
 Theme text uses LF line endings and PNG and WOFF2 assets are binary, because
 the theme digest covers file bytes. `.gitattributes` enforces both.
