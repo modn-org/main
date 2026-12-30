@@ -1,3 +1,4 @@
+import contextlib
 import json
 from pathlib import Path
 import subprocess
@@ -130,6 +131,27 @@ class Check(unittest.TestCase):
     def test_a_version_that_modn_refuses_is_held(self):
         outcome = self.check("git-tag", "1.2.0", "unused", "EXECUTABLE_PAYLOAD")
         self.assertEqual((outcome.status, outcome.detail), ("held", "EXECUTABLE_PAYLOAD"))
+
+
+class Commit(unittest.TestCase):
+    def test_commits_in_a_bucket_given_by_a_relative_path(self):
+        with tempfile.TemporaryDirectory() as work, contextlib.chdir(work):
+            bucket = Path("bucket")
+            path = bucket / "mods" / "balatro" / "mod.json"
+            path.parent.mkdir(parents=True)
+            path.write_text("{}")
+            (bucket / "PROVENANCE.md").write_text("")
+            git = ("git", "-C", "bucket")
+            for command in (("init", "--quiet"), ("config", "user.name", "t"),
+                            ("config", "user.email", "t@example.com"), ("add", "."),
+                            ("commit", "--quiet", "-m", "base")):
+                subprocess.run([*git, *command], check=True)
+            old, new = git_manifest("1.0.0", OLD), git_manifest("1.1.0", NEW)
+            autoupdate.commit(bucket, Outcome("balatro", "mod", "updated", old, new, json.dumps(new)))
+            shown = subprocess.run(
+                [*git, "show", "--format=%s", "--name-only"], check=True, capture_output=True, text=True)
+        self.assertEqual(
+            shown.stdout.split("\n\n"), ["mod: Update to version 1.1.0", "mods/balatro/mod.json\n"])
 
 
 class Reports(unittest.TestCase):
