@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/SDM0/SDM_0-s-Stuff"
+  "homepage": "https://github.com/SDM0/SDM_0-s-Stuff",
+  "checkver": {
+    "kind": "git",
+    "repository": "SDM0/SDM_0-s-Stuff",
+    "branch": "main"
+  }
 }

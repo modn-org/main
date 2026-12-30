@@ -26,5 +26,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/crmykybord/Sculio"
+  "homepage": "https://github.com/crmykybord/Sculio",
+  "checkver": {
+    "kind": "git",
+    "repository": "crmykybord/Sculio",
+    "branch": "main"
+  }
 }

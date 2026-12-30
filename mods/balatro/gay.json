@@ -22,5 +22,10 @@
   ],
   "redistributable": false,
   "dependencies": [],
-  "homepage": "https://github.com/heyimkyu/balatro-gay"
+  "homepage": "https://github.com/heyimkyu/balatro-gay",
+  "checkver": {
+    "kind": "git",
+    "repository": "heyimkyu/balatro-gay",
+    "branch": "main"
+  }
 }

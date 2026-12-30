@@ -25,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI"
+  "homepage": "https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Balatro-Multiplayer/BalatroMultiplayerAPI",
+    "tag_pattern": "*"
+  }
 }

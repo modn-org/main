@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Breezebuilder/DismissAlert"
+  "homepage": "https://github.com/Breezebuilder/DismissAlert",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Breezebuilder/DismissAlert",
+    "tag_pattern": "*"
+  }
 }

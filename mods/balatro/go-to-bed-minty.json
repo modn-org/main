@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/wingedcatgirl/Go-To-Bed--Minty"
+  "homepage": "https://github.com/wingedcatgirl/Go-To-Bed--Minty",
+  "checkver": {
+    "kind": "git",
+    "repository": "wingedcatgirl/Go-To-Bed--Minty",
+    "branch": "main"
+  }
 }

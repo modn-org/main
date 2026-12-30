@@ -21,5 +21,10 @@
   ],
   "redistributable": false,
   "dependencies": [],
-  "homepage": "https://github.com/Zei33/deselect-all-balamod"
+  "homepage": "https://github.com/Zei33/deselect-all-balamod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Zei33/deselect-all-balamod",
+    "tag_pattern": "*"
+  }
 }

@@ -23,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/AlexyoTheFirst/Lynverse-Jokers"
+  "homepage": "https://github.com/AlexyoTheFirst/Lynverse-Jokers",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "AlexyoTheFirst/Lynverse-Jokers",
+    "tag_pattern": "*"
+  }
 }

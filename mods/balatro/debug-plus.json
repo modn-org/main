@@ -23,5 +23,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/WilsontheWolf/DebugPlus"
+  "homepage": "https://github.com/WilsontheWolf/DebugPlus",
+  "checkver": {
+    "kind": "git",
+    "repository": "WilsontheWolf/DebugPlus",
+    "branch": "master"
+  }
 }

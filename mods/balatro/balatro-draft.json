@@ -23,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/thaeta-of-diamonds/Balatro-Draft"
+  "homepage": "https://github.com/thaeta-of-diamonds/Balatro-Draft",
+  "checkver": {
+    "kind": "git",
+    "repository": "thaeta-of-diamonds/Balatro-Draft",
+    "branch": "main"
+  }
 }

@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/blizzowx/balatro---themed-jokers"
+  "homepage": "https://github.com/blizzowx/balatro---themed-jokers",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "blizzowx/balatro---themed-jokers",
+    "tag_pattern": "*"
+  }
 }

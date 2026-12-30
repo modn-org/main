@@ -23,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/OppositeWolf770/JokerSellValue"
+  "homepage": "https://github.com/OppositeWolf770/JokerSellValue",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "OppositeWolf770/JokerSellValue",
+    "tag_pattern": "*"
+  }
 }
