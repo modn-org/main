@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Balatro+",
   "version": "1.0.2-a",
+  "summary": "Expansion that adds new content to Balatro.",
+  "authors": [
+    "SomeCoder99"
+  ],
+  "tags": [
+    "content"
+  ],
   "sources": [
     {
       "kind": "git",

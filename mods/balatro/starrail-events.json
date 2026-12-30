@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "starrailevents",
   "version": "1.1.0",
+  "summary": "Adds cards, decks and a boss blind based on Honkai: Star Rail.",
+  "authors": [
+    "snowylight",
+    "baimao"
+  ],
+  "tags": [
+    "consumables",
+    "decks"
+  ],
   "sources": [
     {
       "kind": "git",

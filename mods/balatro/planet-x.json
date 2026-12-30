@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Planet X",
   "version": "0.1.0",
+  "summary": "Groups the collection pages by the mod that adds each item.",
+  "authors": [
+    "PokeRen"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",

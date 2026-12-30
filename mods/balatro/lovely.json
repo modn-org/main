@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Lovely Injector",
   "version": "0.10.0",
+  "summary": "Lua injector that loads Balatro mods at startup. Most mods need it.",
+  "description": "Lua injector for games made with LÖVE. It applies mods while the game starts and does not change the game executable. Most Balatro mods need it.",
+  "authors": [
+    "ethangreen-dev"
+  ],
+  "tags": [
+    "framework"
+  ],
   "archive_format": "zip",
   "blake3": "c811206f1421ece0ce272edd243364b908bfbd3f1062355b5c5cc35af7f2a4ac",
   "sources": [

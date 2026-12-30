@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Deck Inversion Challenge Konfiguration",
   "version": "0.0.0",
+  "summary": "Adds inverted versions of the Balatro decks.",
+  "authors": [
+    "Sea",
+    "Man"
+  ],
+  "tags": [
+    "decks"
+  ],
   "sources": [
     {
       "kind": "git",

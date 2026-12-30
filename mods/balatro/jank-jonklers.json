@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "JankJonklers",
   "version": "0.21",
+  "summary": "Adds a set of Jokers and matching challenges.",
+  "authors": [
+    "Lyman"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

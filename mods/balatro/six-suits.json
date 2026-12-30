@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Six Suits",
   "version": "1.2.1",
+  "summary": "Adds the Stars and Moons suits and the Spectrum hand.",
+  "description": "Adds two suits, Stars and Moons, and the Spectrum hand for five cards of different suits. The suits work with any deck, and you can turn them off. They do not work with challenges yet.",
+  "authors": [
+    "Aure",
+    "Crimson Heart"
+  ],
+  "tags": [
+    "content"
+  ],
   "sources": [
     {
       "kind": "git",

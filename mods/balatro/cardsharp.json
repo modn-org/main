@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Cardsharp",
   "version": "1.0.1",
+  "summary": "In-game menu that spawns and edits cards and changes run values.",
+  "description": "In-game menu that spawns cards, creates custom playing cards, edits money, hands and slots, picks boss blinds and saves or loads a run. It lists content from other mods too.",
+  "authors": [
+    "Wickedlizerd"
+  ],
+  "tags": [
+    "cheats",
+    "tools"
+  ],
   "sources": [
     {
       "kind": "git",

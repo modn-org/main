@@ -14,6 +14,7 @@ import subprocess
 import tempfile
 import zipfile
 
+from metadata import metadata_problems
 from pack import pack
 
 SEMVER_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
@@ -39,6 +40,12 @@ def current_releases(bucket: Path) -> set[tuple[str, str]]:
         for path in (bucket / "mods").glob("*/*.json")
         if "@" not in path.stem
     }
+
+
+def require_metadata(bucket: Path) -> None:
+    for path in sorted((bucket / "mods").glob("*/*.json")):
+        problems = metadata_problems(json.loads(path.read_text(encoding="utf-8")))
+        require(not problems, f"{path.relative_to(bucket).as_posix()}: {', '.join(problems)}")
 
 
 def sign_copy(archive: Path, signer: Path, work: Path) -> tuple[Path, str]:
@@ -117,6 +124,7 @@ def fixture_modn(archive: Path, modn_binary: Path, signer: Path, work: Path):
 
 
 def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str:
+    require_metadata(bucket)
     archive = output.resolve() / "main-bucket.zip"
     pack(bucket, archive)
     requires = write_requires(archive, output)

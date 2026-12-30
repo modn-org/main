@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Stickers Always Shown",
   "version": "1.4.0",
+  "summary": "Keeps the stake stickers on Jokers visible during a run.",
+  "authors": [
+    "SirMaiquis"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "SystemClock",
   "version": "1.7.1",
+  "summary": "Adds a clock that you can move, resize and restyle.",
+  "authors": [
+    "Breezebuilder"
+  ],
+  "tags": [
+    "interface"
+  ],
   "sources": [
     {
       "kind": "git",

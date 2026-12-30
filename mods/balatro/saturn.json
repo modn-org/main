@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Saturn",
   "version": "0.2.2-E-ALPHA",
+  "summary": "Faster game speed, fewer animations and stacked consumables.",
+  "description": "Quality-of-life features for long runs. It can raise the game speed, remove animations, pause after scoring and stack equal consumables.",
+  "authors": [
+    "OceanRamen"
+  ],
+  "tags": [
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",

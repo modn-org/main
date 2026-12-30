@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Steamodded",
   "version": "26.1002.0",
+  "summary": "Mod loader and API for Balatro. Many mods need it.",
+  "authors": [
+    "Steamodded"
+  ],
+  "tags": [
+    "framework"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "DebugPlus",
   "version": "1.6.0~dev",
+  "summary": "Adds a console, save states and more debug tools for mod authors.",
+  "description": "Extends the built-in debug tools with a console, save states, new keybinds and a button that wins the blind. It can spawn vouchers, boosters, tags and blinds.",
+  "authors": [
+    "WilsontheWolf"
+  ],
+  "tags": [
+    "tools"
+  ],
   "sources": [
     {
       "kind": "git",

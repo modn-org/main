@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Joker Evolution",
   "version": "1.2.3d",
+  "summary": "Lets some Jokers evolve, with an API for other mods.",
+  "authors": [
+    "SDM_0"
+  ],
+  "tags": [
+    "framework",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

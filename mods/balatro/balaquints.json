@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "BalaQuints",
   "version": "1.1",
+  "summary": "Retextures the legendary Jokers after The Quintessential Quintuplets.",
+  "description": "Retextures the legendary Jokers and other art after The Quintessential Quintuplets. Turn each texture on or off in the Malverk menu. The author no longer maintains this mod.",
+  "authors": [
+    "Lumine"
+  ],
+  "tags": [
+    "textures"
+  ],
   "sources": [
     {
       "kind": "git",

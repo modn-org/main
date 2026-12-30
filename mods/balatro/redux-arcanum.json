@@ -4,6 +4,17 @@
   "game": "balatro",
   "name": "Redux Arcanum",
   "version": "2.0.3",
+  "summary": "Adds Alchemical Cards with strong, temporary effects.",
+  "description": "Rewrite of Codex Arcanum. It adds Alchemical Cards that you use during a blind to gain hands and discards, duplicate cards, remove debuffs and more.",
+  "authors": [
+    "itayfeder",
+    "Lyman",
+    "Jumbo"
+  ],
+  "tags": [
+    "consumables",
+    "content"
+  ],
   "sources": [
     {
       "kind": "git",

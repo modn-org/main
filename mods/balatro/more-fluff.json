@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "More Fluff",
   "version": "1.9.99999",
+  "summary": "Adds more than 150 Jokers, 5 decks and 2 consumable types. Unfinished.",
+  "description": "Adds more than 150 Jokers, 5 decks and 2 consumable types. The author marks this version as unfinished, with placeholder art and possible bugs.",
+  "authors": [
+    "notmario"
+  ],
+  "tags": [
+    "content",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

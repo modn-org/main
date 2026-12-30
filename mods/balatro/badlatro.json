@@ -4,6 +4,16 @@
   "game": "balatro",
   "name": "Badlatro",
   "version": "0.0.1~ALPHA",
+  "summary": "Replaces Balatro's text and art with deliberately bad versions.",
+  "description": "Replaces Balatro's text and art with deliberately bad versions. To see the text, set the game language to Badlatro English.",
+  "authors": [
+    "Crazy_Cat911",
+    "Lord Cosmic"
+  ],
+  "tags": [
+    "humor",
+    "textures"
+  ],
   "sources": [
     {
       "kind": "git",

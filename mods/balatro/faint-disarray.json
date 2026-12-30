@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Faint Disarray",
   "version": "0.0.0-redo",
+  "summary": "Content mod, formerly named Isotypical's Junkyard. Needs Amulet or Talisman.",
+  "description": "Content mod, formerly named Isotypical's Junkyard. The author requires Amulet or Talisman, which this catalog does not provide.",
+  "authors": [
+    "Isotypical"
+  ],
+  "tags": [
+    "content"
+  ],
   "sources": [
     {
       "kind": "git",

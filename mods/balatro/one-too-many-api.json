@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "One Too Many API",
   "version": "1.0.0",
+  "summary": "Library for playing hands of more than five cards.",
+  "authors": [
+    "theAstra",
+    "Maxiss02",
+    "RakibRyan"
+  ],
+  "tags": [
+    "framework"
+  ],
   "sources": [
     {
       "kind": "git",

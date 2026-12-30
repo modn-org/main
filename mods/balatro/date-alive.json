@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "datealive",
   "version": "1.4.0a",
+  "summary": "Adds 19 Jokers based on the anime Date A Live.",
+  "authors": [
+    "snowylight"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

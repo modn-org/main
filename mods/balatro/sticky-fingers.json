@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Sticky Fingers",
   "version": "1.4.1",
+  "summary": "Adds the drag controls of the mobile version to the PC version.",
+  "description": "Adds the touch-style controls of the mobile version, so you can drag cards to select, use or sell them. The normal mouse controls still work.",
+  "authors": [
+    "Eramdam"
+  ],
+  "tags": [
+    "controls"
+  ],
   "sources": [
     {
       "kind": "git",

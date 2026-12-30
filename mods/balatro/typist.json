@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "typist",
   "version": "2.3.0",
+  "summary": "Adds keyboard controls for almost every action.",
+  "authors": [
+    "kasimeka"
+  ],
+  "tags": [
+    "controls"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "Spectrum Framework",
   "version": "1.0.0~BETA-20250904",
+  "summary": "Adds Spectrum hands for use with mods that add suits.",
+  "description": "Adds Spectrum hands, which are five cards of different suits. It adds no suit of its own, so use it with a mod that does. Without one, you need Wild cards.",
+  "authors": [
+    "wingedcatgirl"
+  ],
+  "tags": [
+    "framework"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,14 @@
   "game": "cyberpunk-2077",
   "name": "BetterLootMarkers",
   "version": "1.4.1",
+  "summary": "Shows the type and quality of loot on each marker.",
+  "description": "Replaces the default loot marker with one icon for each item type inside. The icon colour shows the best quality of that type.",
+  "authors": [
+    "rodikh"
+  ],
+  "tags": [
+    "interface"
+  ],
   "archive_format": "zip",
   "blake3": "12ead61dcd18d058da81f48c28c45fdf1554b545b092ebd6d676ed6bde007fe0",
   "sources": [

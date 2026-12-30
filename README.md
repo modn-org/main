@@ -32,7 +32,11 @@ It downloads the file with the Nexus API key or the grant in the link.
 
 ## Adding a package
 
-Add `mods/<game-id>/<package-id>.json` and a row in `PROVENANCE.md`. Open a
+Add `mods/<game-id>/<package-id>.json` and a row in `PROVENANCE.md`. Give the
+manifest a `summary`, `authors` and `tags`. Write the summary in your own words
+and take the authors from the upstream mod. Use the tags that
+`.github/scripts/metadata.py` lists for the game; CI refuses any other tag. Add
+a `description` when the summary leaves out something a player must know. Open a
 pull request. CI packs the bucket and installs it with the modn revision in
 `.github/modn-ref`. It checks that `modn search` lists every manifest. It then
 runs `modn install main/<game-id>/<package-id> --dry-run` for every package

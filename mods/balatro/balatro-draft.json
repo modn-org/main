@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Drafting",
   "version": "1.0.0dev",
+  "summary": "Adds decks that replace standard deck construction.",
+  "authors": [
+    "thaeta"
+  ],
+  "tags": [
+    "decks"
+  ],
   "sources": [
     {
       "kind": "git",

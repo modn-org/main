@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "DismissAlert",
   "version": "1.0.0",
+  "summary": "Dismisses discovery alert icons with one click.",
+  "authors": [
+    "Breezebuilder"
+  ],
+  "tags": [
+    "interface",
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",

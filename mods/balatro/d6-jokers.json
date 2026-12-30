@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "D6 Jokers",
   "version": "0.7.22",
+  "summary": "Adds Jokers whose effect depends on a die roll.",
+  "description": "Adds a set of Jokers with six effects each. A die roll picks the effect at the start of a blind. Seven Dice Modifier consumables change the sides.",
+  "authors": [
+    "ItsFlowwey"
+  ],
+  "tags": [
+    "consumables",
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Plus Joker",
   "version": "1.0.0",
+  "summary": "Gives you a copy of each Joker you picked, and a slot for it, every ante.",
+  "authors": [
+    "msfizz"
+  ],
+  "tags": [
+    "gameplay"
+  ],
   "sources": [
     {
       "kind": "git",

@@ -4,6 +4,14 @@
   "game": "balatro",
   "name": "I wanna be the balatroman",
   "version": "0",
+  "summary": "Scores every hand as Chips plus Mult and adds The Deck.",
+  "description": "Changes every run, whichever deck you play: a hand scores Chips plus Mult, not Chips times Mult. Also adds The Deck, which halves the score that every blind requires.",
+  "authors": [
+    "Guaranavaski"
+  ],
+  "tags": [
+    "decks"
+  ],
   "sources": [
     {
       "kind": "git",

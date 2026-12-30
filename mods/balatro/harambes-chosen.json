@@ -4,6 +4,13 @@
   "game": "balatro",
   "name": "Harambe's Chosen",
   "version": "1.0.1",
+  "summary": "Adds a Joker that takes over when Cavendish goes extinct.",
+  "authors": [
+    "Joolean"
+  ],
+  "tags": [
+    "jokers"
+  ],
   "sources": [
     {
       "kind": "git",

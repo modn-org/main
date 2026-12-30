@@ -4,6 +4,15 @@
   "game": "balatro",
   "name": "Cartomancer",
   "version": "4.17.9",
+  "summary": "Improves the deck view and other screens for long or heavily modded runs.",
+  "description": "Improves the deck view and other screens for long or heavily modded runs. It can limit the visible cards in the deck pile, hide drawn cards and stack identical cards.",
+  "authors": [
+    "stupxd"
+  ],
+  "tags": [
+    "interface",
+    "quality-of-life"
+  ],
   "sources": [
     {
       "kind": "git",
