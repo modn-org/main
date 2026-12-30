@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/milankapitein/milatro-mod"
+  "homepage": "https://github.com/milankapitein/milatro-mod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "milankapitein/milatro-mod",
+    "tag_pattern": "*"
+  }
 }

@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Ken-Shi/Balatro_CardBackInjection"
+  "homepage": "https://github.com/Ken-Shi/Balatro_CardBackInjection",
+  "checkver": {
+    "kind": "git",
+    "repository": "Ken-Shi/Balatro_CardBackInjection",
+    "branch": "main"
+  }
 }

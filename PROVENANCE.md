@@ -13,8 +13,10 @@ describe them stay as history.
 
 ## Sources
 
-- **https**: the original GitHub release asset. Its SHA-256 matches the
-  `digest` GitHub publishes for that asset and a fresh download.
+- **https**: the original GitHub release asset. When the manifest has
+  `upstream_sha256`, that value matches the `digest` GitHub publishes for the
+  asset and a fresh download. The update workflow downloads a newer asset, pins
+  its BLAKE3 and removes `upstream_sha256`, which described the old asset.
 - **nexus**: no package in this bucket uses a Nexus source after 2026-12-15.
   Nexus-hosted mods install through direct `nxm://` links instead. The bucket
   contract still allows other buckets to pin one Nexus Mods file by `mod_id`

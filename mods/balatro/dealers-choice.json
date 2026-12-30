@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/mysteryAftermath/dealers-choice"
+  "homepage": "https://github.com/mysteryAftermath/dealers-choice",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "mysteryAftermath/dealers-choice",
+    "tag_pattern": "*"
+  }
 }

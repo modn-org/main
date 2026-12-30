@@ -13,5 +13,10 @@
   ],
   "redistributable": false,
   "dependencies": [],
-  "homepage": "https://github.com/Zei33/balatro-safety-balamod"
+  "homepage": "https://github.com/Zei33/balatro-safety-balamod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Zei33/balatro-safety-balamod",
+    "tag_pattern": "*"
+  }
 }

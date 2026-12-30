@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/wingedcatgirl/SpectrumFramework"
+  "homepage": "https://github.com/wingedcatgirl/SpectrumFramework",
+  "checkver": {
+    "kind": "git",
+    "repository": "wingedcatgirl/SpectrumFramework",
+    "branch": "main"
+  }
 }

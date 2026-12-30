@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Agoraaa/FlushHotkeys"
+  "homepage": "https://github.com/Agoraaa/FlushHotkeys",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Agoraaa/FlushHotkeys",
+    "tag_pattern": "*"
+  }
 }

@@ -17,5 +17,10 @@
     "steamodded",
     "balatro-multiplayer-api"
   ],
-  "homepage": "https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP"
+  "homepage": "https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Balatro-Multiplayer/BalatroMultiplayerPvP",
+    "tag_pattern": "*"
+  }
 }

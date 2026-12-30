@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Aurelius7309/Survival"
+  "homepage": "https://github.com/Aurelius7309/Survival",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Aurelius7309/Survival",
+    "tag_pattern": "*"
+  }
 }

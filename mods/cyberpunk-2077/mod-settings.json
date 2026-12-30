@@ -19,5 +19,10 @@
     "red4ext",
     "redscript"
   ],
-  "homepage": "https://github.com/jackhumbert/mod_settings"
+  "homepage": "https://github.com/jackhumbert/mod_settings",
+  "checkver": {
+    "kind": "github-release",
+    "repository": "jackhumbert/mod_settings",
+    "asset_pattern": "mod_settings_v*.??.zip"
+  }
 }

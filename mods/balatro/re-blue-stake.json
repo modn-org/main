@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/wingedcatgirl/re-Blue-Stake"
+  "homepage": "https://github.com/wingedcatgirl/re-Blue-Stake",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "wingedcatgirl/re-Blue-Stake",
+    "tag_pattern": "*"
+  }
 }

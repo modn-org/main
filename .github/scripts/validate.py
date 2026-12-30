@@ -95,6 +95,27 @@ def write_requires(archive: Path, output: Path) -> dict[str, object]:
     return document
 
 
+def fixture_modn(archive: Path, modn_binary: Path, signer: Path, work: Path):
+    """Return a function that runs modn against a signed copy of the archive, with its state in work."""
+    signed, public_key = sign_copy(archive, signer, work)
+    env = {key: value for key, value in os.environ.items() if not key.startswith("MODN_")}
+    env["LOCALAPPDATA"] = str(work / "data")
+    env["APPDATA"] = str(work / "appdata")
+    (work / "appdata").mkdir()
+    env["MODN_MAIN_BUCKET_SOURCE"] = str(signed)
+    env["MODN_TEST_MAIN_BUCKET_PUBLIC_KEY"] = public_key
+
+    def modn(*command: str):
+        result = subprocess.run(
+            [str(modn_binary.resolve()), "--json", "--state-dir", str(work / "state"),
+             *command],
+            env=env, capture_output=True, text=True, check=False)
+        require(result.returncode == 0, f"modn {' '.join(command)}: {result.stderr.strip()}")
+        return json.loads(result.stdout)
+
+    return modn
+
+
 def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str:
     archive = output.resolve() / "main-bucket.zip"
     pack(bucket, archive)
@@ -104,22 +125,7 @@ def validate(bucket: Path, modn_binary: Path, signer: Path, output: Path) -> str
         repeat = work / "repeat.zip"
         pack(bucket, repeat)
         require(repeat.read_bytes() == archive.read_bytes(), "packing is not deterministic")
-        signed, public_key = sign_copy(archive, signer, work)
-        env = {key: value for key, value in os.environ.items() if not key.startswith("MODN_")}
-        env["LOCALAPPDATA"] = str(work / "data")
-        env["APPDATA"] = str(work / "appdata")
-        (work / "appdata").mkdir()
-        env["MODN_MAIN_BUCKET_SOURCE"] = str(signed)
-        env["MODN_TEST_MAIN_BUCKET_PUBLIC_KEY"] = public_key
-
-        def modn(*command: str):
-            result = subprocess.run(
-                [str(modn_binary.resolve()), "--json", "--state-dir", str(work / "state"),
-                 *command],
-                env=env, capture_output=True, text=True, check=False)
-            require(result.returncode == 0, f"modn {' '.join(command)}: {result.stderr.strip()}")
-            return json.loads(result.stdout)
-
+        modn = fixture_modn(archive, modn_binary, signer, work)
         require(modn("bucket", "update")["changed"], "first update reported no change")
         require(not modn("bucket", "update")["changed"], "repeated update reported a change")
         listed = {(p["game"], p["id"]) for p in modn("search") if p["bucket"] == "main"}

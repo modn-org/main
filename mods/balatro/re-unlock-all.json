@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/wingedcatgirl/re-Unlock-All"
+  "homepage": "https://github.com/wingedcatgirl/re-Unlock-All",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "wingedcatgirl/re-Unlock-All",
+    "tag_pattern": "*"
+  }
 }

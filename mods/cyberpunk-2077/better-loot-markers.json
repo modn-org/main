@@ -20,5 +20,10 @@
   "homepage": "https://github.com/rodikh/BetterLootMarkers-Cyberpunk-mod",
   "dependency_versions": {
     "cet": ">=1.34.1"
+  },
+  "checkver": {
+    "kind": "github-release",
+    "repository": "rodikh/BetterLootMarkers-Cyberpunk-mod",
+    "asset_pattern": "BetterLootMarkers*.zip"
   }
 }

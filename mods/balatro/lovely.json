@@ -17,5 +17,10 @@
   "redistributable": false,
   "upstream_sha256": "7f481f984ab8ee633c90ce18220c88a2da8f93ca86b6c3e3ff70a725c05807ab",
   "homepage": "https://github.com/ethangreen-dev/lovely-injector",
-  "native_injector": true
+  "native_injector": true,
+  "checkver": {
+    "kind": "github-release",
+    "repository": "ethangreen-dev/lovely-injector",
+    "asset_pattern": "lovely-x86_64-pc-windows-msvc.zip"
+  }
 }

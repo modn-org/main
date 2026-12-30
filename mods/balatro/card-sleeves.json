@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/larswijn/CardSleeves"
+  "homepage": "https://github.com/larswijn/CardSleeves",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "larswijn/CardSleeves",
+    "tag_pattern": "*"
+  }
 }

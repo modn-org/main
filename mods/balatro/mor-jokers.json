@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/morpline/morjokers"
+  "homepage": "https://github.com/morpline/morjokers",
+  "checkver": {
+    "kind": "git",
+    "repository": "morpline/morjokers",
+    "branch": "main"
+  }
 }

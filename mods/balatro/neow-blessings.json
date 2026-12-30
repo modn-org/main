@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/kjossul/NeowBlessings"
+  "homepage": "https://github.com/kjossul/NeowBlessings",
+  "checkver": {
+    "kind": "git",
+    "repository": "kjossul/NeowBlessings",
+    "branch": "main"
+  }
 }

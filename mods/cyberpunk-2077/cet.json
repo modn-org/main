@@ -17,5 +17,10 @@
   "dependencies": [
     "red4ext"
   ],
-  "homepage": "https://github.com/maximegmd/CyberEngineTweaks"
+  "homepage": "https://github.com/maximegmd/CyberEngineTweaks",
+  "checkver": {
+    "kind": "github-release",
+    "repository": "maximegmd/CyberEngineTweaks",
+    "asset_pattern": "cet_*.zip"
+  }
 }

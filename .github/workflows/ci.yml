@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
     tags: ['v*']
+  # The update workflow starts CI on its branch, because GitHub does not run
+  # pull_request workflows for a pull request that GITHUB_TOKEN opened.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -36,6 +39,8 @@ jobs:
         run: |
           cargo build --locked -p modn-cli --features modn-core/test-main-key
           cargo build --locked -p modn-core --example sign_catalog
+      - name: Test the update script
+        run: python3 -m unittest discover -s bucket/.github/scripts
       - name: Validate and pack the bucket
         run: >-
           python3 bucket/.github/scripts/validate.py bucket modn/target/debug/modn

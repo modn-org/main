@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration"
+  "homepage": "https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration",
+  "checkver": {
+    "kind": "git",
+    "repository": "tgreenmonkey/Deck-Inversion-Challenge-Konfiguration",
+    "branch": "main"
+  }
 }

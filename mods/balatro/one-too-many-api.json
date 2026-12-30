@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/RakibRyan/after-five-api"
+  "homepage": "https://github.com/RakibRyan/after-five-api",
+  "checkver": {
+    "kind": "git",
+    "repository": "RakibRyan/after-five-api",
+    "branch": "main"
+  }
 }

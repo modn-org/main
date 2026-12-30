@@ -15,5 +15,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/stupxd/Cartomancer"
+  "homepage": "https://github.com/stupxd/Cartomancer",
+  "checkver": {
+    "kind": "git",
+    "repository": "stupxd/Cartomancer",
+    "branch": "main"
+  }
 }

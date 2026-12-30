@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/JeffVi/DX-Tarots"
+  "homepage": "https://github.com/JeffVi/DX-Tarots",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "JeffVi/DX-Tarots",
+    "tag_pattern": "*"
+  }
 }

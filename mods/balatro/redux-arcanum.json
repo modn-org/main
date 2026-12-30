@@ -16,5 +16,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/jumbocarrot0/Redux-Arcanum"
+  "homepage": "https://github.com/jumbocarrot0/Redux-Arcanum",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "jumbocarrot0/Redux-Arcanum",
+    "tag_pattern": "*"
+  }
 }

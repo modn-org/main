@@ -37,7 +37,8 @@ pull request. CI packs the bucket and installs it with the modn revision in
 `.github/modn-ref`. It checks that `modn search` lists every manifest. It then
 runs `modn install main/<game-id>/<package-id> --dry-run` for every package
 against a fake installation, so each dependency and version requirement must
-resolve. A new game needs its installation marker in `GAME_MARKERS` in
+resolve. Give the manifest a `checkver` block, so that
+[the update workflow](#automatic-updates) follows its upstream. A new game needs its installation marker in `GAME_MARKERS` in
 `.github/scripts/validate.py`. `selftest.py` checks that validation rejects a
 future host API, a missing dependency and an unsatisfied version requirement.
 
@@ -92,6 +93,48 @@ either. `mods/` is the tool's input directory. Do not declare it as a deploy
 output, because Modn refuses an output that overlaps a manager-owned file.
 The `deploy` declaration needs Modn 0.9.0 or later. Modn 0.9.0 and earlier
 refuse `nexus_domain` as unknown, so the module requires Modn 0.10.0.
+
+## Automatic updates
+
+`.github/workflows/autoupdate.yml` runs each day and on demand. It checks the
+upstream GitHub repository of every manifest and opens one pull request, on the
+branch `autoupdate/manifests`, with one commit for each update. A maintainer
+reviews and merges it. Players get the updates with the next
+[release](#releasing).
+
+The `checkver` block of a manifest tells the workflow what to follow:
+
+| Kind | Use it when | New version |
+| --- | --- | --- |
+| `github-release` | the author publishes an archive in GitHub releases | the release tag |
+| `git-tag` | the author tags each version | the highest stable tag |
+| `git` | the author does not tag, or the tags are behind the mod | the version in the mod's own files |
+
+For `git`, new commits alone are not an update. The workflow finds the JSON,
+Lua or TOML file that declares the recorded version and waits until that file
+declares a new one. `modn catalog checkver --update` on its own writes
+`git.<commit>` as the version, and it refuses an `https` source. Use the script
+below instead. It reads the `https` URL of a GitHub release asset as a
+`github-release` selector and writes the new version back as `https`.
+
+The workflow holds an update back, and says why in the pull request and the run
+summary, when the new commit does not descend from the pinned one, when it finds
+no version, or when the pinned Modn cannot download and plan the new version. A
+failed check, such as an asset that `asset_pattern` no longer matches, makes the
+run fail after it opens the pull request. The other packages still update.
+
+The workflow does not change dependencies or descriptions. Check them in the
+review. It stops updating the branch while the branch has a commit from a
+person, so you can add a fix there.
+
+A repository admin must turn on "Allow GitHub Actions to create and approve pull
+requests" in Settings > Actions > General. To run the same update locally in a
+clean checkout, sign in with `gh` and use the two builds from
+[Releasing](#releasing). The script commits to the current branch:
+
+```sh
+python .github/scripts/autoupdate.py . path/to/modn path/to/sign_catalog summary.md
+```
 
 ## Releasing
 
