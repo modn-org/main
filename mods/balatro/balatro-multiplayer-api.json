@@ -3,7 +3,7 @@
   "id": "balatro-multiplayer-api",
   "game": "balatro",
   "name": "Multiplayer API",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "summary": "Library that gives other mods online multiplayer.",
   "description": "Library that gives other mods online multiplayer. It handles accounts, the server connection, lobbies, matchmaking, chat and replays. It adds no game mode of its own.",
   "authors": [
@@ -24,7 +24,7 @@
     {
       "kind": "git",
       "repository": "Balatro-Multiplayer/BalatroMultiplayerAPI",
-      "commit": "8e106e2feb33d2fd8817a7fe9b0d9f058e9b3500"
+      "commit": "172229f8d8903a1218a1cd2ed52cfbce3d6b5bee"
     }
   ],
   "redistributable": false,
