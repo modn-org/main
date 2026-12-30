@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/BaconRollz14/balatro-shop-curator"
+  "homepage": "https://github.com/BaconRollz14/balatro-shop-curator",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "BaconRollz14/balatro-shop-curator",
+    "tag_pattern": "*"
+  }
 }

@@ -23,5 +23,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/stupxd/Blueprint"
+  "homepage": "https://github.com/stupxd/Blueprint",
+  "checkver": {
+    "kind": "git",
+    "repository": "stupxd/Blueprint",
+    "branch": "main"
+  }
 }

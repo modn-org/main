@@ -24,5 +24,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/snowylight/starrailevents"
+  "homepage": "https://github.com/snowylight/starrailevents",
+  "checkver": {
+    "kind": "git",
+    "repository": "snowylight/starrailevents",
+    "branch": "main"
+  }
 }

@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/jagodben/Balatro-Record-Stats-Mod"
+  "homepage": "https://github.com/jagodben/Balatro-Record-Stats-Mod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "jagodben/Balatro-Record-Stats-Mod",
+    "tag_pattern": "*"
+  }
 }

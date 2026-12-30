@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
     tags: ['v*']
+  # The update workflow starts CI on its branch, because GitHub does not run
+  # pull_request workflows for a pull request that GITHUB_TOKEN opened.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -36,14 +39,17 @@ jobs:
         run: |
           cargo build --locked -p modn-cli --features modn-core/test-main-key
           cargo build --locked -p modn-core --example sign_catalog
+      - name: Test the update script
+        run: python3 -m unittest discover -s bucket/.github/scripts
       - name: Validate and pack the bucket
         run: >-
           python3 bucket/.github/scripts/validate.py bucket modn/target/debug/modn
           modn/target/debug/examples/sign_catalog dist
-      - name: Check the official Cyberpunk 2077 theme
-        run: >-
-          modn/target/debug/modn theme check
-          bucket/themes/cyberpunk-2077/night-city --json
+      - name: Check the official themes
+        run: |
+          for theme in bucket/themes/*/*/; do
+            modn/target/debug/modn theme check "$theme" --json
+          done
       - name: Check that validation rejects broken buckets
         run: >-
           python3 bucket/.github/scripts/selftest.py bucket modn/target/debug/modn

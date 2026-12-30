@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/ohpahn/opandoras-box"
+  "homepage": "https://github.com/ohpahn/opandoras-box",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "ohpahn/opandoras-box",
+    "tag_pattern": "*"
+  }
 }

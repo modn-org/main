@@ -30,5 +30,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Breezebuilder/SystemClock"
+  "homepage": "https://github.com/Breezebuilder/SystemClock",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Breezebuilder/SystemClock",
+    "tag_pattern": "*"
+  }
 }

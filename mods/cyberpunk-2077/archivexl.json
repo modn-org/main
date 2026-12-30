@@ -30,5 +30,10 @@
   "dependency_versions": {
     "red4ext": ">=1.31.0",
     "redscript": ">=0.5.32"
+  },
+  "checkver": {
+    "kind": "github-release",
+    "repository": "psiberx/cp2077-archive-xl",
+    "asset_pattern": "ArchiveXL-*.?.zip"
   }
 }

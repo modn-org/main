@@ -31,5 +31,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/developerrowan/amplifiedscreenshake"
+  "homepage": "https://github.com/developerrowan/amplifiedscreenshake",
+  "checkver": {
+    "kind": "git",
+    "repository": "developerrowan/amplifiedscreenshake",
+    "branch": "main"
+  }
 }

@@ -24,5 +24,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/SleepyG11/HandyBalatro"
+  "homepage": "https://github.com/SleepyG11/HandyBalatro",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "SleepyG11/HandyBalatro",
+    "tag_pattern": "*"
+  }
 }

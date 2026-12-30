@@ -29,5 +29,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/Steamodded/smods"
+  "homepage": "https://github.com/Steamodded/smods",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Steamodded/smods",
+    "tag_pattern": "*"
+  }
 }
