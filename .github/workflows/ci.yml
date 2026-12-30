@@ -5,9 +5,6 @@ on:
   push:
     branches: [main]
     tags: ['v*']
-  # The update workflow starts CI on its branch, because GitHub does not run
-  # pull_request workflows for a pull request that GITHUB_TOKEN opened.
-  workflow_dispatch:
 
 permissions:
   contents: read

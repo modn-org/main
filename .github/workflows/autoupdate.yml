@@ -8,7 +8,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: write
 
 concurrency:
   group: autoupdate
@@ -71,21 +70,15 @@ jobs:
             fi
           fi
           title="Update $UPDATED mods from upstream"
-          start_ci=false
           # An unchanged branch keeps its review and its CI result.
           if ! git diff --quiet "$remote" HEAD 2> /dev/null; then
             git push --force origin "HEAD:refs/heads/$BRANCH"
-            start_ci=true
           fi
           number="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
           if [ -n "$number" ]; then
             gh pr edit "$number" --title "$title" --body-file "$RUNNER_TEMP/summary.md"
           else
             gh pr create --head "$BRANCH" --base main --title "$title" --body-file "$RUNNER_TEMP/summary.md"
-            start_ci=true
-          fi
-          if [ "$start_ci" = true ]; then
-            gh workflow run ci.yml --ref "$BRANCH"
           fi
       - name: Report failed checks
         if: steps.update.outputs.error != '0'
