@@ -3,7 +3,7 @@
   "id": "typist",
   "game": "balatro",
   "name": "typist",
-  "version": "2.3.0",
+  "version": "2.3.2",
   "summary": "Adds keyboard controls for almost every action.",
   "authors": [
     "kasimeka"
@@ -22,7 +22,7 @@
     {
       "kind": "git",
       "repository": "kasimeka/balatro-typist-mod",
-      "commit": "5aff78725b1e27c0c9c3233e331ff44bc2af0a78"
+      "commit": "4c7bd0d878ddb10c86aba8870c720ce382296791"
     }
   ],
   "redistributable": false,

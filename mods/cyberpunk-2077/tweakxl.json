@@ -3,7 +3,7 @@
   "id": "tweakxl",
   "game": "cyberpunk-2077",
   "name": "TweakXL",
-  "version": "1.12.0",
+  "version": "1.13.2",
   "summary": "Lets mods change the game's TweakDB database.",
   "description": "Lets mods change TweakDB, the game's database of items and behaviour, with YAML files or scripts.",
   "authors": [
@@ -13,15 +13,14 @@
     "framework"
   ],
   "archive_format": "zip",
-  "blake3": "f716680cfd41458f43a808697d2b96e3f1f0a6881992b5fcc95d0fe6894bbf45",
+  "blake3": "abef57d21a02db45e9a19565b31d7f5676cbbbc8b79d2848c39d65c63f4865bc",
   "sources": [
     {
       "kind": "https",
-      "url": "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.12.0/TweakXL-1.12.0.zip"
+      "url": "https://github.com/psiberx/cp2077-tweak-xl/releases/download/v1.13.2/TweakXL-1.13.2.zip"
     }
   ],
   "redistributable": false,
-  "upstream_sha256": "a7c39b769e6c51d9f27412a101fb87e6a1fb8452f0e37ee0d1d1f3f44e656fa8",
   "dependencies": [
     "red4ext",
     "redscript"

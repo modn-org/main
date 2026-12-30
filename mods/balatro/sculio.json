@@ -3,7 +3,7 @@
   "id": "sculio",
   "game": "balatro",
   "name": "Sculio",
-  "version": "1.7.7",
+  "version": "1.8.1",
   "summary": "Adds Jokers, consumables and mechanics in the vanilla style.",
   "authors": [
     "Seb",
@@ -18,7 +18,7 @@
     {
       "kind": "git",
       "repository": "crmykybord/Sculio",
-      "commit": "726891eb7289a3af84c47c82dc0c210efe062afe"
+      "commit": "9547f8d743d0285414792ecde3b2646ce95a127c"
     }
   ],
   "redistributable": false,

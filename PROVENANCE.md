@@ -24,14 +24,14 @@ describe them stay as history.
 
 | Package | Version | Source | Upstream |
 | --- | --- | --- | --- |
-| `red4ext` | 1.31.0 | https | [WopsS/RED4ext](https://github.com/WopsS/RED4ext) |
-| `redscript` | 0.5.32 | https | [jac3km4/redscript](https://github.com/jac3km4/redscript) |
-| `cet` | 1.38.1 | https | [maximegmd/CyberEngineTweaks](https://github.com/maximegmd/CyberEngineTweaks) |
-| `archivexl` | 1.28.6 | https | [psiberx/cp2077-archive-xl](https://github.com/psiberx/cp2077-archive-xl) |
-| `tweakxl` | 1.12.0 | https | [psiberx/cp2077-tweak-xl](https://github.com/psiberx/cp2077-tweak-xl) |
-| `codeware` | 1.21.2 | https | [psiberx/cp2077-codeware](https://github.com/psiberx/cp2077-codeware) |
-| `mod-settings` | 0.2.28 | https | [jackhumbert/mod_settings](https://github.com/jackhumbert/mod_settings) |
-| `input-loader` | 0.2.6 | https | [jackhumbert/cyberpunk2077-input-loader](https://github.com/jackhumbert/cyberpunk2077-input-loader) |
+| `red4ext` | 1.32.3 | https | [WopsS/RED4ext](https://github.com/WopsS/RED4ext) |
+| `redscript` | 1.0.6 | https | [jac3km4/redscript](https://github.com/jac3km4/redscript) |
+| `cet` | 1.40.0 | https | [maximegmd/CyberEngineTweaks](https://github.com/maximegmd/CyberEngineTweaks) |
+| `archivexl` | 1.29.6 | https | [psiberx/cp2077-archive-xl](https://github.com/psiberx/cp2077-archive-xl) |
+| `tweakxl` | 1.13.2 | https | [psiberx/cp2077-tweak-xl](https://github.com/psiberx/cp2077-tweak-xl) |
+| `codeware` | 1.23.1 | https | [psiberx/cp2077-codeware](https://github.com/psiberx/cp2077-codeware) |
+| `mod-settings` | 0.2.39 | https | [jackhumbert/mod_settings](https://github.com/jackhumbert/mod_settings) |
+| `input-loader` | 0.2.7 | https | [jackhumbert/cyberpunk2077-input-loader](https://github.com/jackhumbert/cyberpunk2077-input-loader) |
 | `better-loot-markers` | 1.4.1 | https | [rodikh/BetterLootMarkers-Cyberpunk-mod](https://github.com/rodikh/BetterLootMarkers-Cyberpunk-mod) |
 
 On 2026-11-07, eighteen packages were added from the owner's local downloads.
@@ -122,10 +122,10 @@ rollback also remove the empty directories that Modn created.
 | Package | Version | Source | Upstream | License | Pin |
 | --- | --- | --- | --- | --- | --- |
 | `lovely` | 0.10.0 | https | [ethangreen-dev/lovely-injector](https://github.com/ethangreen-dev/lovely-injector) | MIT | tag `v0.10.0`, asset `lovely-x86_64-pc-windows-msvc.zip`, SHA-256 `7f481f984ab8ee633c90ce18220c88a2da8f93ca86b6c3e3ff70a725c05807ab` |
-| `steamodded` | 26.1002.0 | git | [Steamodded/smods](https://github.com/Steamodded/smods) | GPL-3.0 | tag `26.1002.0`, commit `af0fdb1eb2c9e191262c128bc88bbc4da991e12d` |
+| `steamodded` | 26.1223.0 | git | [Steamodded/smods](https://github.com/Steamodded/smods) | GPL-3.0 | commit `980e5264ca22200bc219856d082e51656c1230be` |
 | `balatro-draft` | 1.0.0dev | git | [thaeta-of-diamonds/Balatro-Draft](https://github.com/thaeta-of-diamonds/Balatro-Draft) | Unspecified | commit `7ae347d055380132ae42a926d6bd8ef0a4abb364` |
-| `balatro-multiplayer-api` | 1.0.8 | git | [Balatro-Multiplayer/BalatroMultiplayerAPI](https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI) | GPL-3.0 | commit `8e106e2feb33d2fd8817a7fe9b0d9f058e9b3500` |
-| `balatro-multiplayer-pvp` | 1.0.8 | git | [Balatro-Multiplayer/BalatroMultiplayerPvP](https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP) | GPL-3.0 | commit `9e54f17178ceea7ec7bf5d96e11d70a8a4f0a8f2` |
+| `balatro-multiplayer-api` | 1.0.9 | git | [Balatro-Multiplayer/BalatroMultiplayerAPI](https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI) | GPL-3.0 | commit `172229f8d8903a1218a1cd2ed52cfbce3d6b5bee` |
+| `balatro-multiplayer-pvp` | 1.0.9 | git | [Balatro-Multiplayer/BalatroMultiplayerPvP](https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP) | GPL-3.0 | commit `fb743dd2a011ae0369c3688e65dbf98b5fac3d40` |
 | `balatro-plus` | 1.0.2-a | git | [SomeCoder99/balatro-plus](https://github.com/SomeCoder99/balatro-plus) | Unspecified | commit `6ebf7156012481242adc0d9e12537dcf387173f1` |
 | `blueprint` | 3.3.3 | git | [stupxd/Blueprint](https://github.com/stupxd/Blueprint) | GPL-3.0 | commit `0d900d8bde09f8685f1e0df823a243bf122f8ea8` |
 | `brainstorm` | 1.1.0-alpha | git | [OceanRamen/Brainstorm](https://github.com/OceanRamen/Brainstorm) | MPL-2.0 | commit `9a8fd6a0b9db081087c3359f7fdb9326e58503f9` |
@@ -135,19 +135,19 @@ rollback also remove the empty directories that Modn created.
 | `dismiss-alert` | 1.0.0 | git | [Breezebuilder/DismissAlert](https://github.com/Breezebuilder/DismissAlert) | GPL-3.0 | commit `391f0d848d8d2ae8739c55d239fa0125b222338b` |
 | `fantoms-preview` | 2.5.0 | git | [Fantom-Balatro/Fantoms-Preview](https://github.com/Fantom-Balatro/Fantoms-Preview) | Unspecified | commit `ade1c0d89b80133ca8c569e948fb86c149296c4c` |
 | `flush-hotkeys` | 1.0.7 | git | [Agoraaa/FlushHotkeys](https://github.com/Agoraaa/FlushHotkeys) | MIT | commit `2f0a91f31a68934fa4784d4718aa4a5afc583c83` |
-| `handy` | 2.0.8 | git | [SleepyG11/HandyBalatro](https://github.com/SleepyG11/HandyBalatro) | GPL-3.0 | commit `3febfc63056062269ded8648273d6cc4987c19f7` |
+| `handy` | 2.0.9 | git | [SleepyG11/HandyBalatro](https://github.com/SleepyG11/HandyBalatro) | GPL-3.0 | commit `e8852da2ed3b6dd592c5d788cc851722a95003a9` |
 | `joker-display` | 2.0.9 | git | [nh6574/JokerDisplay](https://github.com/nh6574/JokerDisplay) | GPL-3.0 | commit `6fc0fcaa4768ad2b1fb8c3acfed6268182a06e8c` |
 | `joker-evolution` | 1.2.3d | git | [SDM0/Joker-Evolution](https://github.com/SDM0/Joker-Evolution) | Unspecified | commit `0522c57ad6db4de383e1bfc838c5fad0a2acd46b` |
 | `malverk` | 1.1.5 | git | [Eremel/Malverk](https://github.com/Eremel/Malverk) | GPL-3.0 | commit `6eebce050a591e80bc4962f30d200a718ac68943` |
 | `more-fluff` | 1.9.99999 | git | [notmario/MoreFluff](https://github.com/notmario/MoreFluff) | Unspecified | commit `7743a258c2e9397f11ee54e09499e7d749b1f79f` |
 | `saturn` | 0.2.2-E-ALPHA | git | [OceanRamen/Saturn](https://github.com/OceanRamen/Saturn) | GPL-3.0 | commit `f74be8305d871af5ecd3467ab6c88591732d8919` |
-| `sculio` | 1.7.7 | git | [crmykybord/Sculio](https://github.com/crmykybord/Sculio) | Unspecified | commit `726891eb7289a3af84c47c82dc0c210efe062afe` |
+| `sculio` | 1.8.1 | git | [crmykybord/Sculio](https://github.com/crmykybord/Sculio) | Unspecified | commit `9547f8d743d0285414792ecde3b2646ce95a127c` |
 | `sdm0s-stuff` | 1.7.3a | git | [SDM0/SDM_0-s-Stuff](https://github.com/SDM0/SDM_0-s-Stuff) | Unspecified | commit `3a0e52b671c71911bfd8780a21450db0a94f9b72` |
 | `six-suits` | 1.2.1 | git | [Aurelius7309/SixSuits](https://github.com/Aurelius7309/SixSuits) | GPL-3.0 | commit `d2044ee3590d7598cc9e4df6739aa8e3ee4b1258` |
 | `stickers-always-shown` | 1.4.0 | git | [SirMaiquis/Balatro-Stickers-Always-Shown](https://github.com/SirMaiquis/Balatro-Stickers-Always-Shown) | MIT | commit `8bc6d74796aee5e78e817591ea42575099519964` |
 | `sticky-fingers` | 1.4.1 | git | [eramdam/sticky-fingers](https://github.com/eramdam/sticky-fingers) | Unspecified | commit `4a73d330ccf6c1684d63292148db2745eaf368a6` |
 | `system-clock` | 1.7.1 | git | [Breezebuilder/SystemClock](https://github.com/Breezebuilder/SystemClock) | GPL-3.0 | commit `be74324220b42f066309dbb9edbbfd45453435d7` |
-| `typist` | 2.3.0 | git | [kasimeka/balatro-typist-mod](https://github.com/kasimeka/balatro-typist-mod) | GPL-3.0 | commit `5aff78725b1e27c0c9c3233e331ff44bc2af0a78` |
+| `typist` | 2.3.2 | git | [kasimeka/balatro-typist-mod](https://github.com/kasimeka/balatro-typist-mod) | GPL-3.0 | commit `4c7bd0d878ddb10c86aba8870c720ce382296791` |
 | `balatro-stats` | 0.3.0 | git | [jagodben/Balatro-Record-Stats-Mod](https://github.com/jagodben/Balatro-Record-Stats-Mod) | Unspecified | commit `3823684318cf1774e798c6248e98da88b3530b7c` |
 | `cardsharp` | 1.0.1 | git | [ErikDombi/Cardsharp](https://github.com/ErikDombi/Cardsharp) | MIT | commit `7f824f02a9bf34846906de968ac59612d4eb7bec` |
 | `dealers-choice` | 1.1.0 | git | [mysteryAftermath/dealers-choice](https://github.com/mysteryAftermath/dealers-choice) | GPL-3.0 | commit `f26ae58aa5968e6c930dbebbaa3fb760b0f6a9fe` |
@@ -167,9 +167,9 @@ rollback also remove the empty directories that Modn created.
 | `shop-curator` | 1.2.0 | git | [BaconRollz14/balatro-shop-curator](https://github.com/BaconRollz14/balatro-shop-curator) | Unspecified | commit `7a0ce3df12538ad46ab68cd7cb9945ac0282e4df` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
-| `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
+| `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
 | `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
-| `lynverse-jokers` | 2.0.0 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `7fb73bca58f5fbbf5a8e97a813aa28f42e288305` |
+| `lynverse-jokers` | 2.1.1 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `0a6177f8263a02104b6d7059fae8a495757b54dd` |
 | `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | Unspecified | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
 | `survival` | 1.0.0 | git | [Aurelius7309/Survival](https://github.com/Aurelius7309/Survival) | Unspecified | commit `cb3b78cb347111b148646c81f82d72b0a13a45c7` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
@@ -242,9 +242,9 @@ rollback also remove the empty directories that Modn created.
 | `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
-| `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
+| `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
 | `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
-| `lynverse-jokers` | 2.0.0 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `7fb73bca58f5fbbf5a8e97a813aa28f42e288305` |
+| `lynverse-jokers` | 2.1.1 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `0a6177f8263a02104b6d7059fae8a495757b54dd` |
 | `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | Unspecified | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
 | `survival` | 1.0.0 | git | [Aurelius7309/Survival](https://github.com/Aurelius7309/Survival) | Unspecified | commit `cb3b78cb347111b148646c81f82d72b0a13a45c7` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |

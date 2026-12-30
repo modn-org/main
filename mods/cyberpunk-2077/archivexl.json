@@ -3,7 +3,7 @@
   "id": "archivexl",
   "game": "cyberpunk-2077",
   "name": "ArchiveXL",
-  "version": "1.28.6",
+  "version": "1.29.6",
   "summary": "Loads custom game resources without changing the original archives.",
   "description": "Loads custom items, texts and other resources without changing the original archives, so several mods can extend the same resource.",
   "authors": [
@@ -13,15 +13,14 @@
     "framework"
   ],
   "archive_format": "zip",
-  "blake3": "cbf137f3123ff10eaf008e9953ebb67f2dc6bcd500a7073d837f29a5ed0176f4",
+  "blake3": "14a34d2a70b4118d10ffe9dc567f77b5663634ab1244b5f5711c4f60b586cf2e",
   "sources": [
     {
       "kind": "https",
-      "url": "https://github.com/psiberx/cp2077-archive-xl/releases/download/v1.28.6/ArchiveXL-1.28.6.zip"
+      "url": "https://github.com/psiberx/cp2077-archive-xl/releases/download/v1.29.6/ArchiveXL-1.29.6.zip"
     }
   ],
   "redistributable": false,
-  "upstream_sha256": "25d0493a1b3e8ec4c26b7144a4d8f1a1def4d6dc840fff94b4c91c908583da09",
   "dependencies": [
     "red4ext",
     "redscript"
