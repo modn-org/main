@@ -141,7 +141,7 @@ rollback also remove the empty directories that Modn created.
 | `malverk` | 1.1.5 | git | [Eremel/Malverk](https://github.com/Eremel/Malverk) | GPL-3.0 | commit `6eebce050a591e80bc4962f30d200a718ac68943` |
 | `more-fluff` | 1.9.99999 | git | [notmario/MoreFluff](https://github.com/notmario/MoreFluff) | Unspecified | commit `7743a258c2e9397f11ee54e09499e7d749b1f79f` |
 | `saturn` | 0.2.2-E-ALPHA | git | [OceanRamen/Saturn](https://github.com/OceanRamen/Saturn) | GPL-3.0 | commit `f74be8305d871af5ecd3467ab6c88591732d8919` |
-| `sculio` | 1.7.7 | git | [crmykybord/Sculio](https://github.com/crmykybord/Sculio) | Unspecified | commit `726891eb7289a3af84c47c82dc0c210efe062afe` |
+| `sculio` | 1.8.1 | git | [crmykybord/Sculio](https://github.com/crmykybord/Sculio) | Unspecified | commit `9547f8d743d0285414792ecde3b2646ce95a127c` |
 | `sdm0s-stuff` | 1.7.3a | git | [SDM0/SDM_0-s-Stuff](https://github.com/SDM0/SDM_0-s-Stuff) | Unspecified | commit `3a0e52b671c71911bfd8780a21450db0a94f9b72` |
 | `six-suits` | 1.2.1 | git | [Aurelius7309/SixSuits](https://github.com/Aurelius7309/SixSuits) | GPL-3.0 | commit `d2044ee3590d7598cc9e4df6739aa8e3ee4b1258` |
 | `stickers-always-shown` | 1.4.0 | git | [SirMaiquis/Balatro-Stickers-Always-Shown](https://github.com/SirMaiquis/Balatro-Stickers-Always-Shown) | MIT | commit `8bc6d74796aee5e78e817591ea42575099519964` |
