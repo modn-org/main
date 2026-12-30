@@ -167,7 +167,7 @@ rollback also remove the empty directories that Modn created.
 | `shop-curator` | 1.2.0 | git | [BaconRollz14/balatro-shop-curator](https://github.com/BaconRollz14/balatro-shop-curator) | Unspecified | commit `7a0ce3df12538ad46ab68cd7cb9945ac0282e4df` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
-| `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
+| `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
 | `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
 | `lynverse-jokers` | 2.0.0 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `7fb73bca58f5fbbf5a8e97a813aa28f42e288305` |
 | `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | Unspecified | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
@@ -242,7 +242,7 @@ rollback also remove the empty directories that Modn created.
 | `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | Unspecified | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | Unspecified | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
-| `left-tags` | 1.2.1 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `2a596f7e9d5e603d9aa44fb18679eaa463f51692` |
+| `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
 | `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
 | `lynverse-jokers` | 2.0.0 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `7fb73bca58f5fbbf5a8e97a813aa28f42e288305` |
 | `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | Unspecified | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
