@@ -37,10 +37,13 @@ pull request. CI packs the bucket and installs it with the modn revision in
 `.github/modn-ref`. It checks that `modn search` lists every manifest. It then
 runs `modn install main/<game-id>/<package-id> --dry-run` for every package
 against a fake installation, so each dependency and version requirement must
-resolve. Give the manifest a `checkver` block, so that
-[the update workflow](#automatic-updates) follows its upstream. A new game needs its installation marker in `GAME_MARKERS` in
-`.github/scripts/validate.py`. `selftest.py` checks that validation rejects a
-future host API, a missing dependency and an unsatisfied version requirement.
+resolve. Give the manifest a `checkver` block, so that [the update
+workflow](#automatic-updates) follows its upstream. Use an `https` source for a
+GitHub release asset. A `github-release` source calls the GitHub API on every
+install, and GitHub limits those calls for each IP address. A new game needs
+its installation marker in `GAME_MARKERS` in `.github/scripts/validate.py`.
+`selftest.py` checks that validation rejects a future host API, a missing
+dependency and an unsatisfied version requirement.
 
 The ZIP bytes repeat for the same Python and zlib build. Other zlib builds can
 compress differently, so only CI publishes the release ZIP.
@@ -122,6 +125,9 @@ summary, when the new commit does not descend from the pinned one, when it finds
 no version, or when the pinned Modn cannot download and plan the new version. A
 failed check, such as an asset that `asset_pattern` no longer matches, makes the
 run fail after it opens the pull request. The other packages still update.
+
+GitHub holds the CI run of a pull request that a workflow opened. Approve the
+run on the pull request page to start it.
 
 The workflow does not change dependencies or descriptions. Check them in the
 review. It stops updating the branch while the branch has a commit from a

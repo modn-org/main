@@ -8,10 +8,8 @@
   "blake3": "c811206f1421ece0ce272edd243364b908bfbd3f1062355b5c5cc35af7f2a4ac",
   "sources": [
     {
-      "kind": "github-release",
-      "repository": "ethangreen-dev/lovely-injector",
-      "tag": "v0.10.0",
-      "asset": "lovely-x86_64-pc-windows-msvc.zip"
+      "kind": "https",
+      "url": "https://github.com/ethangreen-dev/lovely-injector/releases/download/v0.10.0/lovely-x86_64-pc-windows-msvc.zip"
     }
   ],
   "redistributable": false,
