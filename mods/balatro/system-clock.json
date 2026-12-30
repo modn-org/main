@@ -11,6 +11,13 @@
   "tags": [
     "interface"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Breezebuilder/SystemClock/be74324220b42f066309dbb9edbbfd45453435d7/assets/2x/icon.png",
+      "blake3": "9c2d23bf166a556e710d7a9ed8adb466880dc58e8f249f903abf2e9bd84b277f",
+      "size": 630
+    }
+  ],
   "sources": [
     {
       "kind": "git",

@@ -12,6 +12,13 @@
     "interface",
     "quality-of-life"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Breezebuilder/DismissAlert/391f0d848d8d2ae8739c55d239fa0125b222338b/assets/2x/icon.png",
+      "blake3": "684bebd8112a949b3271c6c73fcfac188a9b506467e23b19150eb670e66b02db",
+      "size": 2702
+    }
+  ],
   "sources": [
     {
       "kind": "git",

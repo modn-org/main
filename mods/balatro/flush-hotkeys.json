@@ -12,6 +12,13 @@
   "tags": [
     "controls"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/Agoraaa/FlushHotkeys/2f0a91f31a68934fa4784d4718aa4a5afc583c83/banner.gif",
+      "blake3": "d61317b40090dc015721a21066618af521ade0c8dd8a5232ab4a2b825166ca99",
+      "size": 4401621
+    }
+  ],
   "sources": [
     {
       "kind": "git",

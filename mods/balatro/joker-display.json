@@ -12,6 +12,18 @@
   "tags": [
     "interface"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/nh6574/JokerDisplay/6fc0fcaa4768ad2b1fb8c3acfed6268182a06e8c/examples/example_3.png",
+      "blake3": "9fde6399a44fb7f553a17ef1ab7af434367aaf41a453aecea1fcabe0a002e1d9",
+      "size": 372833
+    },
+    {
+      "url": "https://raw.githubusercontent.com/nh6574/JokerDisplay/6fc0fcaa4768ad2b1fb8c3acfed6268182a06e8c/examples/example_1.png",
+      "blake3": "d41d194b2e3f25f097e5f836022722e2168213dbadafd7d502bf81eb32e34ccc",
+      "size": 693480
+    }
+  ],
   "sources": [
     {
       "kind": "git",

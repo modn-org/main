@@ -12,6 +12,18 @@
   "tags": [
     "decks"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration/84057c518aa02c306da4d29bf39bbb474f1b7607/screenshots/gameplay2.png",
+      "blake3": "f7a8eaf33a1b968475af18b1cd2e6b77f58e16bc3cad9f17a7d9e46ecb25e801",
+      "size": 2181511
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration/84057c518aa02c306da4d29bf39bbb474f1b7607/screenshots/gameplay1.png",
+      "blake3": "eeaf7edaa2887bd999303d385984196a28f7c6d62a6eaf6295587f82c0d9e2a9",
+      "size": 2010449
+    }
+  ],
   "sources": [
     {
       "kind": "git",

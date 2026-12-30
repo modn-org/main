@@ -11,6 +11,13 @@
   "tags": [
     "controls"
   ],
+  "media": [
+    {
+      "url": "https://raw.githubusercontent.com/kasimeka/balatro-typist-mod/5aff78725b1e27c0c9c3233e331ff44bc2af0a78/assets/controller-hints.png",
+      "blake3": "0231dadf682c422bcb39bdb2bb80a82adf8582611aa18d5f1ffce88a7aedb4b6",
+      "size": 33217
+    }
+  ],
   "sources": [
     {
       "kind": "git",
