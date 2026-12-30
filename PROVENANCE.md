@@ -135,7 +135,7 @@ rollback also remove the empty directories that Modn created.
 | `dismiss-alert` | 1.0.0 | git | [Breezebuilder/DismissAlert](https://github.com/Breezebuilder/DismissAlert) | GPL-3.0 | commit `391f0d848d8d2ae8739c55d239fa0125b222338b` |
 | `fantoms-preview` | 2.5.0 | git | [Fantom-Balatro/Fantoms-Preview](https://github.com/Fantom-Balatro/Fantoms-Preview) | Unspecified | commit `ade1c0d89b80133ca8c569e948fb86c149296c4c` |
 | `flush-hotkeys` | 1.0.7 | git | [Agoraaa/FlushHotkeys](https://github.com/Agoraaa/FlushHotkeys) | MIT | commit `2f0a91f31a68934fa4784d4718aa4a5afc583c83` |
-| `handy` | 2.0.8 | git | [SleepyG11/HandyBalatro](https://github.com/SleepyG11/HandyBalatro) | GPL-3.0 | commit `3febfc63056062269ded8648273d6cc4987c19f7` |
+| `handy` | 2.0.9 | git | [SleepyG11/HandyBalatro](https://github.com/SleepyG11/HandyBalatro) | GPL-3.0 | commit `e8852da2ed3b6dd592c5d788cc851722a95003a9` |
 | `joker-display` | 2.0.9 | git | [nh6574/JokerDisplay](https://github.com/nh6574/JokerDisplay) | GPL-3.0 | commit `6fc0fcaa4768ad2b1fb8c3acfed6268182a06e8c` |
 | `joker-evolution` | 1.2.3d | git | [SDM0/Joker-Evolution](https://github.com/SDM0/Joker-Evolution) | Unspecified | commit `0522c57ad6db4de383e1bfc838c5fad0a2acd46b` |
 | `malverk` | 1.1.5 | git | [Eremel/Malverk](https://github.com/Eremel/Malverk) | GPL-3.0 | commit `6eebce050a591e80bc4962f30d200a718ac68943` |
