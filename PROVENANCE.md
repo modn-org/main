@@ -24,7 +24,7 @@ describe them stay as history.
 
 | Package | Version | Source | Upstream |
 | --- | --- | --- | --- |
-| `red4ext` | 1.31.0 | https | [WopsS/RED4ext](https://github.com/WopsS/RED4ext) |
+| `red4ext` | 1.32.3 | https | [WopsS/RED4ext](https://github.com/WopsS/RED4ext) |
 | `redscript` | 0.5.32 | https | [jac3km4/redscript](https://github.com/jac3km4/redscript) |
 | `cet` | 1.40.0 | https | [maximegmd/CyberEngineTweaks](https://github.com/maximegmd/CyberEngineTweaks) |
 | `archivexl` | 1.29.6 | https | [psiberx/cp2077-archive-xl](https://github.com/psiberx/cp2077-archive-xl) |
