@@ -23,5 +23,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/nh6574/JokerDisplay"
+  "homepage": "https://github.com/nh6574/JokerDisplay",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "nh6574/JokerDisplay",
+    "tag_pattern": "*"
+  }
 }

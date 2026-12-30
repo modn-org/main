@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Fantom-Balatro/Fantoms-Preview"
+  "homepage": "https://github.com/Fantom-Balatro/Fantoms-Preview",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Fantom-Balatro/Fantoms-Preview",
+    "tag_pattern": "*"
+  }
 }

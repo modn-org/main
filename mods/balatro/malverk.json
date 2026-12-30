@@ -25,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Eremel/Malverk"
+  "homepage": "https://github.com/Eremel/Malverk",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Eremel/Malverk",
+    "tag_pattern": "*"
+  }
 }

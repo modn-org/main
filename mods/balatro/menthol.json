@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/wingedcatgirl/Menthol"
+  "homepage": "https://github.com/wingedcatgirl/Menthol",
+  "checkver": {
+    "kind": "git",
+    "repository": "wingedcatgirl/Menthol",
+    "branch": "main"
+  }
 }

@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/MikaSchoenmakers/MikasBalatro"
+  "homepage": "https://github.com/MikaSchoenmakers/MikasBalatro",
+  "checkver": {
+    "kind": "git",
+    "repository": "MikaSchoenmakers/MikasBalatro",
+    "branch": "main"
+  }
 }

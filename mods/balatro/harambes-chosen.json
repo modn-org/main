@@ -23,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/JulianDeclercq/harambes-chosen"
+  "homepage": "https://github.com/JulianDeclercq/harambes-chosen",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "JulianDeclercq/harambes-chosen",
+    "tag_pattern": "*"
+  }
 }

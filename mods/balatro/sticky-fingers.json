@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/eramdam/sticky-fingers"
+  "homepage": "https://github.com/eramdam/sticky-fingers",
+  "checkver": {
+    "kind": "git",
+    "repository": "eramdam/sticky-fingers",
+    "branch": "main"
+  }
 }

@@ -23,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/msf1zz/plusjoker"
+  "homepage": "https://github.com/msf1zz/plusjoker",
+  "checkver": {
+    "kind": "git",
+    "repository": "msf1zz/plusjoker",
+    "branch": "master"
+  }
 }

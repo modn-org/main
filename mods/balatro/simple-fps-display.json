@@ -23,5 +23,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/RakibRyan/simple-fps-display-balatro"
+  "homepage": "https://github.com/RakibRyan/simple-fps-display-balatro",
+  "checkver": {
+    "kind": "git",
+    "repository": "RakibRyan/simple-fps-display-balatro",
+    "branch": "master"
+  }
 }

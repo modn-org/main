@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/Gahxzafe/I-wanna-be-the-balatroman"
+  "homepage": "https://github.com/Gahxzafe/I-wanna-be-the-balatroman",
+  "checkver": {
+    "kind": "git",
+    "repository": "Gahxzafe/I-wanna-be-the-balatroman",
+    "branch": "main"
+  }
 }

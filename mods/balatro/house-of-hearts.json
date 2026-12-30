@@ -25,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/plagger7/house-of-hearts"
+  "homepage": "https://github.com/plagger7/house-of-hearts",
+  "checkver": {
+    "kind": "git",
+    "repository": "plagger7/house-of-hearts",
+    "branch": "master"
+  }
 }

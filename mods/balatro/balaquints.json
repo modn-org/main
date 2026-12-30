@@ -24,5 +24,10 @@
     "lovely",
     "malverk"
   ],
-  "homepage": "https://github.com/Luuumine/BalaQuints"
+  "homepage": "https://github.com/Luuumine/BalaQuints",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "Luuumine/BalaQuints",
+    "tag_pattern": "*"
+  }
 }

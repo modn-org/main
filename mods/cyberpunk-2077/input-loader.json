@@ -29,5 +29,10 @@
   "homepage": "https://github.com/jackhumbert/cyberpunk2077-input-loader",
   "dependency_versions": {
     "red4ext": ">=1.31.0"
+  },
+  "checkver": {
+    "kind": "github-release",
+    "repository": "jackhumbert/cyberpunk2077-input-loader",
+    "asset_pattern": "input_loader_v*.?.zip"
   }
 }

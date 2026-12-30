@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/overajhe92e/isos-hellishlandfill"
+  "homepage": "https://github.com/overajhe92e/isos-hellishlandfill",
+  "checkver": {
+    "kind": "git",
+    "repository": "overajhe92e/isos-hellishlandfill",
+    "branch": "main"
+  }
 }

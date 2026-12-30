@@ -22,5 +22,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/antler5/Balatro-Planet-Card-Cash-Out-Mod"
+  "homepage": "https://github.com/antler5/Balatro-Planet-Card-Cash-Out-Mod",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "antler5/Balatro-Planet-Card-Cash-Out-Mod",
+    "tag_pattern": "*"
+  }
 }

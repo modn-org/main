@@ -25,5 +25,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/ErikDombi/Foresight"
+  "homepage": "https://github.com/ErikDombi/Foresight",
+  "checkver": {
+    "kind": "git-tag",
+    "repository": "ErikDombi/Foresight",
+    "tag_pattern": "*"
+  }
 }

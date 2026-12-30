@@ -24,5 +24,10 @@
     "lovely",
     "steamodded"
   ],
-  "homepage": "https://github.com/OceanRamen/Saturn"
+  "homepage": "https://github.com/OceanRamen/Saturn",
+  "checkver": {
+    "kind": "git",
+    "repository": "OceanRamen/Saturn",
+    "branch": "main"
+  }
 }

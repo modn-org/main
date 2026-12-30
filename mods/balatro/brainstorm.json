@@ -23,5 +23,10 @@
   "dependencies": [
     "lovely"
   ],
-  "homepage": "https://github.com/OceanRamen/Brainstorm"
+  "homepage": "https://github.com/OceanRamen/Brainstorm",
+  "checkver": {
+    "kind": "git",
+    "repository": "OceanRamen/Brainstorm",
+    "branch": "master"
+  }
 }
