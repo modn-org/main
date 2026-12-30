@@ -33,7 +33,8 @@
   ],
   "redistributable": false,
   "dependencies": [
-    "lovely"
+    "lovely",
+    "steamodded"
   ],
   "homepage": "https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration",
   "checkver": {

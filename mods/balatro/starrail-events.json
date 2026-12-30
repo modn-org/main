@@ -22,7 +22,8 @@
   ],
   "redistributable": false,
   "dependencies": [
-    "lovely"
+    "lovely",
+    "steamodded"
   ],
   "homepage": "https://github.com/snowylight/starrailevents",
   "checkver": {
