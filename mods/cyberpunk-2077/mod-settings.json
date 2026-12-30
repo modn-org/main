@@ -27,6 +27,11 @@
     "redscript"
   ],
   "homepage": "https://github.com/jackhumbert/mod_settings",
+  "dependency_versions": {
+    "archivexl": ">=1.29.0",
+    "red4ext": ">=1.32.0",
+    "redscript": ">=0.5.32"
+  },
   "checkver": {
     "kind": "github-release",
     "repository": "jackhumbert/mod_settings",
