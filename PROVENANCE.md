@@ -122,7 +122,7 @@ rollback also remove the empty directories that Modn created.
 | Package | Version | Source | Upstream | License | Pin |
 | --- | --- | --- | --- | --- | --- |
 | `lovely` | 0.10.0 | https | [ethangreen-dev/lovely-injector](https://github.com/ethangreen-dev/lovely-injector) | MIT | tag `v0.10.0`, asset `lovely-x86_64-pc-windows-msvc.zip`, SHA-256 `7f481f984ab8ee633c90ce18220c88a2da8f93ca86b6c3e3ff70a725c05807ab` |
-| `steamodded` | 26.1002.0 | git | [Steamodded/smods](https://github.com/Steamodded/smods) | GPL-3.0 | tag `26.1002.0`, commit `af0fdb1eb2c9e191262c128bc88bbc4da991e12d` |
+| `steamodded` | 26.1223.0 | git | [Steamodded/smods](https://github.com/Steamodded/smods) | GPL-3.0 | commit `980e5264ca22200bc219856d082e51656c1230be` |
 | `balatro-draft` | 1.0.0dev | git | [thaeta-of-diamonds/Balatro-Draft](https://github.com/thaeta-of-diamonds/Balatro-Draft) | Unspecified | commit `7ae347d055380132ae42a926d6bd8ef0a4abb364` |
 | `balatro-multiplayer-api` | 1.0.9 | git | [Balatro-Multiplayer/BalatroMultiplayerAPI](https://github.com/Balatro-Multiplayer/BalatroMultiplayerAPI) | GPL-3.0 | commit `172229f8d8903a1218a1cd2ed52cfbce3d6b5bee` |
 | `balatro-multiplayer-pvp` | 1.0.9 | git | [Balatro-Multiplayer/BalatroMultiplayerPvP](https://github.com/Balatro-Multiplayer/BalatroMultiplayerPvP) | GPL-3.0 | commit `fb743dd2a011ae0369c3688e65dbf98b5fac3d40` |

@@ -3,7 +3,7 @@
   "id": "steamodded",
   "game": "balatro",
   "name": "Steamodded",
-  "version": "26.1002.0",
+  "version": "26.1223.0",
   "summary": "Mod loader and API for Balatro. Many mods need it.",
   "authors": [
     "Steamodded"
@@ -22,7 +22,7 @@
     {
       "kind": "git",
       "repository": "Steamodded/smods",
-      "commit": "af0fdb1eb2c9e191262c128bc88bbc4da991e12d"
+      "commit": "980e5264ca22200bc219856d082e51656c1230be"
     }
   ],
   "redistributable": false,
