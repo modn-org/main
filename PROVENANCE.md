@@ -169,7 +169,7 @@ rollback also remove the empty directories that Modn created.
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
 | `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
 | `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
-| `lynverse-jokers` | 2.0.0 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `7fb73bca58f5fbbf5a8e97a813aa28f42e288305` |
+| `lynverse-jokers` | 2.1.1 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `0a6177f8263a02104b6d7059fae8a495757b54dd` |
 | `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | Unspecified | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
 | `survival` | 1.0.0 | git | [Aurelius7309/Survival](https://github.com/Aurelius7309/Survival) | Unspecified | commit `cb3b78cb347111b148646c81f82d72b0a13a45c7` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
@@ -244,7 +244,7 @@ rollback also remove the empty directories that Modn created.
 | `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | Unspecified | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
 | `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | Unspecified | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
 | `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | Unspecified | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
-| `lynverse-jokers` | 2.0.0 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `7fb73bca58f5fbbf5a8e97a813aa28f42e288305` |
+| `lynverse-jokers` | 2.1.1 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `0a6177f8263a02104b6d7059fae8a495757b54dd` |
 | `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | Unspecified | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
 | `survival` | 1.0.0 | git | [Aurelius7309/Survival](https://github.com/Aurelius7309/Survival) | Unspecified | commit `cb3b78cb347111b148646c81f82d72b0a13a45c7` |
 | `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
