@@ -3,7 +3,7 @@
   "id": "balatro-multiplayer-pvp",
   "game": "balatro",
   "name": "MultiplayerPvP",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "summary": "Adds ranked, casual and private head-to-head matches.",
   "description": "Adds ranked, casual and private matches. Players in a lobby share a seed and face each other at each boss blind until one is left.",
   "authors": [
@@ -23,7 +23,7 @@
     {
       "kind": "git",
       "repository": "Balatro-Multiplayer/BalatroMultiplayerPvP",
-      "commit": "9e54f17178ceea7ec7bf5d96e11d70a8a4f0a8f2"
+      "commit": "fb743dd2a011ae0369c3688e65dbf98b5fac3d40"
     }
   ],
   "redistributable": false,
