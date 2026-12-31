@@ -1,1 +1,1 @@
-{"game_id":"valheim","version":"0.1.0","api_version":3,"min_modn_version":"0.12.0","entrypoint":"module.lua","providers":{"thunderstore":"valheim"},"stores":{"steam":"892970"},"launch":{"steam":"steam://rungameid/892970","executable":"valheim.exe"}}
+{"game_id":"valheim","version":"0.1.0","api_version":3,"min_modn_version":"0.12.0","entrypoint":"module.lua","settings":["BepInEx/config"],"providers":{"thunderstore":"valheim"},"stores":{"steam":"892970"},"launch":{"steam":"steam://rungameid/892970","executable":"valheim.exe"}}

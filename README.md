@@ -127,6 +127,10 @@ Thunderstore mod managers share. Libraries and their files go below a folder
 with the names of the libraries, and settings go to `BepInEx/config`. A package
 with programs or with files for `valheim_Data` is refused.
 
+`settings` names the folders where the player or the game may change files.
+Modn leaves a changed file there in place and stops managing it. An unchanged
+file still follows its mod. Modn 0.11.0 and earlier refuse this field too.
+
 ## Automatic updates
 
 `.github/workflows/autoupdate.yml` runs each day and on demand. It checks the

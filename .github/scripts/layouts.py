@@ -190,5 +190,9 @@ def check_layouts(bucket: Path, modn_binary: Path, signer: Path) -> str:
         require("UNMANAGED_CONTENT" in findings(), "doctor does not see a manual mod")
         manual.rmdir()
         check_places()
+        settings = "BepInEx/config/BepInEx.cfg"
+        (game / settings).write_bytes(b"changed by the player")
+        kept = plan("loader", LOADER_FILES).get("kept_settings")
+        require(kept == [settings], f"a changed settings file: keeps {kept}")
     return (f"Checked {len(PLACED)} placed and {len(BLOCKED)} blocked Valheim layouts "
             f"and installed {len(INSTALLED)} packages.")
