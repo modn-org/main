@@ -1,10 +1,11 @@
-"""Check that validate.py rejects broken copies of the bucket."""
+"""Check that validate.py rejects broken buckets and that modules place files correctly."""
 import argparse
 import json
 from pathlib import Path
 import shutil
 import tempfile
 
+from layouts import check_layouts
 from pack import BUCKET_ENTRIES
 from validate import ValidationError, validate
 
@@ -111,6 +112,10 @@ def main() -> None:
                 continue
             raise SystemExit(f"{name}: validate.py accepted a broken bucket")
     print(f"Self-test rejected {len(CASES)} broken buckets.")
+    try:
+        print(check_layouts(args.bucket, args.modn, args.signer))
+    except ValidationError as error:
+        raise SystemExit(f"layout check failed: {error}") from None
 
 
 if __name__ == "__main__":
