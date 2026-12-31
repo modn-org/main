@@ -78,8 +78,9 @@ PLACED = {
         "SlimVML/Example.dll": "BepInEx/SlimVML/Example/Example.dll",
     },
     "libraries with the name of a document": {
-        "ChangelogViewer.dll": "BepInEx/plugins/ChangelogViewer/ChangelogViewer.dll",
-        "LicenseManager.dll": "BepInEx/plugins/ChangelogViewer/LicenseManager.dll",
+        "ChangelogViewer.dll": "BepInEx/plugins/ChangelogViewer+LicenseManager/ChangelogViewer.dll",
+        "LicenseManager.dll":
+            "BepInEx/plugins/ChangelogViewer+LicenseManager/LicenseManager.dll",
     },
     "library name without a letter": {
         "\u6a21\u7ec4.dll": "BepInEx/plugins/mod-6c8bf2fe/\u6a21\u7ec4.dll",
@@ -91,7 +92,15 @@ PLACED = {
     },
     "bundled shared library": {
         "0Harmony.dll": "BepInEx/plugins/Example/0Harmony.dll",
+        "ServerSync.dll": "BepInEx/plugins/Example/ServerSync.dll",
         "Example.dll": "BepInEx/plugins/Example/Example.dll",
+    },
+    "many libraries": {
+        f"{name}.dll": f"BepInEx/plugins/A+B+C+2/{name}.dll" for name in "ABCDE"
+    },
+    "one library in two folders": {
+        "plugins/Example.dll": "BepInEx/plugins/Example/Example.dll",
+        "plugins/old/example.dll": "BepInEx/plugins/Example/old/example.dll",
     },
     "no library": {
         "Sounds/horn.wav": "BepInEx/plugins/mod-2919e103/horn.wav",
@@ -101,8 +110,10 @@ PLACED = {
 INSTALLED = {
     "loader": LOADER_FILES,
     "large mod": ["plugins/Large.dll", *(f"plugins/Sounds/{n}.wav" for n in range(200))],
-    "first of one folder": ["fastJSON.dll", "Zeta.dll"],
-    "second of one folder": ["fastJSON.dll", "Yankee.dll"],
+    "first of one folder": ["Zeta.dll", "first.txt"],
+    "second of one folder": ["Zeta.dll", "second.txt"],
+    "library mod": ["Jotunn.dll"],
+    "mod that bundles the library": ["Jotunn.dll", "MyMod.dll"],
 }
 
 BLOCKED = {
@@ -171,7 +182,8 @@ def check_layouts(bucket: Path, modn_binary: Path, signer: Path) -> str:
                 f"doctor reports {sorted(found)} after the installs")
         scanned = {item["relative_path"]
                    for item in modn("scan", "--game", GAME, "--path", str(game))["mods"]}
-        require(scanned == {"BepInEx/plugins/Large", "BepInEx/plugins/fastJSON"},
+        folders = ("Large", "Zeta", "Jotunn", "Jotunn+MyMod")
+        require(scanned == {f"BepInEx/plugins/{name}" for name in folders},
                 f"scan finds {sorted(scanned)}")
         manual = game / "BepInEx" / "core" / "Manual"
         manual.mkdir()

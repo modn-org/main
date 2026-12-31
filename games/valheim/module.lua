@@ -27,7 +27,7 @@ local SHARED_LIBRARIES = {
     ["0harmony"] = true,
     ["newtonsoft.json"] = true,
     ["yamldotnet"] = true,
-    ["servesync"] = true,
+    ["serversync"] = true,
 }
 
 local function metadata(root_id, relative)
@@ -153,22 +153,40 @@ local function safe_name(stem)
     return name
 end
 
+-- A mod can bundle the library of another mod. All library names make the
+-- folder name, so the bundled copy does not replace the one of the other mod.
+local MAX_NAMES = 3
+
 local function mod_folder(files, placed)
-    local best
+    local libraries, known = {}, {}
     for index, item in ipairs(placed) do
         if item.folder ~= "config" and extension(item.rest) == "dll" then
             local stem = string.sub(basename(item.rest), 1, -5)
             local name = safe_name(stem)
             if string.find(name, "%w") then
                 local _, depth = string.gsub(item.rest, "/", "")
-                local order = string.format("%d%d%03d%s%06d",
-                    SHARED_LIBRARIES[lower(stem)] and 1 or 0,
-                    item.folder == "plugins" and 0 or 1, depth, lower(name), index)
-                if best == nil or order < best.order then best = { order = order, name = name } end
+                local group = (SHARED_LIBRARIES[lower(stem)] and "1" or "0")
+                    .. (item.folder == "plugins" and "0" or "1")
+                local order = string.format("%s%03d%s%06d", group, depth, lower(name), index)
+                table.insert(libraries, { order = order, group = group, name = name })
             end
         end
     end
-    return best and best.name or hash_name(files)
+    if #libraries == 0 then return hash_name(files) end
+    table.sort(libraries, function(a, b) return a.order < b.order end)
+    local names, more = {}, 0
+    for _, library in ipairs(libraries) do
+        if library.group == libraries[1].group and not known[lower(library.name)] then
+            known[lower(library.name)] = true
+            if #names < MAX_NAMES then
+                table.insert(names, library.name)
+            else
+                more = more + 1
+            end
+        end
+    end
+    if more > 0 then table.insert(names, tostring(more)) end
+    return table.concat(names, "+")
 end
 
 local function plan_mod(files)

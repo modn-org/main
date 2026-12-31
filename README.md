@@ -123,8 +123,9 @@ The Valheim module declares `providers` with the Thunderstore community of the
 game. Modn 0.11.0 and earlier refuse that field as unknown, so the module
 requires Modn 0.12.0. The module installs the mod loader BepInEx from its
 Thunderstore package. It places the files of a mod by the folder rules that
-Thunderstore mod managers share, below a folder with the name of its main
-library. A package with programs or with files for `valheim_Data` is refused.
+Thunderstore mod managers share. Libraries and their files go below a folder
+with the names of the libraries, and settings go to `BepInEx/config`. A package
+with programs or with files for `valheim_Data` is refused.
 
 ## Automatic updates
 
