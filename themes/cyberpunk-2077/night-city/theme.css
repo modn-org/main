@@ -9,6 +9,16 @@ font-display: swap;
 --modn-font-body: "Chakra Petch", sans-serif;
 --modn-font-heading: "Chakra Petch", sans-serif;
 font-family: "Chakra Petch", sans-serif;
+--modn-color-surface: #121816;
+--modn-color-surface-raised: #1c2421;
+--modn-color-text: #f2f5f4;
+--modn-color-text-muted: #9fada8;
+--modn-color-primary: #58c2a6;
+--modn-color-primary-hover: #7ad3ba;
+--modn-color-on-primary: #0c1a16;
+--modn-color-border: #34403b;
+--modn-color-danger: #f08a72;
+--modn-color-success: #7bd69b;
 }
 .modn-app {
 font-family: "Chakra Petch", sans-serif;
