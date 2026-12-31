@@ -24,6 +24,7 @@ SEMVER_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
 GAME_MARKERS = {
     "cyberpunk-2077": "bin/x64/Cyberpunk2077.exe",
     "balatro": "Balatro.exe",
+    "valheim": "valheim.exe",
 }
 
 

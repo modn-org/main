@@ -48,7 +48,11 @@ GitHub release asset. A `github-release` source calls the GitHub API on every
 install, and GitHub limits those calls for each IP address. A new game needs
 its installation marker in `GAME_MARKERS` in `.github/scripts/validate.py`.
 `selftest.py` checks that validation rejects a future host API, a missing
-dependency and an unsatisfied version requirement.
+dependency and an unsatisfied version requirement. It also checks where the
+Valheim module places the files of synthetic packages, which `layouts.py` lists.
+
+The bucket holds no Valheim mods. The Valheim module names the Thunderstore
+community of the game, so that Modn can install mods from there.
 
 The ZIP bytes repeat for the same Python and zlib build. Other zlib builds can
 compress differently, so only CI publishes the release ZIP.
@@ -114,6 +118,18 @@ either. `mods/` is the tool's input directory. Do not declare it as a deploy
 output, because Modn refuses an output that overlaps a manager-owned file.
 The `deploy` declaration needs Modn 0.9.0 or later. Modn 0.9.0 and earlier
 refuse `nexus_domain` as unknown, so the module requires Modn 0.10.0.
+
+The Valheim module declares `providers` with the Thunderstore community of the
+game. Modn 0.11.0 and earlier refuse that field as unknown, so the module
+requires Modn 0.12.0. The module installs the mod loader BepInEx from its
+Thunderstore package. It places the files of a mod by the folder rules that
+Thunderstore mod managers share. Libraries and their files go below a folder
+with the names of the libraries, and settings go to `BepInEx/config`. A package
+with programs or with files for `valheim_Data` is refused.
+
+`settings` names the folders where the player or the game may change files.
+Modn leaves a changed file there in place and stops managing it. An unchanged
+file still follows its mod. Modn 0.11.0 and earlier refuse this field too.
 
 ## Automatic updates
 
