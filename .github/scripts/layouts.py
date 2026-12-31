@@ -1,4 +1,4 @@
-"""Check where the Valheim module places the files of synthetic packages."""
+"""Check what the Valheim module does with synthetic packages."""
 import json
 from pathlib import Path
 import tempfile
@@ -74,6 +74,21 @@ PLACED = {
         "Translations/QuickStack.English.json":
             "BepInEx/plugins/QuickStack/QuickStack.English.json",
     },
+    "SlimVML": {
+        "SlimVML/Example.dll": "BepInEx/SlimVML/Example/Example.dll",
+    },
+    "libraries with the name of a document": {
+        "ChangelogViewer.dll": "BepInEx/plugins/ChangelogViewer/ChangelogViewer.dll",
+        "LicenseManager.dll": "BepInEx/plugins/ChangelogViewer/LicenseManager.dll",
+    },
+    "library name without a letter": {
+        "\u6a21\u7ec4.dll": "BepInEx/plugins/mod-6c8bf2fe/\u6a21\u7ec4.dll",
+    },
+    "loader files in another folder": {
+        "x/BepInEx/core/BepInEx.Preloader.dll":
+            "BepInEx/core/winhttp/BepInEx.Preloader.dll",
+        "x/winhttp.dll": "BepInEx/plugins/winhttp/winhttp.dll",
+    },
     "bundled shared library": {
         "0Harmony.dll": "BepInEx/plugins/Example/0Harmony.dll",
         "Example.dll": "BepInEx/plugins/Example/Example.dll",
@@ -81,6 +96,13 @@ PLACED = {
     "no library": {
         "Sounds/horn.wav": "BepInEx/plugins/mod-2919e103/horn.wav",
     },
+}
+
+INSTALLED = {
+    "loader": LOADER_FILES,
+    "large mod": ["plugins/Large.dll", *(f"plugins/Sounds/{n}.wav" for n in range(200))],
+    "first of one folder": ["fastJSON.dll", "Zeta.dll"],
+    "second of one folder": ["fastJSON.dll", "Yankee.dll"],
 }
 
 BLOCKED = {
@@ -92,6 +114,9 @@ BLOCKED = {
         "DUPLICATE_DESTINATION"),
     "unknown loader file": (
         {**LOADER_FILES, f"{LOADER}/other.dll": None}, "UNRECOGNIZED_LAYOUT"),
+    "mod in the loader package": (
+        {**LOADER_FILES, f"{LOADER}/BepInEx/plugins/Other/other.dll": None},
+        "UNRECOGNIZED_LAYOUT"),
 }
 
 
@@ -107,21 +132,51 @@ def check_layouts(bucket: Path, modn_binary: Path, signer: Path) -> str:
         marker.parent.mkdir(parents=True)
         marker.write_bytes(b"validation fixture")
 
-        def plan(name: str, files) -> dict:
+        def install(name: str, files, approval: str) -> dict:
             package = work / f"{name}.zip"
             with zipfile.ZipFile(package, "w") as contents:
                 for entry in (*DOCUMENTS, *files):
-                    contents.writestr(entry, entry)
+                    contents.writestr(entry, f"{name} {entry}")
             return modn("install", str(package), "--game", GAME,
-                        "--path", str(game), "--dry-run")
+                        "--path", str(game), approval)
 
-        for name, files in PLACED.items():
-            planned = plan(name, files)
-            require(not planned["blockers"], f"{name}: blocked: {planned['blockers']}")
-            actual = {item["source"]: item["destination"] for item in planned["operations"]}
-            expected = {source: place for source, place in files.items() if place}
-            require(actual == expected, f"{name}: placed {json.dumps(actual, indent=1)}")
+        def plan(name: str, files) -> dict:
+            return install(name, files, "--dry-run")
+
+        def findings() -> set[str]:
+            report = modn("doctor", "--game", GAME, "--path", str(game))
+            return {item["code"] for item in report["findings"]}
+
+        def check_places() -> None:
+            for name, files in PLACED.items():
+                planned = plan(name, files)
+                require(not planned["blockers"], f"{name}: blocked: {planned['blockers']}")
+                actual = {item["source"]: item["destination"] for item in planned["operations"]}
+                expected = {source: place for source, place in files.items() if place}
+                require(actual == expected, f"{name}: placed {json.dumps(actual, indent=1)}")
+                claims = [item["owned_directory"] for item in planned["operations"]
+                          if item.get("owned_directory")]
+                require(not claims, f"{name}: claims {claims}")
+
+        check_places()
         for name, (files, code) in BLOCKED.items():
             codes = {item["code"] for item in plan(name, files)["blockers"]}
             require(code in codes, f"{name}: expected {code}, got {sorted(codes)}")
-    return f"Checked {len(PLACED)} placed and {len(BLOCKED)} blocked Valheim layouts."
+
+        require("BEPINEX_MISSING" in findings(), "doctor does not miss the loader")
+        for name, files in INSTALLED.items():
+            install(name, files, "--yes")
+        found = findings()
+        require("BEPINEX_PRESENT" in found and "UNMANAGED_CONTENT" not in found,
+                f"doctor reports {sorted(found)} after the installs")
+        scanned = {item["relative_path"]
+                   for item in modn("scan", "--game", GAME, "--path", str(game))["mods"]}
+        require(scanned == {"BepInEx/plugins/Large", "BepInEx/plugins/fastJSON"},
+                f"scan finds {sorted(scanned)}")
+        manual = game / "BepInEx" / "core" / "Manual"
+        manual.mkdir()
+        require("UNMANAGED_CONTENT" in findings(), "doctor does not see a manual mod")
+        manual.rmdir()
+        check_places()
+    return (f"Checked {len(PLACED)} placed and {len(BLOCKED)} blocked Valheim layouts "
+            f"and installed {len(INSTALLED)} packages.")

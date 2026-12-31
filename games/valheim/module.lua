@@ -10,15 +10,17 @@ local policy = {
 
 local LOADER_LIBRARY = "BepInEx/core/BepInEx.Preloader.dll"
 local LOADER_PROXY = "winhttp.dll"
+local LOADER_WRAPPER = "BepInExPack_Valheim/"
 
 -- Thunderstore mod managers place a package file by the first folder in its
 -- path that has one of these names. The part after that folder is kept.
 -- https://github.com/ebkr/r2modmanPlus/wiki/Structuring-your-Thunderstore-package
 local MOD_FOLDERS = {
-    plugins = "bepinex-plugin",
-    patchers = "bepinex-patcher",
-    core = "bepinex-core",
-    monomod = "bepinex-monomod",
+    plugins = { name = "plugins", kind = "bepinex-plugin" },
+    patchers = { name = "patchers", kind = "bepinex-patcher" },
+    core = { name = "core", kind = "bepinex-core" },
+    monomod = { name = "monomod", kind = "bepinex-monomod" },
+    slimvml = { name = "SlimVML", kind = "slimvml-plugin" },
 }
 
 local SHARED_LIBRARIES = {
@@ -63,12 +65,14 @@ local function starts_with(value, prefix)
     return string.sub(value, 1, #prefix) == prefix
 end
 
+local DOCUMENTS = { readme = true, changelog = true, license = true, licence = true }
+
 local function is_package_document(path)
     if string.find(path, "/", 1, true) then return false end
     local name = lower(path)
+    local stem = string.match(name, "^(.*)%.txt$") or name
     return name == "manifest.json" or name == "icon.png" or extension(name) == "md"
-        or starts_with(name, "readme") or starts_with(name, "changelog")
-        or starts_with(name, "license") or starts_with(name, "licence")
+        or DOCUMENTS[stem] == true
 end
 
 local function result(operations, blockers)
@@ -76,15 +80,10 @@ local function result(operations, blockers)
 end
 
 local function loader_root(files)
-    for _, file in ipairs(files) do
-        local path = "/" .. file.source
-        local suffix = "/" .. LOADER_LIBRARY
-        if lower(string.sub(path, -#suffix)) == lower(suffix) then
-            local prefix = string.sub(file.source, 1, #file.source - #LOADER_LIBRARY)
-            for _, other in ipairs(files) do
-                if lower(other.source) == lower(prefix .. LOADER_PROXY) then return prefix end
-            end
-        end
+    local found = {}
+    for _, file in ipairs(files) do found[file.source] = true end
+    for _, prefix in ipairs({ LOADER_WRAPPER, "" }) do
+        if found[prefix .. LOADER_LIBRARY] then return prefix end
     end
     return nil
 end
@@ -97,8 +96,7 @@ local function plan_loader(files, prefix)
         local path = inside and string.sub(file.source, #prefix + 1) or file.source
         local name = lower(path)
         local kind
-        if inside and starts_with(name, "bepinex/") then
-            path = "BepInEx" .. string.sub(path, 8)
+        if inside and (starts_with(path, "BepInEx/core/") or starts_with(path, "BepInEx/config/")) then
             kind = "bepinex-loader"
         elseif inside and name == LOADER_PROXY then
             kind = "native-library"
@@ -128,12 +126,13 @@ local function place(source)
         if folder == "config" then
             return { folder = "config", kind = "bepinex-config", rest = rest }
         elseif MOD_FOLDERS[folder] then
-            return { folder = folder, kind = MOD_FOLDERS[folder], rest = rest }
+            local target = MOD_FOLDERS[folder]
+            return { folder = target.name, kind = target.kind, rest = rest }
         end
     end
     local name = parts[#parts]
     local folder = string.sub(lower(name), -7) == ".mm.dll" and "monomod" or "plugins"
-    return { folder = folder, kind = MOD_FOLDERS[folder], rest = name }
+    return { folder = folder, kind = MOD_FOLDERS[folder].kind, rest = name }
 end
 
 local function hash_name(files)
@@ -160,7 +159,7 @@ local function mod_folder(files, placed)
         if item.folder ~= "config" and extension(item.rest) == "dll" then
             local stem = string.sub(basename(item.rest), 1, -5)
             local name = safe_name(stem)
-            if name ~= "" then
+            if string.find(name, "%w") then
                 local _, depth = string.gsub(item.rest, "/", "")
                 local order = string.format("%d%d%03d%s%06d",
                     SHARED_LIBRARIES[lower(stem)] and 1 or 0,
@@ -197,15 +196,10 @@ local function plan_mod(files)
     local name = #placed > 0 and mod_folder(chosen, placed)
     for index, item in ipairs(placed) do
         local base = "BepInEx/" .. item.folder
-        local destination, exclusive = base .. "/" .. item.rest, nil
-        if item.folder ~= "config" then
-            local folder = base .. "/" .. name
-            destination = folder .. "/" .. item.rest
-            if present(base, "directory") and metadata(1, folder) == nil then exclusive = folder end
-        end
+        if item.folder ~= "config" then base = base .. "/" .. name end
         table.insert(operations, {
-            source = chosen[index].source, destination = destination, kind = item.kind,
-            package_root = "", owned_directory = exclusive,
+            source = chosen[index].source, destination = base .. "/" .. item.rest,
+            kind = item.kind, package_root = "",
         })
     end
     return result(operations, blockers)
@@ -233,8 +227,9 @@ function policy.scan(limit)
         if present(signal.relative_path, "file") then table.insert(signals, signal) end
     end
 
-    for _, folder in ipairs({ "plugins", "patchers", "monomod" }) do
-        local base = "BepInEx/" .. folder
+    for _, folder in ipairs({ "plugins", "patchers", "core", "monomod", "slimvml" }) do
+        local target = MOD_FOLDERS[folder]
+        local base = "BepInEx/" .. target.name
         if present(base, "directory") then
             local ok, response = pcall(dir.list, 1, base, math.max(limit - #mods, 1))
             if not ok then
@@ -250,14 +245,14 @@ function policy.scan(limit)
                     if response.truncated or not named then issue("SCAN_INCOMPLETE") end
                 end
                 for _, entry in ipairs(response.items) do
-                    if entry.kind == "directory"
-                        or (entry.kind == "file" and extension(entry.name) == "dll") then
+                    if entry.kind == "directory" or (entry.kind == "file"
+                        and folder ~= "core" and extension(entry.name) == "dll") then
                         if #mods >= limit then
                             issue("SCAN_INCOMPLETE")
                             break
                         end
                         table.insert(mods, {
-                            relative_path = base .. "/" .. entry.name, kind = MOD_FOLDERS[folder],
+                            relative_path = base .. "/" .. entry.name, kind = target.kind,
                         })
                     end
                 end
