@@ -164,7 +164,7 @@ rollback also remove the empty directories that Modn created.
 | `simple-fps-display` | 1.0.0 | git | [RakibRyan/simple-fps-display-balatro](https://github.com/RakibRyan/simple-fps-display-balatro) | No upstream license declared | commit `245cb8408918bb12fb8c48b032a7c3c5fd38d2ab` |
 | `spectrum-framework` | 1.0.0~BETA-20250904 | git | [wingedcatgirl/SpectrumFramework](https://github.com/wingedcatgirl/SpectrumFramework) | NOASSERTION | commit `ad536b5e738daaa555bca899377aef183924924b` |
 | `faint-disarray` | 0.0.0-redo | git | [overajhe92e/isos-hellishlandfill](https://github.com/overajhe92e/isos-hellishlandfill) | No upstream license declared | commit `88d78841096b6c3517777ef4df28e2cf8aedbb48` |
-| `foresight` | 1.0.0 | git | [ErikDombi/Foresight](https://github.com/ErikDombi/Foresight) | Unspecified | commit `31dabff7deb939c79db92eb054006da01d5d5507` |
+| `foresight` | 1.0.0 | git | [ErikDombi/Foresight](https://github.com/ErikDombi/Foresight) | MIT | commit `31dabff7deb939c79db92eb054006da01d5d5507` |
 | `re-blue-stake` | 0.2.1 | git | [wingedcatgirl/re-Blue-Stake](https://github.com/wingedcatgirl/re-Blue-Stake) | No upstream license declared | commit `96b52f714219c6a90298b59ac00b2631ac6be7a4` |
 | `shop-curator` | 1.2.0 | git | [BaconRollz14/balatro-shop-curator](https://github.com/BaconRollz14/balatro-shop-curator) | No upstream license declared | commit `7a0ce3df12538ad46ab68cd7cb9945ac0282e4df` |
 | `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | No upstream license declared | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
@@ -181,140 +181,20 @@ rollback also remove the empty directories that Modn created.
 | `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
 | `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | No upstream license declared | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
 | `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | No upstream license declared | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
-| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
-| `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
+| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | GPL-3.0 | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
+| `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | MIT | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
 | `mikas-mod-collection` | 0.13.3 | git | [MikaSchoenmakers/MikasBalatro](https://github.com/MikaSchoenmakers/MikasBalatro) | Unspecified | commit `496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc` |
 | `mor-jokers` | 4.0.0 | git | [morpline/morjokers](https://github.com/morpline/morjokers) | No upstream license declared | commit `1d6514a1c8dd617d18d5d6ee0bb8c6615072d826` |
 | `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | No upstream license declared | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
 | `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
+| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | MIT | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
+| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | GPL-3.0 | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
 | `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
 | `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
 | `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
 | `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
 | `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
-| `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | No upstream license declared | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
-| `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
-| `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
-| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
-| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | No upstream license declared | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
-| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | No upstream license declared | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
-| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
-| `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
-| `mikas-mod-collection` | 0.13.3 | git | [MikaSchoenmakers/MikasBalatro](https://github.com/MikaSchoenmakers/MikasBalatro) | Unspecified | commit `496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc` |
-| `mor-jokers` | 4.0.0 | git | [morpline/morjokers](https://github.com/morpline/morjokers) | No upstream license declared | commit `1d6514a1c8dd617d18d5d6ee0bb8c6615072d826` |
-| `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | No upstream license declared | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `badlatro` | 0.0.1~ALPHA | git | [CrazyCat911/Badlatro](https://github.com/CrazyCat911/Badlatro) | No upstream license declared | commit `d46ef89dbebc58c6b68c6b54b2e1659245d94933` |
-| `balatroman` | 0 | git | [Gahxzafe/I-wanna-be-the-balatroman](https://github.com/Gahxzafe/I-wanna-be-the-balatroman) | No upstream license declared | commit `6befea90e3c6620007dfae58eeca0de9dfba2930` |
-| `left-tags` | 1.3.0 | git | [andy-balatro/Left-Tags](https://github.com/andy-balatro/Left-Tags) | No upstream license declared | commit `dcd66098d06bc20c1cf0e97cfde75be95dc8dd48` |
-| `plus-joker` | 1.0.0 | git | [msf1zz/plusjoker](https://github.com/msf1zz/plusjoker) | No upstream license declared | commit `564f4d4f1005e7821628e0974261a3333ad4a866` |
-| `lynverse-jokers` | 2.1.1 | git | [AlexyoTheFirst/Lynverse-Jokers](https://github.com/AlexyoTheFirst/Lynverse-Jokers) | Unspecified | commit `0a6177f8263a02104b6d7059fae8a495757b54dd` |
-| `math-blinds` | 1.0.0 | git | [Bazinga9000/MathBlinds](https://github.com/Bazinga9000/MathBlinds) | No upstream license declared | commit `8807e864055b5f1c2f8e5c99c3b0dbde68d7bef8` |
-| `survival` | 1.0.0 | git | [Aurelius7309/Survival](https://github.com/Aurelius7309/Survival) | Unspecified | commit `cb3b78cb347111b148646c81f82d72b0a13a45c7` |
-| `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
-| `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | No upstream license declared | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
-| `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
-| `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
-| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
-| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | No upstream license declared | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
-| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | No upstream license declared | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
-| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
-| `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
-| `mikas-mod-collection` | 0.13.3 | git | [MikaSchoenmakers/MikasBalatro](https://github.com/MikaSchoenmakers/MikasBalatro) | Unspecified | commit `496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc` |
-| `mor-jokers` | 4.0.0 | git | [morpline/morjokers](https://github.com/morpline/morjokers) | No upstream license declared | commit `1d6514a1c8dd617d18d5d6ee0bb8c6615072d826` |
-| `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | No upstream license declared | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `d6-jokers` | 0.7.22 | git | [GauntletGames-2086/D6-Jokers](https://github.com/GauntletGames-2086/D6-Jokers) | Unspecified | commit `ac2a2ae675aa81525fefefb7d07136b307f7aa9b` |
-| `distro` | 1.0.0 | git | [dvrp0/distro](https://github.com/dvrp0/distro) | No upstream license declared | commit `ecfb89c04be88f43633b88f3ee9f24c50bc7e510` |
-| `spectral-recolours` | 1.0.0 | git | [Eremel/SpectralRecolours](https://github.com/Eremel/SpectralRecolours) | Unspecified | commit `e3f6a4d1e008118d32fc570b9796f7c4018a1557` |
-| `deluxe-consumables` | 2.0.0 | git | [JeffVi/DX-Tarots](https://github.com/JeffVi/DX-Tarots) | Unspecified | commit `b234ecc8ea4ce1e166940288cefcaeb2b516e350` |
-| `balaquints` | 1.1 | git | [Luuumine/BalaQuints](https://github.com/Luuumine/BalaQuints) | Unspecified | commit `cf284d9f0622a59b5e442a8e2621b8e032cd580c` |
-| `card-back-injection` | 2.1.1 | git | [Ken-Shi/Balatro_CardBackInjection](https://github.com/Ken-Shi/Balatro_CardBackInjection) | No upstream license declared | commit `96eea64a8734f243e9004bb138d4f501e487b769` |
-| `neow-blessings` | 1.0.0 | git | [kjossul/NeowBlessings](https://github.com/kjossul/NeowBlessings) | No upstream license declared | commit `51da84d65c42bc63631a12683374e3dd02d7ad9d` |
-| `redux-arcanum` | 2.0.3 | git | [jumbocarrot0/Redux-Arcanum](https://github.com/jumbocarrot0/Redux-Arcanum) | Unspecified | commit `45bfdf552d615f4c6ef604111498d322a5a83fbd` |
-| `harambes-chosen` | 1.0.1 | git | [JulianDeclercq/harambes-chosen](https://github.com/JulianDeclercq/harambes-chosen) | Unspecified | commit `46443f892f49e53e70cf304d4f1fdb222ccfb6df` |
-| `mikas-mod-collection` | 0.13.3 | git | [MikaSchoenmakers/MikasBalatro](https://github.com/MikaSchoenmakers/MikasBalatro) | Unspecified | commit `496ed36cd8c14e31dcee0279b29afc2dd3a7f7fc` |
-| `mor-jokers` | 4.0.0 | git | [morpline/morjokers](https://github.com/morpline/morjokers) | No upstream license declared | commit `1d6514a1c8dd617d18d5d6ee0bb8c6615072d826` |
-| `house-of-hearts` | 1.8.2 | git | [plagger7/house-of-hearts](https://github.com/plagger7/house-of-hearts) | No upstream license declared | commit `791e3c308d982e2340ce5b6e376ae56dd3cf37c1` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
-| `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
-| `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
-| `date-alive` | 1.4.0a | git | [snowylight/datealivebalatro](https://github.com/snowylight/datealivebalatro) | No upstream license declared | commit `6dc6e3b95ab0cffa3d18945e92c198f725347473` |
-| `one-too-many-api` | 2.0.0 | git | [RakibRyan/after-five-api](https://github.com/RakibRyan/after-five-api) | Unspecified | commit `72d5eb60263db32d1000bc1711ce2f84255bc284` |
-| `deck-inversion-challenge-config` | 0.0.0 | git | [tgreenmonkey/Deck-Inversion-Challenge-Konfiguration](https://github.com/tgreenmonkey/Deck-Inversion-Challenge-Konfiguration) | Unspecified | commit `84057c518aa02c306da4d29bf39bbb474f1b7607` |
-| `jank-jonklers` | 0.21 | git | [SpikeOf2010/JankJonklers](https://github.com/SpikeOf2010/JankJonklers) | No upstream license declared | commit `320aa5d8b92f10e1da3d13ba7c27dedf560ab0c6` |
-| `manual-flip` | 1.0.0 | git | [SSYANGCHN/ManualFlip](https://github.com/SSYANGCHN/ManualFlip) | No upstream license declared | commit `e261b4b7c21c7c0692c2ceef9aaf58c889399c81` |
-| `starrail-events` | 1.1.0 | git | [snowylight/starrailevents](https://github.com/snowylight/starrailevents) | No upstream license declared | commit `7b39b09f7d8fd8028ac544e3821ca344b4036cca` |
-| `balatro-safety` | 1.0.0 | git | [Zei33/balatro-safety-balamod](https://github.com/Zei33/balatro-safety-balamod) | Unspecified | commit `33908ec744c32eacf7674daf3857e75989f072a4` |
-| `deselect-all` | 1.0.0 | git | [Zei33/deselect-all-balamod](https://github.com/Zei33/deselect-all-balamod) | Unspecified | commit `5c996fca3196ef5962b0571ffdb85f98d9801a31` |
-| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | Unspecified | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
+| `amplified-screen-shake` | 1.0.1 | git | [developerrowan/amplifiedscreenshake](https://github.com/developerrowan/amplifiedscreenshake) | MIT | commit `06bd5157fbe72c4aba5a3ed7602d5647d08889e5` |
 | `gay` | 0.6.9 | git | [heyimkyu/balatro-gay](https://github.com/heyimkyu/balatro-gay) | No upstream license declared | commit `0d85ac03c23cb49c3b7bd2fb4ea6777eb5d6a448` |
 | `themed-jokers-retriggered` | 0.1.0 | git | [blizzowx/balatro---themed-jokers](https://github.com/blizzowx/balatro---themed-jokers) | No upstream license declared | commit `4215491dffe2ab17f403f32cfedc7fa32617021c` |
 
