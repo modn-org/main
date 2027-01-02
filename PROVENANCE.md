@@ -362,7 +362,7 @@ printed its BLAKE3 pin. Git-only records keep their commit pin and have no archi
 
 ## Images
 
-On 2026-12-29, 19 of 83 packages got images in `media`. Each URL points to a file in the
+On 2026-12-29, 18 of 83 packages got images in `media`. Each URL points to a file in the
 author's own repository at the commit that the package pins. The bucket holds no copy.
 `modn catalog pin-image` computed each pin. Screenshots show the game with the mod.
 
@@ -384,7 +384,6 @@ author's own repository at the commit that the package pins. The bucket holds no
 | `malverk` | `assets/2x/modicon.png` | GPL-3.0 |
 | `one-too-many-api` | `preview/4.jpg`, `preview/5.jpg` | MIT |
 | `redux-arcanum` | `art/alchemical_1_menu.png`, `art/booster_menu.png`, `art/jokers_menu.png` | GPL-3.0 |
-| `steamodded` | `icon.png` | GPL-3.0 |
 | `system-clock` | `assets/2x/icon.png` | GPL-3.0 |
 | `typist` | `assets/controller-hints.png` | GPL-3.0 |
 
@@ -396,5 +395,6 @@ These packages have no image:
 - The picture shows characters of another franchise: `balaquints`.
 - The author hosts the README images outside the repository, so their licence is unclear: `balatro-safety`, `dealers-choice`, `deselect-all`, `mod-settings`, `redscript`.
 - The repository has no image: `lovely`, `saturn`, `spectral-recolours`, `survival`, `archivexl`, `cet`, `codeware`, `input-loader`, `red4ext`, `tweakxl`.
+- The only Steamodded image is a photo of a cat: `steamodded`. At the pinned commit, `icon.png` is a tabby cat in a cat tree. `Steamodded/Wiki` `icon.png`, the docs site favicon and the GitHub organization avatar use the same photo. The other images in `Steamodded/smods` are `assets/cat.png`, small UI sprite sheets, and `libs/nativefs/icon.png` from a vendored library. `Steamodded/examples` has no Steamodded logo. No suitable official Steamodded image exists, so `media` is omitted.
 - The repository has only texture sheets, which can hold game artwork: `deluxe-consumables`, `lynverse-jokers`, `six-suits`.
 - The only image is a 28 MB GIF, over the 8 MiB limit: `planet-card-cash-out`.
